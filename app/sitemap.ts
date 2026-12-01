@@ -4,8 +4,6 @@ import { siteConfig } from "@/lib/site-config";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.url;
-  const lastModified = new Date();
-
   const priorityFor = (path: string): number => {
     if (path === "/") return 1;
     if (
@@ -36,7 +34,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .filter((path) => path !== "/security-policy")
     .map((path) => ({
       url: path === "/" ? baseUrl : `${baseUrl}${path}`,
-      lastModified,
       changeFrequency: changeFor(path),
       priority: priorityFor(path),
     }));
