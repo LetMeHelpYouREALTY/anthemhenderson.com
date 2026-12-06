@@ -33,11 +33,62 @@ function detectIntent(text: string): ChatIntent {
     return /\b(worth|cma|valuation)\b/.test(t) ? "valuation" : "sell";
   }
   if (/\b(tour|showing|see homes|private)\b/.test(t)) return "tour";
-  if (/\b(relocat|california|move to)\b/.test(t)) return "relocate";
-  if (/\b(55\+|sun city|solera|active adult)\b/.test(t)) return "55plus";
+  if (/\b(relocat(?:e|ed|es|ing|ion)?|california|move to)\b/.test(t)) {
+    return "relocate";
+  }
+  // `+` is not a word char — do not require \b after 55+
+  if (/(?:^|\W)55\+|\b(?:sun city|solera|active adult)\b/.test(t)) {
+    return "55plus";
+  }
   if (/\b(country club|luxury|estate|gated)\b/.test(t)) return "luxury";
   if (/\b(buy|purchase|looking for|homes? for sale)\b/.test(t)) return "buy";
   return "general";
+}
+
+const INTENT_SET = new Set<ChatIntent>([
+  "buy",
+  "sell",
+  "relocate",
+  "55plus",
+  "luxury",
+  "valuation",
+  "tour",
+  "general",
+]);
+
+/** Merge POSTed signal batches from other instances into this process buffer. */
+export function ingestChatSignals(
+  batch: Array<Partial<ChatSignal> & { promptPreview?: string }>,
+): number {
+  let added = 0;
+  for (const item of batch.slice(0, 50)) {
+    if (!item || typeof item.promptPreview !== "string") continue;
+    const prompt = item.promptPreview.slice(0, 180);
+    const intent =
+      item.intent && INTENT_SET.has(item.intent as ChatIntent)
+        ? (item.intent as ChatIntent)
+        : detectIntent(prompt);
+    signals.unshift({
+      id:
+        typeof item.id === "string"
+          ? item.id
+          : `sig_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 8)}`,
+      at: typeof item.at === "string" ? item.at : new Date().toISOString(),
+      path: typeof item.path === "string" ? item.path : undefined,
+      intent,
+      promptPreview: prompt,
+      replyPreview:
+        typeof item.replyPreview === "string"
+          ? item.replyPreview.slice(0, 180)
+          : undefined,
+      latencyMs:
+        typeof item.latencyMs === "number" ? item.latencyMs : undefined,
+      model: typeof item.model === "string" ? item.model : undefined,
+    });
+    added += 1;
+  }
+  if (signals.length > MAX_SIGNALS) signals.length = MAX_SIGNALS;
+  return added;
 }
 
 export function recordChatSignal(input: {

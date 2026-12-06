@@ -177,29 +177,29 @@ Specialized services include: buyer and seller representation, luxury home sales
 Dr. Jan's approach is simple: treat every client like family, know the market inside and out, and never stop working until the deal closes successfully.`,
 
   // Section 3: Where - Areas served (~250 words)
-  whereWeServe: `Dr. Jan serves the entire Las Vegas Valley with specialized knowledge of Las Vegas, Summerlin, Henderson, North Las Vegas, and all of Clark County. Neighborhood expertise includes Summerlin's master-planned communities, Henderson's Green Valley and Inspirada, the luxury enclaves of The Ridges and Southern Highlands, Centennial Hills and Skye Canyon, and affordable options in Mountains Edge and North Las Vegas.
+  whereWeServe: `anthemhenderson.com is exclusive to Anthem Henderson. Dr. Jan Duffy specializes in the six Anthem villages — Sun City Anthem, Solera at Anthem, Anthem Country Club, Anthem Highlands, Coventry, and Madeira Canyon — with village matching, floor-plan comps, and lot-position pricing.
 
-55+ active adult community specialization covers Sun City Summerlin (Nevada's largest 55+ community), Sun City Anthem in Henderson, Del Webb Lake Las Vegas, and Solera at Anthem. Investment property expertise spans single-family rentals, multi-family opportunities, and short-term rental analysis across the Las Vegas metro area.
+55+ dual-path expertise compares resort-scale Sun City Anthem with smaller guard-gated Solera. Luxury work centers on Anthem Country Club estates, membership paths, and private showings. Greater Henderson context is used only to position Anthem comps — not to dilute Anthem focus.
 
-Office located at 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Available Monday through Friday 9am-6pm, Saturday 10am-4pm, and Sunday by appointment. Call (702) 500-0453 for a free consultation or visit anthemhenderson.com for Anthem Henderson homes today.`,
+Office located at 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Available Monday through Friday 9am-6pm, Saturday 10am-4pm, and Sunday by appointment. Call (702) 500-0453 or visit anthemhenderson.com for Anthem Henderson homes today.`,
 };
 
 // FAQ Schema for GBP Q&A section
 export const gbpFAQs = [
   {
-    question: "What areas does Dr. Jan Duffy serve in Las Vegas?",
+    question: "What areas does Dr. Jan Duffy serve?",
     answer:
-      "Dr. Jan serves all of Las Vegas, Summerlin, Henderson, North Las Vegas, and Clark County. Specialized neighborhood expertise includes Summerlin, Green Valley, The Ridges, Southern Highlands, Centennial Hills, Skye Canyon, Inspirada, and Mountains Edge.",
+      "anthemhenderson.com focuses exclusively on Anthem Henderson — Sun City Anthem, Solera at Anthem, Anthem Country Club, Anthem Highlands, Coventry, and Madeira Canyon. Call (702) 500-0453 for Anthem village matching.",
   },
   {
     question: "Does Dr. Jan help buyers relocating from California?",
     answer:
-      "Yes! California relocation is a specialty. Dr. Jan helps CA buyers understand Nevada's 0% state income tax advantage, compare home values (40-60% lower than comparable CA properties), and find the perfect Las Vegas neighborhood. Call (702) 500-0453 for California relocation assistance.",
+      "Yes. California buyers relocating into Anthem get remote tours, village matching, Nevada tax context, and closing coordination. Call (702) 500-0453.",
   },
   {
     question: "What 55+ communities does Dr. Jan specialize in?",
     answer:
-      "Dr. Jan specializes in Sun City Summerlin (Nevada's largest 55+ community with 7,700+ homes), Sun City Anthem in Henderson, Del Webb Lake Las Vegas, and Solera at Anthem. Each community offers different amenities and price points for active adult living.",
+      "On this site, the 55+ dual path is Sun City Anthem and Solera at Anthem — amenity scale, dues, and floor-plan velocity compared side by side. Call (702) 500-0453 for a dual-path tour.",
   },
   {
     question: "Does Dr. Jan help with new construction?",

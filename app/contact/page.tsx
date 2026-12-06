@@ -53,11 +53,12 @@ export default function ContactPage() {
               Dr. Jan Duffy, REALTOR®
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
-              Contact Dr. Jan Duffy
+              Contact Your Anthem Henderson REALTOR®
             </h1>
             <p className="text-xl text-slate-600 max-w-2xl mx-auto">
-              Questions about Las Vegas real estate? Dr. Jan Duffy is here to
-              help. Schedule an appointment or reach out directly.
+              Buying or selling in Anthem? Call Dr. Jan Duffy for village
+              matching, floor-plan comps, and private showings — Sun City
+              Anthem, Solera, Country Club, Highlands, and more.
             </p>
           </div>
 
@@ -68,11 +69,10 @@ export default function ContactPage() {
                 Get In Touch
               </h2>
               <p className="text-slate-700 mb-8">
-                Whether you're buying your first home, selling a luxury
-                property, or exploring investment opportunities, I'm here to
-                provide expert guidance as a Las Vegas REALTOR®. Licensed since
-                2008 · 35 years in Las Vegas with $127M+ in Dr. Duffy Group
-                career sales.
+                This practice is exclusive to Anthem Henderson. Licensed since
+                2008 · 35 years in Las Vegas — with Anthem village matching,
+                floor-plan comps, and 55+ dual-path tours that valley-general
+                agents skip.
               </p>
 
               {/* NAP Information */}

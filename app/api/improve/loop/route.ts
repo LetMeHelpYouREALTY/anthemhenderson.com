@@ -1,5 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
-import { listChatSignals, summarizeChatIntents } from "@/lib/chat/signals";
+import {
+  ingestChatSignals,
+  listChatSignals,
+  summarizeChatIntents,
+} from "@/lib/chat/signals";
 import { buildScorecard } from "@/lib/improve/luxury-engagement-score";
 
 const SITE = "https://www.anthemhenderson.com";
@@ -22,18 +26,26 @@ async function fetchText(
   }
 }
 
+function isAuthorized(request: NextRequest): boolean {
+  const required = process.env.IMPROVE_LOOP_TOKEN;
+  // Production must set a token — never expose chat previews publicly
+  if (!required) {
+    return process.env.NODE_ENV !== "production";
+  }
+  const auth = request.headers.get("authorization") || "";
+  return auth === `Bearer ${required}`;
+}
+
 /**
  * Self-improvement loop endpoint.
  * GET: score live site + chat intents, return next recommended fix.
- * Auth: optional IMPROVE_LOOP_TOKEN via Authorization: Bearer …
+ * POST: ingest chat signal batches from other instances.
+ * Auth: IMPROVE_LOOP_TOKEN via Authorization: Bearer … (required in production)
  */
 export async function GET(request: NextRequest) {
-  const required = process.env.IMPROVE_LOOP_TOKEN;
-  if (required) {
-    const auth = request.headers.get("authorization") || "";
-    if (auth !== `Bearer ${required}`) {
-      return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-    }
+  const authorized = isAuthorized(request);
+  if (!authorized && process.env.NODE_ENV === "production") {
+    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 
   const [home, robots, llms] = await Promise.all([
@@ -72,7 +84,15 @@ export async function GET(request: NextRequest) {
   return NextResponse.json({
     ok: true,
     scorecard,
-    recentSignals: listChatSignals(25),
+    // Never leak prompt/reply previews without auth
+    recentSignals: authorized
+      ? listChatSignals(25)
+      : listChatSignals(25).map(({ intent, at, path, latencyMs }) => ({
+          intent,
+          at,
+          path,
+          latencyMs,
+        })),
     verify: {
       homeStatus: home.status,
       robotsStatus: robots.status,
@@ -84,4 +104,23 @@ export async function GET(request: NextRequest) {
       next: scorecard.topRecommendation,
     },
   });
+}
+
+export async function POST(request: NextRequest) {
+  if (!isAuthorized(request)) {
+    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  }
+
+  try {
+    const body = await request.json();
+    const batch = Array.isArray(body?.signals) ? body.signals : [];
+    const added = ingestChatSignals(batch);
+    return NextResponse.json({
+      ok: true,
+      added,
+      total: listChatSignals(200).length,
+    });
+  } catch {
+    return NextResponse.json({ error: "Invalid JSON body" }, { status: 400 });
+  }
 }
