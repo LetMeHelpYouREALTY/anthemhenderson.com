@@ -589,7 +589,7 @@ export default function Home() {
                 >
                   (702) 500-0453
                 </a>{" "}
-                · Mon–Fri 9am–6pm, Sat 10am–4pm, Sun by appointment
+                · Open 7 days a week, 8am–8pm
               </p>
               <div className="mt-6 overflow-hidden rounded-lg border border-border">
                 <iframe

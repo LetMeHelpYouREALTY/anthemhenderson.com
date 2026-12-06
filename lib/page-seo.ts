@@ -97,7 +97,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
       faqs: [
         {
           question: "How do I reach Dr. Jan Duffy?",
-          answer: `Call or text ${PHONE}. She answers her own phone. Office visits at ${officeInfo.address.full}, Mon–Fri 9am–6pm, Sat 10am–4pm.`,
+          answer: `Call or text ${PHONE}. She answers her own phone. Office visits at ${officeInfo.address.full}, open 7 days a week 8am–8pm.`,
         },
         ...anthemFaqs.slice(0, 2),
       ],

@@ -90,7 +90,7 @@ export default function ContactPage() {
                       (702) 500-0453
                     </a>
                     <p className="text-sm text-slate-500 mt-1">
-                      Available 7 days a week, 9am-6pm
+                      Available 7 days a week, 8am-8pm
                     </p>
                   </div>
                 </div>
@@ -132,12 +132,10 @@ export default function ContactPage() {
                       Office Hours
                     </h3>
                     <p className="text-slate-700">
-                      Monday - Friday: 9:00 AM - 6:00 PM
-                      <br />
-                      Saturday - Sunday: 10:00 AM - 4:00 PM
+                      Monday - Sunday: 8:00 AM - 8:00 PM
                     </p>
                     <p className="text-sm text-slate-500 mt-1">
-                      Available by appointment outside these hours
+                      Open 7 days a week
                     </p>
                   </div>
                 </div>
@@ -321,7 +319,7 @@ export default function ContactPage() {
                 },
                 {
                   q: "How quickly can you respond to inquiries?",
-                  a: "I typically respond to calls, texts, and emails within 2 hours during business hours (9am-6pm daily). For urgent matters, calling or texting (702) 500-0453 is the fastest way to reach me.",
+                  a: "I typically respond to calls, texts, and emails within 2 hours during business hours (8am-8pm daily). For urgent matters, calling or texting (702) 500-0453 is the fastest way to reach me.",
                 },
                 {
                   q: "Do you charge for consultations?",
