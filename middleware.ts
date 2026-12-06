@@ -8,11 +8,18 @@ import type { NextRequest } from "next/server";
  */
 function isSearchActionTemplateQuery(value: string | null): boolean {
   if (!value) return false;
-  const decoded = decodeURIComponent(value).trim();
+  let decoded = value;
+  try {
+    decoded = decodeURIComponent(value);
+  } catch {
+    // Literal "%" in query already-decoded params must not crash middleware
+    decoded = value;
+  }
+  const trimmed = decoded.trim();
   return (
-    decoded === "{search_term_string}" ||
-    decoded === "search_term_string" ||
-    /\{search_term_string\}/i.test(decoded)
+    trimmed === "{search_term_string}" ||
+    trimmed === "search_term_string" ||
+    /\{search_term_string\}/i.test(trimmed)
   );
 }
 

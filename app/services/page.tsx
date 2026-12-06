@@ -1,10 +1,6 @@
-import Navbar from "@/components/layouts/Navbar";
-import { createPageMetadata } from "@/lib/page-seo";
-import Footer from "@/components/layouts/Footer";
-import RealScoutListings from "@/components/realscout/RealScoutListings";
+import Image from "next/image";
 import Link from "next/link";
 import {
-  Home,
   TrendingUp,
   DollarSign,
   Building,
@@ -16,10 +12,13 @@ import {
   CheckCircle,
   Award,
   Shield,
-  Clock,
-  Heart,
   ArrowRight,
+  MapPin,
 } from "lucide-react";
+import Navbar from "@/components/layouts/Navbar";
+import { createPageMetadata } from "@/lib/page-seo";
+import Footer from "@/components/layouts/Footer";
+import RealScoutListings from "@/components/realscout/RealScoutListings";
 
 export const metadata = createPageMetadata("/services");
 
@@ -31,169 +30,169 @@ const servicesSchema = {
     name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
     telephone: "+17025000453",
   },
-  areaServed: "Las Vegas, Henderson, Summerlin, Clark County NV",
-  serviceType: "Real Estate Services",
+  areaServed: "Anthem Henderson, Henderson, NV",
+  serviceType: "Anthem Henderson Real Estate Services",
 };
 
 const coreServices = [
   {
-    icon: Home,
-    title: "Home Buying Services",
+    icon: MapPin,
+    title: "Anthem Village Matching",
     slug: "buyers",
     description:
-      "Expert guidance through every step of the home buying process. Free buyer representation—the seller pays the commission, so you get professional advocacy at no cost to you.",
+      "Map lifestyle to the right Anthem village first — Sun City Anthem, Solera, Country Club, Highlands, Coventry, or Madeira Canyon — before you tour a single address.",
     highlights: [
-      "Full MLS access",
-      "Expert negotiation",
-      "Contract protection",
-      "Closing coordination",
+      "Six-village map",
+      "Lifestyle fit",
+      "Tour sequencing",
+      "Buyer advocacy",
     ],
-    stats: { label: "Buyers Helped", value: "300+" },
+    stats: { label: "Anthem Focus", value: "Exclusive" },
   },
   {
     icon: TrendingUp,
-    title: "Home Selling Services",
+    title: "Anthem Seller Pricing",
     slug: "sellers",
     description:
-      "Maximize your home's value with professional marketing, accurate pricing, and expert negotiation from Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas.",
+      "List with floor-plan and lot-position comps — elevation, golf adjacency, and cul-de-sac premiums the way Anthem buyers actually bid.",
     highlights: [
-      "World-class marketing",
-      "Accurate pricing",
-      "Global exposure",
-      "Staging guidance",
+      "Floor-plan comps",
+      "Lot-position pricing",
+      "Anthem buyer pool",
+      "BHHS marketing",
     ],
-    stats: { label: "Homes Sold", value: "500+" },
+    stats: { label: "Pricing Method", value: "Anthem comps" },
   },
   {
     icon: Star,
-    title: "Luxury Home Services",
+    title: "Anthem Country Club Luxury",
     slug: "luxury-homes",
     description:
-      "Specialized expertise in Las Vegas luxury real estate. The Ridges, MacDonald Highlands, Southern Highlands, and the most prestigious communities in Southern Nevada.",
+      "Guard-gated ACC estates — private showings, membership path clarity, and offer strategy that respects dues and golf adjacency.",
     highlights: [
+      "Guard-gated access",
+      "Membership decode",
+      "Estate offers",
       "Discretion",
-      "Global buyer network",
-      "White-glove service",
-      "Premium marketing",
     ],
-    stats: { label: "Luxury Volume", value: "$45M+" },
+    stats: { label: "Focus", value: "ACC + estates" },
   },
   {
-    icon: Building,
-    title: "New Construction Services",
-    slug: "new-construction",
+    icon: Users,
+    title: "55+ Dual-Path (SCA vs Solera)",
+    slug: "55-plus-communities",
     description:
-      "Free buyer representation on any new construction purchase. The builder pays—you get contract review, upgrade negotiation, and construction monitoring at no cost.",
+      "Side-by-side Del Webb tours of resort-scale Sun City Anthem and smaller guard-gated Solera — amenities, dues, and which floor plans move.",
     highlights: [
-      "Free representation",
-      "Upgrade negotiation",
-      "Contract review",
-      "Construction oversight",
+      "Sun City Anthem",
+      "Solera at Anthem",
+      "Amenity compare",
+      "HOA clarity",
     ],
-    stats: { label: "New Builds", value: "150+" },
+    stats: { label: "55+ Paths", value: "2 Anthem" },
   },
 ];
 
 const specializedServices = [
   {
-    icon: DollarSign,
-    title: "Investment Property Consulting",
-    slug: "investment-properties",
+    icon: Calculator,
+    title: "Anthem Home Valuation",
+    slug: "home-valuation",
     description:
-      "Strategic consulting for rental properties, fix-and-flip opportunities, and portfolio building. Las Vegas offers some of the best rental yields in the country.",
+      "Live Anthem comps by village, floor plan, and lot position — not Las Vegas Valley medians.",
     highlights: [
-      "ROI analysis",
-      "Market research",
-      "1031 exchange help",
-      "Property management referrals",
+      "Village-level comps",
+      "Floor-plan premiums",
+      "Lot position",
+      "Seller CMA",
     ],
   },
   {
     icon: Plane,
-    title: "Relocation Services",
+    title: "Relocate Into Anthem",
     slug: "relocation",
     description:
-      "Comprehensive relocation assistance for moves to Las Vegas. Dr. Jan's nationwide referral network makes interstate transitions seamless.",
+      "Out-of-state buyers landing in Anthem Henderson — remote tours, village matching, and Nevada closing coordination.",
     highlights: [
-      "Neighborhood matching",
-      "School research",
-      "Remote buying",
-      "Moving coordination",
+      "Remote Anthem tours",
+      "Village matching",
+      "Tax context (NV)",
+      "Closing support",
     ],
   },
   {
-    icon: Users,
-    title: "55+ Community Specialist",
-    slug: "55-plus-communities",
+    icon: Building,
+    title: "Anthem New Construction & Resale",
+    slug: "new-construction",
     description:
-      "Expert guidance for active adult communities including Sun City Summerlin, Sun City Anthem, Del Webb Lake Las Vegas, and other premier 55+ communities in Las Vegas.",
+      "Resale and remaining new inventory inside Anthem — contract review, upgrade negotiation, and village HOA readiness.",
     highlights: [
-      "Community tours",
-      "HOA analysis",
-      "Amenity comparisons",
-      "Resale insights",
+      "Anthem resale focus",
+      "Contract review",
+      "Upgrade guidance",
+      "HOA readiness",
     ],
   },
   {
-    icon: Calculator,
-    title: "Home Valuation Services",
-    slug: "home-valuation",
+    icon: DollarSign,
+    title: "Anthem Investment Reads",
+    slug: "investment-properties",
     description:
-      "Free, no-obligation home valuations using current MLS data, recent comparable sales, and deep local market knowledge from licensed since 2008 · 35 years in Las Vegas.",
+      "Hold vs sell analysis for Anthem floor plans — HOA impact, rental rules by village, and comps that matter locally.",
     highlights: [
-      "Accurate pricing",
-      "No obligation",
-      "Detailed analysis",
-      "Market trends",
+      "Village rental rules",
+      "HOA impact",
+      "Hold vs sell",
+      "Local comps",
     ],
   },
 ];
 
 const buyerTypes = [
   {
-    title: "California Relocators",
+    title: "California → Anthem Relocators",
     href: "/buyers/california-relocator",
     description:
-      "Moving from CA? Save on state income tax and enjoy 40-60% lower home prices.",
+      "Land in Anthem Henderson with village matching, remote tours, and Nevada closing support.",
   },
   {
-    title: "First-Time Home Buyers",
+    title: "Anthem First Purchase",
     href: "/buyers/first-time-buyers",
     description:
-      "FHA, VA, down payment assistance, and step-by-step guidance for your first purchase.",
+      "First Anthem buy — financing paths, HOA education, and village fit before you write an offer.",
   },
   {
-    title: "Luxury Home Buyers",
+    title: "Anthem Country Club Buyers",
     href: "/buyers/luxury-homes-las-vegas",
     description:
-      "Guard-gated estates, Strip views, custom builds, and discrete representation.",
+      "Guard-gated ACC estates with private showings and membership-path clarity.",
   },
 ];
 
 const sellerTypes = [
   {
-    title: "Move-Up Sellers",
+    title: "Anthem Move-Up Sellers",
     href: "/sellers/move-up",
     description:
-      "Leverage your equity to upgrade your lifestyle with coordinated buy-and-sell.",
+      "Sell one Anthem village and buy another — coordinated timing and floor-plan comps.",
   },
   {
-    title: "Downsizing Sellers",
+    title: "Anthem 55+ Downsizers",
     href: "/sellers/downsizing",
     description:
-      "Extract equity and transition to low-maintenance living in 55+ communities.",
+      "Exit a larger Anthem home into Sun City Anthem or Solera with clear dues math.",
   },
   {
-    title: "Divorce & Probate Sales",
+    title: "Divorce & Probate in Anthem",
     href: "/sellers/divorce-probate",
     description:
-      "Sensitive situations handled with discretion, fairness, and legal coordination.",
+      "Sensitive Anthem sales with discretion, fair pricing, and legal coordination.",
   },
   {
-    title: "Relocation Sellers",
+    title: "Out-of-State Anthem Sellers",
     href: "/sellers/relocation",
     description:
-      "Selling from out of state? Remote coordination with referral network support.",
+      "List and close an Anthem home remotely with local showings and BHHS marketing.",
   },
 ];
 
@@ -205,49 +204,61 @@ export default function ServicesPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesSchema) }}
       />
       <Navbar />
-      <main className="pt-24 pb-16">
-        <div className="container mx-auto px-4">
-          {/* Hero */}
-          <div className="max-w-4xl mx-auto text-center mb-16">
-            <div className="inline-block bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
-              Dr. Jan Duffy, REALTOR®
-            </div>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
-              Las Vegas Real Estate Services
-            </h1>
-            <p className="text-xl text-slate-600 mb-8">
-              Comprehensive real estate solutions from Dr. Jan Duffy, a Las
-              Vegas REALTOR® licensed since 2008 · 35 years in Las Vegas.
-              Whether you're buying your first home, selling a luxury estate, or
-              relocating from California, you'll receive expert guidance every
-              step of the way.
+      <main className="pb-16">
+        <section className="relative w-full overflow-hidden">
+          <div className="absolute inset-0">
+            <Image
+              src="/images/services/anthem-realtor-services-h3.jpg"
+              alt="Anthem Henderson realtor consultation with community map and floor plans"
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover object-center"
+            />
+            <div
+              aria-hidden="true"
+              className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/35"
+            />
+          </div>
+          <div className="relative mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28 text-center">
+            <p className="mb-3 text-sm font-semibold text-primary">
+              Anthem Henderson exclusive
             </p>
-            <div className="flex flex-wrap justify-center gap-6 text-sm">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
+              Anthem Henderson Realtor Services
+            </h1>
+            <p className="text-xl text-white/90 mb-8 max-w-3xl mx-auto">
+              Village matching, floor-plan comps, 55+ dual-path tours, and
+              Country Club offer strategy — services built for Anthem, not
+              generic valley brokerage.
+            </p>
+            <div className="flex flex-wrap justify-center gap-6 text-sm text-white/90">
               <div className="flex items-center">
-                <CheckCircle className="h-5 w-5 text-green-500 mr-2" />
+                <CheckCircle className="h-5 w-5 text-green-400 mr-2" />
                 <span>Licensed Since 2008</span>
               </div>
               <div className="flex items-center">
-                <CheckCircle className="h-5 w-5 text-green-500 mr-2" />
-                <span>$127M+ in Team Career Sales</span>
+                <CheckCircle className="h-5 w-5 text-green-400 mr-2" />
+                <span>Anthem village specialist</span>
               </div>
               <div className="flex items-center">
-                <CheckCircle className="h-5 w-5 text-green-500 mr-2" />
-                <span>500+ Team Sales</span>
+                <CheckCircle className="h-5 w-5 text-green-400 mr-2" />
+                <span>(702) 500-0453</span>
               </div>
             </div>
           </div>
+        </section>
 
+        <div className="container mx-auto px-4 pt-12">
           {/* Core Services Section */}
           <section className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              Core Real Estate Services
+              Core Anthem realtor services
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              These foundational services cover the majority of real estate
-              transactions in Las Vegas. Each service is delivered with the
-              professionalism, resources, and ethical standards Dr. Jan Duffy
-              has brought to clients since 2008.
+              Built for Anthem Henderson only — village matching, comps by floor
+              plan and lot position, 55+ dual-path tours, and Country Club offer
+              strategy.
             </p>
             <div className="grid md:grid-cols-2 gap-6">
               {coreServices.map((service) => {

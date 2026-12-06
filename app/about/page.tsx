@@ -49,13 +49,13 @@ const personSchema = {
     credentialNumber: "S.0197614.LLC",
   },
   knowsAbout: [
-    "Las Vegas real estate",
-    "Henderson properties",
-    "Summerlin homes",
-    "Luxury real estate",
-    "Investment properties",
-    "55+ communities",
-    "California relocation",
+    "Anthem Henderson real estate",
+    "Sun City Anthem",
+    "Solera at Anthem",
+    "Anthem Country Club",
+    "Anthem Highlands",
+    "55+ communities in Anthem",
+    "California relocation to Anthem Henderson",
   ],
 };
 
@@ -336,14 +336,13 @@ export default function AboutPage() {
           {/* Areas Served */}
           <section className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4 text-center">
-              Areas Served by Dr. Jan Duffy
+              Anthem Henderson villages Dr. Jan works
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Dr. Jan Duffy serves the entire Las Vegas Valley with specialized
-              knowledge of each neighborhood's unique characteristics, price
-              points, and lifestyle offerings. From luxury estates in The Ridges
-              to affordable new construction in North Las Vegas, she provides
-              expert guidance wherever you want to buy or sell.
+              This site is exclusive to Anthem Henderson. Dr. Jan matches buyers
+              and sellers across Sun City Anthem, Solera, Country Club,
+              Highlands, Coventry, and Madeira Canyon — with comps by floor plan
+              and lot position, not valley-wide averages.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               {areasServed.map((area) => (
@@ -361,8 +360,7 @@ export default function AboutPage() {
                 href="/neighborhoods"
                 className="text-blue-600 font-semibold hover:text-blue-700 inline-flex items-center"
               >
-                Explore All Neighborhoods{" "}
-                <ArrowRight className="h-4 w-4 ml-2" />
+                Explore Anthem villages <ArrowRight className="h-4 w-4 ml-2" />
               </Link>
             </div>
           </section>

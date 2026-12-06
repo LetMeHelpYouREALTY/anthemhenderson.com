@@ -285,8 +285,8 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   ),
   "/neighborhoods": page(
     "/neighborhoods",
-    "Anthem & Henderson Neighborhoods",
-    `Explore Anthem Henderson sub-communities and greater Henderson neighborhoods with Dr. Jan Duffy.`,
+    "Anthem Henderson Neighborhoods — Six Villages",
+    `Exclusive Anthem Henderson villages: Sun City Anthem, Solera, Country Club, Highlands, Coventry, Madeira Canyon. Call ${PHONE}.`,
     crumbs({ name: "Neighborhoods", url: "/neighborhoods" }),
   ),
   "/neighborhoods/henderson": page(

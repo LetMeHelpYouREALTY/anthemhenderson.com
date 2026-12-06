@@ -1,152 +1,89 @@
+import Image from "next/image";
+import Link from "next/link";
+import { MapPin, Phone, Home, Users } from "lucide-react";
 import Navbar from "@/components/layouts/Navbar";
-import { createPageMetadata } from "@/lib/page-seo";
 import Footer from "@/components/layouts/Footer";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
-import Link from "next/link";
-import { MapPin, Phone, Home, Users, GraduationCap } from "lucide-react";
+import { createPageMetadata } from "@/lib/page-seo";
 
 export const metadata = createPageMetadata("/neighborhoods");
 
-const neighborhoods = [
+/** Anthem Henderson villages — exclusive focus for this site */
+const anthemVillages = [
   {
-    name: "Summerlin",
-    slug: "summerlin",
-    medianPrice: "$625,000",
-    priceChange: "+6.8%",
+    name: "Sun City Anthem",
+    href: "/55-plus-communities/sun-city-anthem",
+    medianPrice: "Live comps",
     description:
-      "Premier master-planned community with parks, trails, and nearby public schools",
+      "Del Webb 55+ resort community — 7,000+ homes, Anthem Center amenities, and the floor plans buyers compare first.",
     highlights: [
-      "150+ Parks",
-      "Nearby Public Schools",
-      "Red Rock Views",
-      "Downtown Summerlin",
+      "55+ Del Webb",
+      "Anthem Center",
+      "Golf adjacency",
+      "HOA clarity",
     ],
-    bestFor: "Families, professionals, outdoor enthusiasts",
+    image: "/images/neighborhoods/anthem-55plus-h3.jpg",
+    imageAlt: "Sun City Anthem recreation center and pool terrace in Henderson",
   },
   {
-    name: "Henderson",
-    slug: "henderson",
-    medianPrice: "$485,000",
-    priceChange: "+5.1%",
+    name: "Solera at Anthem",
+    href: "/55-plus-communities/solera-anthem",
+    medianPrice: "Live comps",
     description:
-      "Nevada's second-largest city known for parks, schools, and master-planned living",
+      "Smaller guard-gated 55+ enclave inside Anthem — quieter scale than Sun City with its own amenity loop.",
     highlights: [
-      "Public Crime Maps",
-      "Nearby Public Schools",
-      "Lake Las Vegas",
-      "Green Valley",
+      "Guard-gated 55+",
+      "Compact footprint",
+      "Lower dues path",
+      "Foothill setting",
     ],
-    bestFor: "Families, retirees, commuters",
+    image: "/images/neighborhoods/anthem-55plus-h3.jpg",
+    imageAlt: "Solera at Anthem style 55+ homes in Henderson foothills",
   },
   {
-    name: "Green Valley",
-    slug: "green-valley",
-    medianPrice: "$520,000",
-    priceChange: "+4.8%",
+    name: "Anthem Country Club",
+    href: "/luxury-homes",
+    medianPrice: "Estate comps",
     description:
-      "Established Henderson community with mature landscaping and excellent amenities",
+      "Guard-gated golf estates — membership options, cul-de-sac premiums, and offer strategy that matches ACC dues reality.",
     highlights: [
-      "Golf Courses",
-      "Walking Trails",
-      "The District",
-      "Mature Trees",
+      "Guard-gated",
+      "Golf estates",
+      "Custom & semi-custom",
+      "Private showings",
     ],
-    bestFor: "Established families, golfers, professionals",
+    image: "/images/neighborhoods/anthem-country-club-h2.jpg",
+    imageAlt: "Anthem Country Club fairway and luxury homes at golden hour",
   },
   {
-    name: "The Ridges",
-    slug: "the-ridges",
-    medianPrice: "$2,500,000",
-    priceChange: "+8.5%",
+    name: "Anthem Highlands",
+    href: "/neighborhoods/henderson",
+    medianPrice: "Live comps",
     description:
-      "Ultra-luxury guard-gated community with custom estates and celebrity residents",
+      "Foothill family homes with McCullough views — lot position and elevation swing pricing more than valley averages.",
     highlights: [
-      "Guard-Gated",
-      "Custom Estates",
-      "Bear's Best Golf",
-      "Strip Views",
+      "Foothill lots",
+      "View premiums",
+      "Village matching",
+      "Floor-plan comps",
     ],
-    bestFor: "Luxury buyers, celebrities, executives",
+    image: "/images/neighborhoods/anthem-highlands-h3.jpg",
+    imageAlt: "Anthem Highlands foothill homes overlooking Henderson",
   },
   {
-    name: "Southern Highlands",
-    slug: "southern-highlands",
-    medianPrice: "$750,000",
-    priceChange: "+7.2%",
+    name: "Coventry & Madeira Canyon",
+    href: "/neighborhoods/henderson",
+    medianPrice: "Live comps",
     description:
-      "Master-planned luxury community with championship golf and mountain views",
+      "Anthem family villages for move-up buyers — trail access, cul-de-sac inventory, and comps by lot position.",
     highlights: [
-      "Golf Community",
-      "Guard-Gated",
-      "Mountain Views",
-      "Luxury Amenities",
+      "Family villages",
+      "Trail access",
+      "Cul-de-sac inventory",
+      "Anthem HOA map",
     ],
-    bestFor: "Golfers, luxury buyers, families",
-  },
-  {
-    name: "North Las Vegas",
-    slug: "north-las-vegas",
-    medianPrice: "$385,000",
-    priceChange: "+3.2%",
-    description:
-      "Rapidly growing area with affordable new construction communities",
-    highlights: ["New Construction", "Affordable", "Growing Area"],
-    bestFor: "First-time buyers, move-up buyers, investors",
-  },
-  {
-    name: "Skye Canyon",
-    slug: "skye-canyon",
-    medianPrice: "$550,000",
-    priceChange: "+5.5%",
-    description:
-      "Newer master-planned community in northwest Las Vegas with mountain views",
-    highlights: [
-      "New Homes",
-      "Mountain Views",
-      "Skye Center",
-      "Nearby public schools",
-    ],
-    bestFor: "Move-up buyers, outdoor enthusiasts, commuters",
-  },
-  {
-    name: "Centennial Hills",
-    slug: "centennial-hills",
-    medianPrice: "$495,000",
-    priceChange: "+4.8%",
-    description:
-      "Northwest Las Vegas community with mountain proximity and family amenities",
-    highlights: ["Mountain Access", "Parks", "Shopping"],
-    bestFor: "Families, outdoor lovers, professionals",
-  },
-  {
-    name: "Inspirada",
-    slug: "inspirada",
-    medianPrice: "$525,000",
-    priceChange: "+5.0%",
-    description:
-      "Henderson master-planned community with resort-style living and modern homes",
-    highlights: [
-      "Resort Pools",
-      "Walking Trails",
-      "New Construction",
-      "Nearby public schools",
-    ],
-    bestFor: "Families, active adults, new home buyers",
-  },
-  {
-    name: "Mountains Edge",
-    slug: "mountains-edge",
-    medianPrice: "$475,000",
-    priceChange: "+4.5%",
-    description:
-      "Southwest Las Vegas master-planned community with mountain views and parks",
-    highlights: [
-      "Mountain Views",
-      "Parks",
-      "Growing Area",
-      "Affordable Luxury",
-    ],
-    bestFor: "Families, commuters, value-seekers",
+    image: "/images/neighborhoods/anthem-listings-h2.jpg",
+    imageAlt: "Anthem Henderson residential street with mountain backdrop",
   },
 ];
 
@@ -154,124 +91,145 @@ export default function NeighborhoodsPage() {
   return (
     <>
       <Navbar />
-      <main className="pt-24 pb-16">
-        <div className="container mx-auto px-4">
-          {/* Hero */}
-          <div className="max-w-4xl mx-auto text-center mb-16">
-            <div className="inline-block bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
-              Dr. Jan Duffy, REALTOR®
-            </div>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
-              Las Vegas & Henderson Neighborhoods
+      <main className="pb-16">
+        {/* H1 hero with Anthem photo */}
+        <section className="relative w-full overflow-hidden">
+          <div className="absolute inset-0">
+            <Image
+              src="/images/hero/anthem-henderson-hero-h1.jpg"
+              alt="Anthem Henderson foothill neighborhoods with McCullough Range views"
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover object-center"
+            />
+            <div
+              aria-hidden="true"
+              className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/55 to-black/30"
+            />
+          </div>
+          <div className="relative mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28">
+            <p className="mb-3 text-sm font-semibold text-primary">
+              Anthem Henderson villages
+            </p>
+            <h1 className="max-w-3xl text-4xl font-bold tracking-tight text-white md:text-5xl lg:text-6xl">
+              Anthem Henderson Neighborhoods
             </h1>
-            <p className="text-xl text-slate-600">
-              Explore the best communities in Southern Nevada with Dr. Jan
-              Duffy, your neighborhood expert
+            <p className="mt-4 max-w-2xl text-lg text-white/90">
+              Six villages. One master plan. Dr. Jan Duffy matches you to the
+              right Anthem street — Sun City, Solera, Country Club, Highlands,
+              Coventry, or Madeira Canyon — before the first tour.
             </p>
           </div>
+        </section>
 
-          {/* Neighborhood Grid */}
+        <div className="container mx-auto px-4 pt-12">
           <section className="mb-16 max-w-6xl mx-auto">
-            <div className="grid md:grid-cols-2 gap-6">
-              {neighborhoods.map((neighborhood) => (
+            <h2 className="text-3xl font-bold text-slate-900 mb-3 text-center">
+              Anthem villages Dr. Jan works every week
+            </h2>
+            <p className="text-slate-600 text-center max-w-3xl mx-auto mb-10">
+              This site is exclusive to Anthem Henderson. Compare villages by
+              lifestyle, dues structure, and lot position — not generic Las
+              Vegas metro averages.
+            </p>
+            <div className="grid md:grid-cols-2 gap-8">
+              {anthemVillages.map((village) => (
                 <Link
-                  key={neighborhood.slug}
-                  href={`/neighborhoods/${neighborhood.slug}`}
-                  className="bg-white border border-slate-200 rounded-lg p-6 hover:shadow-lg transition-all hover:border-blue-300 group"
+                  key={village.name}
+                  href={village.href}
+                  className="group overflow-hidden rounded-xl border border-slate-200 bg-white hover:border-blue-300 hover:shadow-lg transition-all"
                 >
-                  <div className="flex justify-between items-start mb-3">
-                    <div>
-                      <h2 className="text-xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">
-                        {neighborhood.name}
-                      </h2>
-                      <p className="text-sm text-slate-500">
-                        {neighborhood.bestFor}
-                      </p>
-                    </div>
-                    <div className="text-right">
-                      <div className="font-bold text-slate-900">
-                        {neighborhood.medianPrice}
-                      </div>
-                      <div className="text-sm text-green-600">
-                        {neighborhood.priceChange} YoY
-                      </div>
-                    </div>
+                  <div className="relative h-44 w-full">
+                    <Image
+                      src={village.image}
+                      alt={village.imageAlt}
+                      fill
+                      sizes="(max-width:768px) 100vw, 50vw"
+                      className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                    />
                   </div>
-                  <p className="text-slate-600 text-sm mb-4">
-                    {neighborhood.description}
-                  </p>
-                  <div className="flex flex-wrap gap-2">
-                    {neighborhood.highlights.map((highlight) => (
-                      <span
-                        key={highlight}
-                        className="bg-slate-100 text-slate-700 text-xs px-2 py-1 rounded"
-                      >
-                        {highlight}
+                  <div className="p-6">
+                    <div className="flex justify-between items-start mb-2">
+                      <h3 className="text-xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">
+                        {village.name}
+                      </h3>
+                      <span className="text-sm font-semibold text-slate-700">
+                        {village.medianPrice}
                       </span>
-                    ))}
+                    </div>
+                    <p className="text-slate-600 text-sm mb-4">
+                      {village.description}
+                    </p>
+                    <div className="flex flex-wrap gap-2">
+                      {village.highlights.map((highlight) => (
+                        <span
+                          key={highlight}
+                          className="bg-slate-100 text-slate-700 text-xs px-2 py-1 rounded"
+                        >
+                          {highlight}
+                        </span>
+                      ))}
+                    </div>
                   </div>
                 </Link>
               ))}
             </div>
           </section>
 
-          {/* Expert Quote */}
           <section className="mb-16 max-w-4xl mx-auto">
             <div className="bg-slate-50 rounded-lg p-8">
               <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Every Las Vegas neighborhood has its own personality. Whether
-                you want the parks of Summerlin, the established charm of Green
-                Valley, or the luxury of The Ridges, I'll help you find the
-                community that matches your lifestyle. That's the
-                difference—personalized guidance backed by local expertise."
+                &ldquo;Anthem is not one neighborhood — it is six villages with
+                different dues, elevations, and buyer pools. I start with
+                village fit, then floor-plan comps, then the offer. That is how
+                Anthem deals stick.&rdquo;
               </blockquote>
               <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, REALTOR®
+                — Dr. Jan Duffy, REALTOR® · Anthem Henderson
               </cite>
             </div>
           </section>
 
-          {/* Neighborhood Services */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Neighborhood Services
+              Anthem-only realtor services
             </h2>
             <div className="grid md:grid-cols-3 gap-6">
               <div className="text-center">
                 <MapPin className="h-12 w-12 text-blue-400 mx-auto mb-3" />
-                <h3 className="font-bold mb-2">Area Tours</h3>
+                <h3 className="font-bold mb-2">Village matching tours</h3>
                 <p className="text-slate-400 text-sm">
-                  Personalized neighborhood tours to help you experience each
-                  community firsthand
+                  Side-by-side Sun City Anthem vs Solera, Highlands vs Coventry
+                  — before you waste a weekend on the wrong street.
                 </p>
               </div>
               <div className="text-center">
-                <GraduationCap className="h-12 w-12 text-blue-400 mx-auto mb-3" />
-                <h3 className="font-bold mb-2">School Research</h3>
+                <Users className="h-12 w-12 text-blue-400 mx-auto mb-3" />
+                <h3 className="font-bold mb-2">HOA & dues decode</h3>
                 <p className="text-slate-400 text-sm">
-                  Detailed school district information, ratings, and enrollment
-                  guidance
+                  Anthem master association plus village HOAs, Country Club
+                  membership paths, and what actually transfers at close.
                 </p>
               </div>
               <div className="text-center">
                 <Home className="h-12 w-12 text-blue-400 mx-auto mb-3" />
-                <h3 className="font-bold mb-2">Home Matching</h3>
+                <h3 className="font-bold mb-2">Floor-plan & lot comps</h3>
                 <p className="text-slate-400 text-sm">
-                  Find homes that match your criteria in the neighborhoods you
-                  love
+                  Pricing by elevation, golf adjacency, cul-de-sac vs
+                  thoroughfare — the way Anthem buyers actually bid.
                 </p>
               </div>
             </div>
           </section>
 
-          {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Need Help Choosing a Neighborhood?
+              Ready to pick your Anthem village?
             </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Dr. Jan Duffy knows every Las Vegas community inside and out. Call
-              for personalized neighborhood recommendations.
+              Call Dr. Jan Duffy for Anthem-only village matching and live
+              floor-plan comps.
             </p>
             <a
               href="tel:+17025000453"
@@ -283,9 +241,8 @@ export default function NeighborhoodsPage() {
           </section>
         </div>
 
-        {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 2026
         </div>
       </main>
       <RealScoutListings />
