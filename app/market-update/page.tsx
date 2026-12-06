@@ -37,7 +37,7 @@ const articleSchema = {
   publisher: {
     "@type": "Organization",
     name: "Berkshire Hathaway HomeServices Nevada Properties",
-    url: "https://anthemhenderson.com",
+    url: "https://www.anthemhenderson.com",
   },
 };
 

@@ -30,7 +30,7 @@ const personSchema = {
     "Licensed real estate agent with Berkshire Hathaway HomeServices Nevada Properties, serving Las Vegas, Henderson, and Summerlin since 2008.",
   telephone: "+17025000453",
   email: "homes@heyberkshire.com",
-  url: "https://anthemhenderson.com/about",
+  url: "https://www.anthemhenderson.com/about",
   worksFor: {
     "@type": "RealEstateAgent",
     name: "Berkshire Hathaway HomeServices Nevada Properties",

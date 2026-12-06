@@ -1,9 +1,36 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
+/**
+ * Google sometimes crawls SearchAction urlTemplate literals
+ * (`/listings?q={search_term_string}`). Collapse those to the clean listings URL
+ * so GSC stops reporting them as "Page with redirect" / soft-404 crawl waste.
+ */
+function isSearchActionTemplateQuery(value: string | null): boolean {
+  if (!value) return false;
+  const decoded = decodeURIComponent(value).trim();
+  return (
+    decoded === "{search_term_string}" ||
+    decoded === "search_term_string" ||
+    /\{search_term_string\}/i.test(decoded)
+  );
+}
+
 export function middleware(request: NextRequest) {
   const hostname = request.headers.get("host") || "";
   const pathname = request.nextUrl.pathname || "/";
+  const searchParams = request.nextUrl.searchParams;
+
+  if (
+    pathname === "/listings" &&
+    isSearchActionTemplateQuery(searchParams.get("q"))
+  ) {
+    const clean = request.nextUrl.clone();
+    clean.search = "";
+    clean.pathname = "/listings";
+    return NextResponse.redirect(clean, 308);
+  }
+
   const response = NextResponse.next();
   response.headers.set("x-domain", hostname);
   response.headers.set("x-pathname", pathname);

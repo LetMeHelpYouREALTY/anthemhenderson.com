@@ -88,7 +88,7 @@ const localBusinessSchema = {
   description:
     "55+ community specialist helping active adults find their perfect Las Vegas retirement home",
   telephone: "(702) 500-0453",
-  url: "https://anthemhenderson.com/55-plus-communities",
+  url: "https://www.anthemhenderson.com/55-plus-communities",
   areaServed: {
     "@type": "City",
     name: "Las Vegas",
