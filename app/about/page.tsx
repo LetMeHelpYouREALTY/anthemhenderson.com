@@ -18,6 +18,7 @@ import {
   Clock,
   ArrowRight,
 } from "lucide-react";
+import { officeInfo, siteConfig } from "@/lib/site-config";
 
 export const metadata = createPageMetadata("/about");
 
@@ -31,17 +32,28 @@ const personSchema = {
     "Anthem Henderson REALTOR® with Berkshire Hathaway HomeServices Nevada Properties — village matching, floor-plan comps, and private showings across Sun City Anthem, Solera, Country Club, and Highlands.",
   telephone: "+17025000453",
   email: "homes@heyberkshire.com",
-  url: "https://www.anthemhenderson.com/about",
+  url: `${siteConfig.url}/about`,
   worksFor: {
     "@type": "RealEstateAgent",
-    name: "Berkshire Hathaway HomeServices Nevada Properties",
+    name: siteConfig.name,
+    url: siteConfig.websiteUri,
+    telephone: "+17025000453",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "9406 W Lake Mead Blvd, Suite 100",
-      addressLocality: "Las Vegas",
-      addressRegion: "NV",
-      postalCode: "89134",
+      streetAddress: officeInfo.address.street,
+      addressLocality: officeInfo.address.city,
+      addressRegion: officeInfo.address.state,
+      postalCode: officeInfo.address.zip,
+      addressCountry: "US",
     },
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: [...officeInfo.hours.days],
+        opens: officeInfo.hours.opens,
+        closes: officeInfo.hours.closes,
+      },
+    ],
   },
   hasCredential: {
     "@type": "EducationalOccupationalCredential",
@@ -195,14 +207,14 @@ export default function AboutPage() {
                     <div className="flex items-start text-slate-700">
                       <MapPin className="h-5 w-5 mr-3 text-blue-600 mt-0.5" />
                       <address className="not-italic">
-                        9406 W Lake Mead Blvd, Suite 100
+                        9406 W Lake Mead Blvd suite 100
                         <br />
                         Las Vegas, NV 89134
                       </address>
                     </div>
                     <div className="flex items-center text-slate-700">
                       <Clock className="h-5 w-5 mr-3 text-blue-600" />
-                      Open 7 days a week, 8am-8pm
+                      Open 7 days, {officeInfo.hours.display}
                     </div>
                   </div>
                 </div>

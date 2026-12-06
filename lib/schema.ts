@@ -114,7 +114,7 @@ export function generateRealEstateAgentSchema() {
       "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
       "BHHS Nevada Properties",
     ],
-    url: BASE_URL,
+    url: siteConfig.websiteUri,
     logo: `${BASE_URL}/realty/dr-jan-duffy.jpg`,
     image: `${BASE_URL}/realty/dr-jan-duffy.jpg`,
     description: siteConfig.description,
@@ -156,17 +156,9 @@ export function generateRealEstateAgentSchema() {
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
-        dayOfWeek: [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday",
-          "Sunday",
-        ],
-        opens: "08:00",
-        closes: "20:00",
+        dayOfWeek: [...officeInfo.hours.days],
+        opens: officeInfo.hours.opens,
+        closes: officeInfo.hours.closes,
       },
     ],
     hasCredential: {
@@ -282,7 +274,7 @@ export function generateWebSiteSchema() {
     "@type": "WebSite",
     "@id": `${BASE_URL}#website`,
     name: siteConfig.name,
-    url: BASE_URL,
+    url: siteConfig.websiteUri,
     description: siteConfig.description,
     publisher: {
       "@id": `${BASE_URL}#organization`,

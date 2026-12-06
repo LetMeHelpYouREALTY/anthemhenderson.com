@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import CalendlyWidget from "@/components/calendly/CalendlyWidget";
 import Link from "next/link";
+import { officeInfo, siteConfig } from "@/lib/site-config";
 
 export const metadata = createPageMetadata("/contact");
 
@@ -23,17 +24,26 @@ const contactSchema = {
   "@type": "ContactPage",
   mainEntity: {
     "@type": "RealEstateAgent",
-    name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
+    name: siteConfig.name,
     telephone: "+17025000453",
+    url: siteConfig.websiteUri,
     email: "homes@heyberkshire.com",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "9406 W Lake Mead Blvd, Suite 100",
-      addressLocality: "Las Vegas",
-      addressRegion: "NV",
-      postalCode: "89134",
+      streetAddress: officeInfo.address.street,
+      addressLocality: officeInfo.address.city,
+      addressRegion: officeInfo.address.state,
+      postalCode: officeInfo.address.zip,
       addressCountry: "US",
     },
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: [...officeInfo.hours.days],
+        opens: officeInfo.hours.opens,
+        closes: officeInfo.hours.closes,
+      },
+    ],
   },
 };
 
@@ -118,7 +128,7 @@ export default function ContactPage() {
                       Office Address
                     </h3>
                     <address className="not-italic text-slate-700">
-                      9406 W Lake Mead Blvd, Suite 100
+                      9406 W Lake Mead Blvd suite 100
                       <br />
                       Las Vegas, NV 89134
                     </address>
@@ -132,10 +142,10 @@ export default function ContactPage() {
                       Office Hours
                     </h3>
                     <p className="text-slate-700">
-                      Monday - Sunday: 8:00 AM - 8:00 PM
+                      {officeInfo.hours.displayLong}
                     </p>
                     <p className="text-sm text-slate-500 mt-1">
-                      Open 7 days a week
+                      Open 7 days a week, {officeInfo.hours.display}
                     </p>
                   </div>
                 </div>

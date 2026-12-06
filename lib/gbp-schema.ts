@@ -1,44 +1,44 @@
 // Google Business Profile Schema Data
 // Supports GBP ranking factors: Relevance, Distance, Prominence
 
-import { siteConfig } from "@/lib/site-config";
+import { officeInfo, siteConfig } from "@/lib/site-config";
 
 export const businessInfo = {
   // NAP - Must match GBP exactly
   name: "Anthem Henderson | Homes By Dr. Jan Duffy",
   address: {
-    streetAddress: "9406 W Lake Mead Blvd, Suite 100",
-    addressLocality: "Las Vegas",
-    addressRegion: "NV",
-    postalCode: "89134",
+    streetAddress: officeInfo.address.street,
+    addressLocality: officeInfo.address.city,
+    addressRegion: officeInfo.address.state,
+    postalCode: officeInfo.address.zip,
     addressCountry: "US",
   },
   phone: {
-    display: "(702) 500-0453",
+    display: officeInfo.phone,
     tel: "+17025000453",
   },
   email: "homes@heyberkshire.com",
-  url: siteConfig.url,
+  url: siteConfig.websiteUri,
 
   // Business Details
   license: "S.0197614.LLC",
   priceRange: "$$",
 
-  // Hours - Match GBP exactly
+  // Hours - Match GBP exactly (8:00 AM–8:00 PM, 7 days)
   hours: {
-    monday: "08:00-20:00",
-    tuesday: "08:00-20:00",
-    wednesday: "08:00-20:00",
-    thursday: "08:00-20:00",
-    friday: "08:00-20:00",
-    saturday: "08:00-20:00",
-    sunday: "08:00-20:00",
+    monday: `${officeInfo.hours.opens}-${officeInfo.hours.closes}`,
+    tuesday: `${officeInfo.hours.opens}-${officeInfo.hours.closes}`,
+    wednesday: `${officeInfo.hours.opens}-${officeInfo.hours.closes}`,
+    thursday: `${officeInfo.hours.opens}-${officeInfo.hours.closes}`,
+    friday: `${officeInfo.hours.opens}-${officeInfo.hours.closes}`,
+    saturday: `${officeInfo.hours.opens}-${officeInfo.hours.closes}`,
+    sunday: `${officeInfo.hours.opens}-${officeInfo.hours.closes}`,
   },
 
   // Geo coordinates — aligned with officeInfo in site-config
   geo: {
-    latitude: 36.1893,
-    longitude: -115.2821,
+    latitude: officeInfo.coordinates.lat,
+    longitude: officeInfo.coordinates.lng,
   },
 
   // Service areas — Anthem-first GEO
@@ -181,7 +181,7 @@ Dr. Jan's approach is simple: treat every client like family, know the market in
 
 55+ dual-path expertise compares resort-scale Sun City Anthem with smaller guard-gated Solera. Luxury work centers on Anthem Country Club estates, membership paths, and private showings. Greater Henderson context is used only to position Anthem comps — not to dilute Anthem focus.
 
-Office located at 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Available 7 days a week, 8am-8pm. Call (702) 500-0453 or visit anthemhenderson.com for Anthem Henderson homes today.`,
+Office located at 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134. Open 7 days, 8:00 AM-8:00 PM. Call (702) 500-0453 for Anthem Henderson homes today.`,
 };
 
 // FAQ Schema for GBP Q&A section
@@ -230,7 +230,7 @@ export const gbpFAQs = [
   {
     question: "How do I schedule a consultation with Dr. Jan Duffy?",
     answer:
-      "Call or text (702) 500-0453 for immediate assistance, or email homes@heyberkshire.com. Office visits available at 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Open 7 days a week, 8am-8pm.",
+      "Call or text (702) 500-0453 for immediate assistance, or email homes@heyberkshire.com. Office visits available at 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134. Open 7 days, 8:00 AM-8:00 PM.",
   },
   {
     question: "Does Dr. Jan help with investment properties in Las Vegas?",
@@ -263,17 +263,9 @@ export function generateLocalBusinessSchema() {
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
-        dayOfWeek: [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday",
-          "Sunday",
-        ],
-        opens: "08:00",
-        closes: "20:00",
+        dayOfWeek: [...officeInfo.hours.days],
+        opens: officeInfo.hours.opens,
+        closes: officeInfo.hours.closes,
       },
     ],
     areaServed: businessInfo.serviceAreas.map((area) => ({

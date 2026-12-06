@@ -17,6 +17,7 @@ import {
   CheckCircle,
   TrendingUp,
 } from "lucide-react";
+import { officeInfo, siteConfig } from "@/lib/site-config";
 
 export const metadata = createPageMetadata("/buyers/california-relocator");
 
@@ -70,18 +71,33 @@ const faqSchema = {
 const realEstateAgentSchema = {
   "@context": "https://schema.org",
   "@type": "RealEstateAgent",
-  name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
+  name: siteConfig.name,
   telephone: "+17025000453",
-  url: "https://www.anthemhenderson.com/buyers/california-relocator",
+  url: siteConfig.websiteUri,
   address: {
     "@type": "PostalAddress",
-    streetAddress: "9406 W Lake Mead Blvd, Suite 100",
-    addressLocality: "Las Vegas",
-    addressRegion: "NV",
-    postalCode: "89134",
+    streetAddress: officeInfo.address.street,
+    addressLocality: officeInfo.address.city,
+    addressRegion: officeInfo.address.state,
+    postalCode: officeInfo.address.zip,
+    addressCountry: "US",
   },
-  areaServed: ["Las Vegas", "Henderson", "Summerlin", "North Las Vegas"],
-  priceRange: "$350,000 - $10,000,000+",
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: [...officeInfo.hours.days],
+      opens: officeInfo.hours.opens,
+      closes: officeInfo.hours.closes,
+    },
+  ],
+  areaServed: [
+    "Anthem, Henderson, NV",
+    "Sun City Anthem",
+    "Solera at Anthem",
+    "Anthem Country Club",
+    "Anthem Highlands",
+  ],
+  priceRange: "$$",
 };
 
 export default function CaliforniaRelocatorPage() {

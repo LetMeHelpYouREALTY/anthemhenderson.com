@@ -25,6 +25,7 @@ import {
   generateLocalBusinessSchema,
   generateFAQSchema,
 } from "@/lib/gbp-schema";
+import { officeInfo } from "@/lib/site-config";
 
 export const metadata = createPageMetadata("/google-business");
 
@@ -137,27 +138,12 @@ export default function GoogleBusinessPage() {
                 </h2>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
-                <div>
-                  <span className="font-medium">Monday:</span> 8am - 8pm
-                </div>
-                <div>
-                  <span className="font-medium">Tuesday:</span> 8am - 8pm
-                </div>
-                <div>
-                  <span className="font-medium">Wednesday:</span> 8am - 8pm
-                </div>
-                <div>
-                  <span className="font-medium">Thursday:</span> 8am - 8pm
-                </div>
-                <div>
-                  <span className="font-medium">Friday:</span> 8am - 8pm
-                </div>
-                <div>
-                  <span className="font-medium">Saturday:</span> 8am - 8pm
-                </div>
-                <div>
-                  <span className="font-medium">Sunday:</span> 8am - 8pm
-                </div>
+                {officeInfo.hours.days.map((day) => (
+                  <div key={day}>
+                    <span className="font-medium">{day}:</span>{" "}
+                    {officeInfo.hours.display}
+                  </div>
+                ))}
               </div>
             </div>
           </section>

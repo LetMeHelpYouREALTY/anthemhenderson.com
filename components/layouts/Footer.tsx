@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Phone } from "lucide-react";
+import { officeInfo } from "@/lib/site-config";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -63,7 +64,7 @@ export default function Footer() {
               <p className="text-xs text-muted-foreground">
                 © {currentYear} Dr. Jan Duffy · Berkshire Hathaway HomeServices
                 Nevada Properties since September 2008 · License S.0197614.LLC ·
-                9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134
+                {officeInfo.address.full}
               </p>
             </div>
             <div className="flex items-center gap-2 text-xs text-muted-foreground">

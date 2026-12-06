@@ -9,9 +9,12 @@ export const siteConfig = {
   brandLine: "Anthem Henderson | Homes By Dr. Jan Duffy",
   brandName: "Anthem Henderson | Homes By Dr. Jan Duffy",
   shortName: "Anthem Henderson",
+  /** Canonical origin without trailing slash (path joins) */
   url: "https://www.anthemhenderson.com",
+  /** Must match Google Business Profile websiteUri exactly */
+  websiteUri: "https://www.anthemhenderson.com/",
   description:
-    "Anthem Henderson | Homes By Dr. Jan Duffy — search Sun City Anthem, Solera, Anthem Country Club, and Anthem Highlands. Dr. Jan Duffy, REALTOR®.",
+    "Anthem Henderson | Homes By Dr. Jan Duffy — Anthem village matching, buyer and seller representation, floor-plan comps, and private showings across Sun City Anthem, Solera, Anthem Country Club, and Anthem Highlands.",
 };
 
 export const agentInfo = {
@@ -30,12 +33,13 @@ export const agentInfo = {
 
 export const officeInfo = {
   name: "Berkshire Hathaway HomeServices Nevada Properties",
+  // NAP must match Google Business Profile exactly (incl. "suite" casing)
   address: {
-    street: "9406 W Lake Mead Blvd, Suite 100",
+    street: "9406 W Lake Mead Blvd suite 100",
     city: "Las Vegas",
     state: "NV",
     zip: "89134",
-    full: "9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134",
+    full: "9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134",
   },
   coordinates: {
     lat: 36.1893,
@@ -43,6 +47,22 @@ export const officeInfo = {
   },
   phone: "(702) 500-0453",
   phoneTel: "tel:+17025000453",
+  /** Match GBP regularHours: 8:00 AM–8:00 PM, seven days */
+  hours: {
+    opens: "08:00",
+    closes: "20:00",
+    display: "8:00 AM-8:00 PM",
+    displayLong: "Monday - Sunday: 8:00 AM - 8:00 PM",
+    days: [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday",
+    ] as const,
+  },
 };
 
 // Market Statistics (Updated January 2026) — metro context; call for live Anthem comps
