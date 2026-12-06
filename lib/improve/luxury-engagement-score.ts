@@ -110,13 +110,13 @@ export function buildScorecard(input: {
     {
       id: "chat-loop-feedback",
       label: "Chat signals feeding improvement loop",
-      status:
-        Object.values(input.chatIntentCounts).some((n) => n > 0) ? "pass" : "unknown",
+      status: Object.values(input.chatIntentCounts).some((n) => n > 0)
+        ? "pass"
+        : "unknown",
       evidence: `Intent counts: ${JSON.stringify(input.chatIntentCounts)}`,
-      nextAction:
-        Object.values(input.chatIntentCounts).some((n) => n > 0)
-          ? prioritizeIntentAction(input.chatIntentCounts)
-          : "Drive traffic into chat; confirm /api/chat records signals",
+      nextAction: Object.values(input.chatIntentCounts).some((n) => n > 0)
+        ? prioritizeIntentAction(input.chatIntentCounts)
+        : "Drive traffic into chat; confirm /api/chat records signals",
     },
   ];
 

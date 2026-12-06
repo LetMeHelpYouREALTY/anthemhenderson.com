@@ -12,11 +12,18 @@ export default function AnthemFaqAccordion({ faqs }: AnthemFaqAccordionProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
-    <div className="flex w-full flex-col gap-2" role="region" aria-label="Anthem Henderson FAQ">
+    <div
+      className="flex w-full flex-col gap-2"
+      role="region"
+      aria-label="Anthem Henderson FAQ"
+    >
       {faqs.map((faq, index) => {
         const isOpen = openIndex === index;
         return (
-          <div key={faq.question} className="rounded-lg border border-border bg-card px-5">
+          <div
+            key={faq.question}
+            className="rounded-lg border border-border bg-card px-5"
+          >
             <h3 className="flex">
               <button
                 type="button"
@@ -33,7 +40,9 @@ export default function AnthemFaqAccordion({ faqs }: AnthemFaqAccordionProps) {
               </button>
             </h3>
             {isOpen && (
-              <p className="pb-4 text-sm leading-relaxed text-muted-foreground">{faq.answer}</p>
+              <p className="pb-4 text-sm leading-relaxed text-muted-foreground">
+                {faq.answer}
+              </p>
             )}
           </div>
         );

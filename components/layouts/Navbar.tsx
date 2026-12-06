@@ -31,14 +31,19 @@ export default function Navbar() {
             <Home className="h-4 w-4" />
           </span>
           <span className="flex flex-col leading-tight">
-            <span className="text-sm font-semibold tracking-tight">Anthem Henderson</span>
+            <span className="text-sm font-semibold tracking-tight">
+              Anthem Henderson
+            </span>
             <span className="hidden text-[11px] text-muted-foreground sm:block">
               Homes By Dr. Jan Duffy
             </span>
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-5 md:flex" aria-label="Primary navigation">
+        <nav
+          className="hidden items-center gap-5 md:flex"
+          aria-label="Primary navigation"
+        >
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -73,7 +78,10 @@ export default function Navbar() {
 
       {isOpen && (
         <div className="border-t border-border bg-background md:hidden">
-          <nav className="mx-auto flex max-w-6xl flex-col gap-1 px-3 py-4" aria-label="Mobile navigation">
+          <nav
+            className="mx-auto flex max-w-6xl flex-col gap-1 px-3 py-4"
+            aria-label="Mobile navigation"
+          >
             {navLinks.map((link) => (
               <Link
                 key={link.href}

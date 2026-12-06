@@ -4,7 +4,9 @@ import { buildScorecard } from "@/lib/improve/luxury-engagement-score";
 
 const SITE = "https://www.anthemhenderson.com";
 
-async function fetchText(path: string): Promise<{ ok: boolean; text: string; status: number }> {
+async function fetchText(
+  path: string,
+): Promise<{ ok: boolean; text: string; status: number }> {
   try {
     const res = await fetch(`${SITE}${path}`, {
       headers: {
@@ -52,7 +54,9 @@ export async function GET(request: NextRequest) {
       html.includes("data-luxury-chat") || html.includes("Open luxury chat"),
     hasAggregateRating: html.includes("aggregateRating"),
     hasBreadcrumbList: html.includes("BreadcrumbList"),
-    hasWwwCanonical: html.includes('rel="canonical" href="https://www.anthemhenderson.com'),
+    hasWwwCanonical: html.includes(
+      'rel="canonical" href="https://www.anthemhenderson.com',
+    ),
     hasLlmsTxt: llms.ok && llms.text.includes("Anthem Henderson"),
     robotsAllowsAi:
       robots.ok &&

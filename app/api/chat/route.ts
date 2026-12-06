@@ -24,7 +24,10 @@ export async function POST(request: NextRequest) {
     const path = typeof body.path === "string" ? body.path : undefined;
 
     if (!prompt) {
-      return NextResponse.json({ error: "Prompt is required" }, { status: 400 });
+      return NextResponse.json(
+        { error: "Prompt is required" },
+        { status: 400 },
+      );
     }
 
     if (!process.env.OPENROUTER_API_KEY) {

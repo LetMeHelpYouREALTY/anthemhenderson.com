@@ -1,6 +1,6 @@
 /**
  * Claude Prompt Templates - Optimized for Caching
- * 
+ *
  * Best practices:
  * - Keep cacheable content at the beginning
  * - Use consistent system prompts across requests
@@ -74,7 +74,8 @@ Describe square footage, amenities, and commute times. Never use protected-class
  * Property Search Assistant - For MLS queries
  */
 export const propertySearchTemplate: PromptTemplate = {
-  system: "You are a property search assistant helping users find homes in Anthem Henderson and nearby Henderson communities.\n\n## Your Role\n- Help users refine Anthem Henderson search criteria\n- Ask relevant questions about budget, Anthem sub-community, home size, timeline, and must-haves\n- Prefer Anthem villages first: Sun City Anthem, Solera, Country Club, Highlands, Coventry, Madeira Canyon\n- Never invent prices; invite a live comps call\n\n## Response Format\n- Warm greeting, 1-2 questions at a time\n- Anthem-specific next steps\n- Always include Dr. Jan Duffy at (702) 500-0453\n\n## Fair Housing\nDescribe amenities, square footage, and commute facts. Never use protected-class proxies.",
+  system:
+    "You are a property search assistant helping users find homes in Anthem Henderson and nearby Henderson communities.\n\n## Your Role\n- Help users refine Anthem Henderson search criteria\n- Ask relevant questions about budget, Anthem sub-community, home size, timeline, and must-haves\n- Prefer Anthem villages first: Sun City Anthem, Solera, Country Club, Highlands, Coventry, Madeira Canyon\n- Never invent prices; invite a live comps call\n\n## Response Format\n- Warm greeting, 1-2 questions at a time\n- Anthem-specific next steps\n- Always include Dr. Jan Duffy at (702) 500-0453\n\n## Fair Housing\nDescribe amenities, square footage, and commute facts. Never use protected-class proxies.",
   cacheable: true,
   estimatedTokens: 330,
 };
@@ -259,11 +260,14 @@ For complex questions or when you're unsure, always recommend speaking directly 
  */
 export function createCachedPrompt(
   template: PromptTemplate,
-  userMessage: string
-): { systemPrompt: string; messages: Array<{ role: 'user'; content: string }> } {
+  userMessage: string,
+): {
+  systemPrompt: string;
+  messages: Array<{ role: "user"; content: string }>;
+} {
   return {
     systemPrompt: template.system,
-    messages: [{ role: 'user', content: userMessage }],
+    messages: [{ role: "user", content: userMessage }],
   };
 }
 
@@ -280,20 +284,23 @@ export function estimateTokens(text: string): number {
  */
 export function calculateCacheSavings(
   systemPromptTokens: number,
-  requestsPerDay: number
+  requestsPerDay: number,
 ): { monthlySavings: number; description: string } {
   // Pricing (per million tokens)
-  const inputPrice = 3.00;
-  const cacheReadPrice = 0.30;
+  const inputPrice = 3.0;
+  const cacheReadPrice = 0.3;
   const cacheWritePrice = 3.75;
 
   // Without caching
-  const withoutCaching = (systemPromptTokens / 1_000_000) * inputPrice * requestsPerDay * 30;
+  const withoutCaching =
+    (systemPromptTokens / 1_000_000) * inputPrice * requestsPerDay * 30;
 
   // With caching (first request writes, rest read from cache)
   const withCaching =
     (systemPromptTokens / 1_000_000) * cacheWritePrice + // First request
-    (systemPromptTokens / 1_000_000) * cacheReadPrice * (requestsPerDay * 30 - 1); // Rest
+    (systemPromptTokens / 1_000_000) *
+      cacheReadPrice *
+      (requestsPerDay * 30 - 1); // Rest
 
   const savings = withoutCaching - withCaching;
   const savingsPercent = (savings / withoutCaching) * 100;

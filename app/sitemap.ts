@@ -16,17 +16,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ) {
       return 0.9;
     }
-    if (path.startsWith("/55-plus") || path.startsWith("/neighborhoods/henderson")) {
+    if (
+      path.startsWith("/55-plus") ||
+      path.startsWith("/neighborhoods/henderson")
+    ) {
       return 0.85;
     }
-    if (path.startsWith("/buyers") || path.startsWith("/sellers") || path === "/luxury-homes") {
+    if (
+      path.startsWith("/buyers") ||
+      path.startsWith("/sellers") ||
+      path === "/luxury-homes"
+    ) {
       return 0.8;
     }
     return 0.7;
   };
 
-  const changeFor = (path: string): MetadataRoute.Sitemap[0]["changeFrequency"] => {
-    if (path === "/" || path === "/listings" || path.startsWith("/market")) return "weekly";
+  const changeFor = (
+    path: string,
+  ): MetadataRoute.Sitemap[0]["changeFrequency"] => {
+    if (path === "/" || path === "/listings" || path.startsWith("/market"))
+      return "weekly";
     return "monthly";
   };
 

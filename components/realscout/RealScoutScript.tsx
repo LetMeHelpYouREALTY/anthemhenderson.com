@@ -41,11 +41,5 @@ export default function RealScoutScript() {
 
   if (!shouldLoad) return null;
 
-  return (
-    <Script
-      src={REALSCOUT_SCRIPT}
-      type="module"
-      strategy="lazyOnload"
-    />
-  );
+  return <Script src={REALSCOUT_SCRIPT} type="module" strategy="lazyOnload" />;
 }

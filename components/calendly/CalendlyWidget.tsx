@@ -3,7 +3,11 @@
 import Script from "next/script";
 import { usePathname } from "next/navigation";
 import { useRef } from "react";
-import { type CalendlyEvent, calendlyEventForPath, calendlyUrl } from "@/lib/calendly";
+import {
+  type CalendlyEvent,
+  calendlyEventForPath,
+  calendlyUrl,
+} from "@/lib/calendly";
 
 interface CalendlyWidgetProps {
   /** Booking event; defaults to the event for the current page. */
@@ -13,13 +17,26 @@ interface CalendlyWidgetProps {
 }
 
 type CalendlyWindow = Window & {
-  Calendly?: { initInlineWidget: (opts: { url: string; parentElement: HTMLElement }) => void };
+  Calendly?: {
+    initInlineWidget: (opts: {
+      url: string;
+      parentElement: HTMLElement;
+    }) => void;
+  };
 };
 
-export default function CalendlyWidget({ event, minWidth = "320px", height = "700px" }: CalendlyWidgetProps) {
+export default function CalendlyWidget({
+  event,
+  minWidth = "320px",
+  height = "700px",
+}: CalendlyWidgetProps) {
   const widgetRef = useRef<HTMLDivElement>(null);
   const pathname = usePathname() || "/";
-  const url = calendlyUrl(event ?? calendlyEventForPath(pathname), "inline", pathname);
+  const url = calendlyUrl(
+    event ?? calendlyEventForPath(pathname),
+    "inline",
+    pathname,
+  );
 
   // The widget script was never loaded on these pages, so the embed stayed blank.
   // onReady fires after first load and on every later mount (client navigation).
@@ -33,7 +50,11 @@ export default function CalendlyWidget({ event, minWidth = "320px", height = "70
   return (
     <>
       <div ref={widgetRef} style={{ minWidth, height, width: "100%" }} />
-      <Script src="https://assets.calendly.com/assets/external/widget.js" strategy="lazyOnload" onReady={init} />
+      <Script
+        src="https://assets.calendly.com/assets/external/widget.js"
+        strategy="lazyOnload"
+        onReady={init}
+      />
     </>
   );
 }

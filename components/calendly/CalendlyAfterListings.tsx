@@ -6,11 +6,17 @@ import { calendlyEventForPath, calendlyUrl } from "@/lib/calendly";
 /** Booking strip shown directly under the RealScout office listings. */
 export default function CalendlyAfterListings() {
   const pathname = usePathname() || "/";
-  const href = calendlyUrl(calendlyEventForPath(pathname), "after-listings", pathname);
+  const href = calendlyUrl(
+    calendlyEventForPath(pathname),
+    "after-listings",
+    pathname,
+  );
 
   return (
     <div className="mt-8 flex flex-col items-center justify-between gap-4 rounded-lg border border-slate-200 bg-white p-6 text-center md:flex-row md:text-left">
-      <p className="text-lg font-semibold text-slate-900">See a home you like? Pick a time with Dr. Jan Duffy.</p>
+      <p className="text-lg font-semibold text-slate-900">
+        See a home you like? Pick a time with Dr. Jan Duffy.
+      </p>
       <a
         href={href}
         target="_blank"

@@ -28,8 +28,9 @@ export default function Footer() {
                   Talk to Dr. Jan Duffy Today
                 </h2>
                 <p className="mt-2 max-w-md text-pretty text-sm text-muted-foreground">
-                  Buying or selling in Anthem Henderson — Sun City Anthem, Solera, Country Club, or
-                  Highlands — start with a live comps call.
+                  Buying or selling in Anthem Henderson — Sun City Anthem,
+                  Solera, Country Club, or Highlands — start with a live comps
+                  call.
                 </p>
               </div>
             </div>
@@ -60,7 +61,9 @@ export default function Footer() {
                 Anthem Henderson | Homes By Dr. Jan Duffy
               </p>
               <p className="text-xs text-muted-foreground">
-                © {currentYear} Dr. Jan Duffy · Berkshire Hathaway HomeServices Nevada Properties since September 2008 · License S.0197614.LLC · 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134
+                © {currentYear} Dr. Jan Duffy · Berkshire Hathaway HomeServices
+                Nevada Properties since September 2008 · License S.0197614.LLC ·
+                9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134
               </p>
             </div>
             <div className="flex items-center gap-2 text-xs text-muted-foreground">
@@ -76,17 +79,19 @@ export default function Footer() {
                 <rect x="8" y="15.5" width="8" height="1.5" />
               </svg>
               <span className="max-w-[220px] text-left leading-snug">
-                Equal Housing Opportunity. We are pledged to the letter and spirit of U.S. policy
-                for the achievement of equal housing opportunity.
+                Equal Housing Opportunity. We are pledged to the letter and
+                spirit of U.S. policy for the achievement of equal housing
+                opportunity.
               </span>
             </div>
           </div>
           <div className="my-4 h-px w-full bg-border" />
           <p className="text-center text-xs leading-relaxed text-muted-foreground">
-            Market statistics on this page are aggregate figures and structural community facts
-            believed accurate as of their stated date, but are not guaranteed and should be
-            independently verified. For current, live Anthem Henderson MLS listings, contact Dr.
-            Jan Duffy at (702) 500-0453.
+            Market statistics on this page are aggregate figures and structural
+            community facts believed accurate as of their stated date, but are
+            not guaranteed and should be independently verified. For current,
+            live Anthem Henderson MLS listings, contact Dr. Jan Duffy at (702)
+            500-0453.
           </p>
         </div>
       </div>
