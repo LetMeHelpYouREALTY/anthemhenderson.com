@@ -11,6 +11,7 @@ import {
 import Navbar from "@/components/layouts/Navbar";
 import Footer from "@/components/layouts/Footer";
 import AnthemFaqAccordion from "@/components/sections/AnthemFaqAccordion";
+import OpenChatButton from "@/components/chat/OpenChatButton";
 import { getFaqsForDomain } from "@/lib/faq-config";
 import { createPageMetadata } from "@/lib/page-seo";
 import { officeInfo } from "@/lib/site-config";
@@ -22,13 +23,13 @@ const REALSCOUT_AGENT_ID = "QWdlbnQtMjI1MDUw";
 const snapshot = [
   {
     icon: TrendingUp,
-    label: "Master Plan Size",
+    label: "Anthem Master Plan",
     value: "4,775 acres",
     note: "McCullough foothills",
   },
   {
     icon: HomeIcon,
-    label: "Homes in Anthem",
+    label: "Anthem Homes",
     value: "14,000+",
     note: "Six sub-communities",
   },
@@ -40,32 +41,45 @@ const snapshot = [
   },
   {
     icon: BarChart3,
-    label: "Live Pricing",
-    value: "Call for comps",
+    label: "Anthem Pricing",
+    value: "Live comps",
     note: "By floor plan & lot",
   },
 ];
 
-const services = [
+/** Realtor services that are unique to working Anthem Henderson — not generic valley brokerage. */
+const anthemServices = [
   {
-    title: "Buy in Anthem Henderson",
-    body: "Private showings across Sun City Anthem, Solera, Country Club, Highlands, Coventry, and Madeira Canyon — with live MLS comps before you write.",
-    href: "/buyers",
+    title: "Anthem village matching",
+    body: "Map your lifestyle to the right village first — Sun City Anthem, Solera, Country Club, Highlands, Coventry, or Madeira Canyon — before you tour a single address.",
+    href: "/neighborhoods/henderson",
+    image: "/images/neighborhoods/anthem-highlands-h3.jpg",
+    imageAlt:
+      "Anthem Highlands foothill homes overlooking the Henderson valley",
   },
   {
-    title: "Sell your Anthem home",
-    body: "Floor-plan pricing, HOA/amenity positioning, and marketing that speaks to 55+, golf, and foothill buyers who already know this master plan.",
-    href: "/sellers",
+    title: "Floor-plan & lot-position comps",
+    body: "Anthem prices swing by elevation, golf adjacency, cul-de-sac vs thoroughfare, and floor-plan premiums. Dr. Jan pulls live comps the way Anthem buyers actually bid.",
+    href: "/home-valuation",
+    image: "/images/services/anthem-realtor-services-h3.jpg",
+    imageAlt:
+      "Private Anthem Henderson realtor consultation with floor plans and community map",
   },
   {
-    title: "55+ community guidance",
-    body: "Side-by-side tours of Sun City Anthem vs Solera — amenities, monthly dues, and which floor plans move fastest right now.",
+    title: "55+ dual-path: Sun City Anthem vs Solera",
+    body: "Side-by-side tours of Del Webb’s resort-scale Sun City Anthem and smaller guard-gated Solera — amenities, monthly dues, and which floor plans move fastest.",
     href: "/55-plus-communities/sun-city-anthem",
+    image: "/images/neighborhoods/anthem-55plus-h3.jpg",
+    imageAlt:
+      "Sun City Anthem style recreation center and pool terrace in Henderson Nevada",
   },
   {
-    title: "Country Club & luxury",
-    body: "Guard-gated Anthem Country Club access, discreet showings, and offer strategy for custom and semi-custom estates.",
+    title: "Country Club access & offer strategy",
+    body: "Coordinate guard-gated Anthem Country Club showings, decode membership options, and structure offers on custom and semi-custom estates without guessing at dues.",
     href: "/luxury-homes",
+    image: "/images/neighborhoods/anthem-country-club-h2.jpg",
+    imageAlt:
+      "Anthem Country Club golf fairway and luxury estate homes at golden hour",
   },
 ];
 
@@ -77,12 +91,15 @@ export default function Home() {
       <div className="flex min-h-dvh flex-col">
         <Navbar />
         <main className="flex-1">
-          {/* Hero — full-bleed, brand-first */}
-          <section className="relative w-full overflow-hidden bg-background" aria-label="Hero">
+          {/* H1 hero — Anthem exclusive */}
+          <section
+            className="relative w-full overflow-hidden bg-background"
+            aria-label="Hero"
+          >
             <div className="absolute inset-0">
               <Image
-                src="/realty/heroes/hero-homes-for-sale.png"
-                alt="Anthem Henderson foothill homes with desert mountain views at golden hour"
+                src="/images/hero/anthem-henderson-hero-h1.jpg"
+                alt="Anthem Henderson foothill homes with McCullough Range mountain views at golden hour"
                 fill
                 priority
                 sizes="100vw"
@@ -103,22 +120,25 @@ export default function Home() {
                 Anthem Henderson | Homes By Dr. Jan Duffy
               </p>
               <h1 className="motion-fade-up motion-delay-1 max-w-3xl text-balance text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
-                Homes for Sale in Anthem Henderson, NV
+                Anthem Henderson Homes — Bought and Sold with Local Village
+                Expertise
               </h1>
               <p
                 data-speakable
                 className="motion-fade-up motion-delay-2 mt-4 max-w-2xl text-pretty text-base leading-relaxed text-white/85 sm:text-lg"
               >
-                A local, licensed guide to buying and selling inside Anthem — Sun City Anthem,
-                Solera, Country Club, Highlands, and every street in between.
+                Exclusive Anthem focus: Sun City Anthem, Solera, Country Club,
+                Highlands, Coventry, and Madeira Canyon. Live floor-plan comps,
+                gate access, and private showings — not generic valley listings.
               </p>
               <div className="motion-fade-up motion-delay-2 mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <a
                   href="#listings"
                   className="inline-flex h-10 items-center justify-center rounded-lg bg-primary px-4 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
                 >
-                  View Current Listings
+                  View Anthem Listings
                 </a>
+                <OpenChatButton className="inline-flex h-10 items-center justify-center rounded-lg border border-white/40 bg-black/20 px-4 text-sm font-medium text-white backdrop-blur-sm transition-colors hover:bg-white/10" />
                 <a
                   href="tel:+17025000453"
                   className="inline-flex h-10 items-center justify-center gap-2 rounded-lg border border-white/40 bg-black/20 px-4 text-sm font-medium text-white backdrop-blur-sm transition-colors hover:bg-white/10"
@@ -134,26 +154,39 @@ export default function Home() {
             </div>
           </section>
 
-          {/* Live MLS */}
+          {/* H2 — Live Anthem MLS */}
           <section
             id="listings"
             aria-labelledby="office-listings-heading"
             className="w-full border-b border-border bg-background"
           >
             <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
-              <div className="mb-8 max-w-2xl">
-                <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-muted-foreground">
-                  Live MLS Inventory
-                </p>
-                <h2
-                  id="office-listings-heading"
-                  className="text-balance text-2xl font-bold tracking-tight text-foreground sm:text-3xl"
-                >
-                  Current Homes for Sale in Anthem Henderson
-                </h2>
-                <p className="mt-3 text-pretty text-sm leading-relaxed text-muted-foreground">
-                  Live MLS inventory — updated throughout the day. Ask Dr. Jan to filter to your Anthem sub-community.
-                </p>
+              <div className="mb-8 grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
+                <div className="max-w-2xl">
+                  <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-muted-foreground">
+                    Live Anthem MLS
+                  </p>
+                  <h2
+                    id="office-listings-heading"
+                    className="text-balance text-2xl font-bold tracking-tight text-foreground sm:text-3xl"
+                  >
+                    Current Homes for Sale Inside Anthem Henderson
+                  </h2>
+                  <p className="mt-3 text-pretty text-sm leading-relaxed text-muted-foreground">
+                    Inventory updates throughout the day. Ask Dr. Jan to filter
+                    by Anthem village, floor plan, elevation, and HOA tier
+                    before you write.
+                  </p>
+                </div>
+                <div className="relative hidden aspect-[16/10] overflow-hidden rounded-xl border border-border lg:block">
+                  <Image
+                    src="/images/neighborhoods/anthem-listings-h2.jpg"
+                    alt="Anthem Henderson residential street with tile-roof homes and desert landscaping"
+                    fill
+                    sizes="(max-width: 1024px) 0vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
               </div>
               <div
                 className="realscout-office-listings-host min-h-[320px] w-full"
@@ -162,14 +195,15 @@ export default function Home() {
                 }}
               />
               <p className="mt-6 text-xs leading-relaxed text-muted-foreground">
-                Listing information is provided by RealScout and the Las Vegas REALTORS® MLS and is
-                believed accurate but not guaranteed. All information should be independently
-                verified. Equal Housing Opportunity.
+                Listing information is provided by RealScout and the Las Vegas
+                REALTORS® MLS and is believed accurate but not guaranteed. All
+                information should be independently verified. Equal Housing
+                Opportunity.
               </p>
             </div>
           </section>
 
-          {/* Community snapshot */}
+          {/* Snapshot */}
           <section
             aria-label="Anthem Henderson community snapshot"
             className="w-full border-b border-border bg-card/40"
@@ -200,71 +234,142 @@ export default function Home() {
             </div>
           </section>
 
-          {/* Article + agent sidebar */}
-          <section aria-label="Anthem Henderson guide" className="w-full border-b border-border bg-background">
+          {/* H2 guide + H3 villages */}
+          <section
+            aria-label="Anthem Henderson guide"
+            className="w-full border-b border-border bg-background"
+          >
             <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
               <div className="flex flex-col gap-10 lg:flex-row lg:gap-14">
                 <article className="min-w-0 flex-1">
                   <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
-                    Why Anthem Henderson Buyers Call Dr. Jan First
+                    Why Anthem Henderson Buyers Work With an Anthem Specialist
                   </h2>
                   <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-                    Anthem is Henderson&apos;s largest master plan — about 4,775 acres terraced across
-                    the McCullough Range foothills with 14,000+ homes. Pricing and lifestyle change by
-                    village: Sun City Anthem and Solera for 55+ active adult living, Anthem Country
-                    Club for guard-gated golf estates, and Highlands / Coventry / Madeira Canyon for
-                    single-family foothill homes.
+                    Anthem is Henderson&apos;s largest master plan — about 4,775
+                    acres on the McCullough Range foothills with 14,000+ homes.
+                    Pricing and lifestyle change by village. A valley-general
+                    agent misses the HOA tiers, gate logistics, and floor-plan
+                    premiums that decide Anthem deals.
                   </p>
                   <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-                    Dr. Jan Duffy pulls live comps by floor plan, lot position, and upgrades — then
-                    schedules private showings on your timeline. No generic valley advice. Anthem
-                    streets, Anthem HOAs, Anthem numbers.
+                    Dr. Jan Duffy pulls live Anthem comps by floor plan, lot
+                    position, and upgrades — then schedules private showings on
+                    your timeline. Anthem streets. Anthem HOAs. Anthem numbers.
                   </p>
 
-                  <h3 className="mt-8 text-xl font-semibold text-foreground">
+                  <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-xl border border-border">
+                    <Image
+                      src="/images/neighborhoods/anthem-country-club-h2.jpg"
+                      alt="Guard-gated Anthem Country Club golf course and estate homes in Henderson"
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 60vw"
+                      className="object-cover"
+                    />
+                  </div>
+
+                  <h3 className="mt-10 text-xl font-semibold text-foreground">
                     Anthem sub-community map
                   </h3>
-                  <p className="mt-3 text-base leading-relaxed text-muted-foreground">
-                    <strong className="text-foreground">Sun City Anthem</strong> — Del Webb 55+ at
-                    resort scale (7,000+ homes), multiple recreation centers, golf, pickleball, and
-                    clubs.
-                  </p>
-                  <p className="mt-3 text-base leading-relaxed text-muted-foreground">
-                    <strong className="text-foreground">Solera at Anthem</strong> — smaller
-                    guard-gated 55+ alternative with a more intimate amenity set and different HOA
-                    scale.
-                  </p>
-                  <p className="mt-3 text-base leading-relaxed text-muted-foreground">
-                    <strong className="text-foreground">Anthem Country Club</strong> — 24/7
-                    guard-gated luxury golf community with custom and semi-custom estates.
-                  </p>
-                  <p className="mt-3 text-base leading-relaxed text-muted-foreground">
-                    <strong className="text-foreground">Anthem Highlands &amp; Coventry</strong> —
-                    established single-family neighborhoods with foothill and valley views; Madeira
-                    Canyon adds trail-adjacent gated options.
+                  <div className="mt-4 grid gap-4 sm:grid-cols-2">
+                    <div className="relative overflow-hidden rounded-xl border border-border">
+                      <div className="relative aspect-[16/10]">
+                        <Image
+                          src="/images/neighborhoods/anthem-55plus-h3.jpg"
+                          alt="55+ recreation amenities at Sun City Anthem in Henderson Nevada"
+                          fill
+                          sizes="(max-width: 640px) 100vw, 40vw"
+                          className="object-cover"
+                        />
+                      </div>
+                      <div className="p-4">
+                        <p className="text-sm font-semibold text-foreground">
+                          Sun City Anthem
+                        </p>
+                        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                          Del Webb 55+ at resort scale (7,000+ homes), multiple
+                          recreation centers, golf, pickleball, and clubs.
+                        </p>
+                      </div>
+                    </div>
+                    <div className="relative overflow-hidden rounded-xl border border-border">
+                      <div className="relative aspect-[16/10]">
+                        <Image
+                          src="/images/neighborhoods/anthem-highlands-h3.jpg"
+                          alt="Anthem Highlands foothill neighborhood with McCullough Range views"
+                          fill
+                          sizes="(max-width: 640px) 100vw, 40vw"
+                          className="object-cover"
+                        />
+                      </div>
+                      <div className="p-4">
+                        <p className="text-sm font-semibold text-foreground">
+                          Highlands, Coventry &amp; Madeira
+                        </p>
+                        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                          Foothill single-family streets with valley and ridge
+                          views; Madeira Canyon adds trail-adjacent gated
+                          options.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+                    <strong className="text-foreground">
+                      Solera at Anthem
+                    </strong>{" "}
+                    — smaller guard-gated 55+ alternative with a more intimate
+                    clubhouse set.{" "}
+                    <strong className="text-foreground">
+                      Anthem Country Club
+                    </strong>{" "}
+                    — 24/7 guard-gated luxury golf with custom and semi-custom
+                    estates.
                   </p>
 
-                  <h3 className="mt-8 text-xl font-semibold text-foreground">
-                    Realtor services for Anthem Henderson
+                  <h3 className="mt-10 text-xl font-semibold text-foreground">
+                    Realtor services unique to Anthem Henderson
                   </h3>
-                  <ul className="mt-4 grid gap-3 sm:grid-cols-2" role="list">
-                    {services.map((service) => (
+                  <p className="mt-3 text-base leading-relaxed text-muted-foreground">
+                    These are not generic brokerage add-ons — they only matter
+                    if you buy or sell inside this master plan.
+                  </p>
+                  <ul className="mt-6 grid gap-5" role="list">
+                    {anthemServices.map((service) => (
                       <li key={service.title}>
                         <Link
                           href={service.href}
-                          className="block h-full rounded-lg border border-border bg-card p-4 transition-colors hover:border-primary/40"
+                          className="group grid overflow-hidden rounded-xl border border-border bg-card transition-colors hover:border-primary/40 sm:grid-cols-[180px_1fr]"
                         >
-                          <p className="text-sm font-semibold text-foreground">{service.title}</p>
-                          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                            {service.body}
-                          </p>
+                          <div className="relative aspect-[16/10] sm:aspect-auto sm:min-h-[120px]">
+                            <Image
+                              src={service.image}
+                              alt={service.imageAlt}
+                              fill
+                              sizes="(max-width: 640px) 100vw, 180px"
+                              className="object-cover transition duration-500 group-hover:scale-[1.03]"
+                            />
+                          </div>
+                          <div className="p-4 sm:p-5">
+                            <p className="text-sm font-semibold text-foreground">
+                              {service.title}
+                            </p>
+                            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                              {service.body}
+                            </p>
+                          </div>
                         </Link>
                       </li>
                     ))}
                   </ul>
 
-                  <h3 className="mt-8 text-xl font-semibold text-foreground">Explore Anthem</h3>
-                  <ul className="mt-4 flex flex-col gap-2 text-sm text-muted-foreground" role="list">
+                  <h3 className="mt-10 text-xl font-semibold text-foreground">
+                    Explore Anthem
+                  </h3>
+                  <ul
+                    className="mt-4 flex flex-col gap-2 text-sm text-muted-foreground"
+                    role="list"
+                  >
                     <li>
                       <Link
                         href="/55-plus-communities/sun-city-anthem"
@@ -282,26 +387,36 @@ export default function Home() {
                       </Link>
                     </li>
                     <li>
-                      <Link href="/luxury-homes" className="text-primary hover:underline">
+                      <Link
+                        href="/luxury-homes"
+                        className="text-primary hover:underline"
+                      >
                         Anthem Country Club &amp; luxury listings
                       </Link>
                     </li>
                     <li>
-                      <Link href="/home-valuation" className="text-primary hover:underline">
+                      <Link
+                        href="/home-valuation"
+                        className="text-primary hover:underline"
+                      >
                         Free Anthem home valuation
                       </Link>
                     </li>
                     <li>
-                      <Link href="/sellers" className="text-primary hover:underline">
+                      <Link
+                        href="/sellers"
+                        className="text-primary hover:underline"
+                      >
                         Sell your Anthem Henderson home
                       </Link>
                     </li>
                   </ul>
 
                   <p className="mt-8 text-xs leading-relaxed text-muted-foreground">
-                    Community size and amenity facts compiled from public Anthem / Sun City Anthem
-                    sources; pricing changes monthly. Contact Dr. Jan Duffy for a current comparative
-                    market analysis and live listing search.
+                    Community size and amenity facts compiled from public Anthem
+                    / Sun City Anthem sources; pricing changes monthly. Contact
+                    Dr. Jan Duffy for a current comparative market analysis and
+                    live listing search.
                   </p>
                 </article>
 
@@ -311,20 +426,22 @@ export default function Home() {
                       <div className="px-4 pb-0">
                         <div className="relative mx-auto h-28 w-28 overflow-hidden rounded-full border-[3px] border-primary shadow-sm">
                           <Image
-                            src="/realty/dr-jan-duffy.jpg"
-                            alt="Dr. Jan Duffy, REALTOR®"
+                            src="/images/agent/dr-jan-duffy.jpg"
+                            alt="Dr. Jan Duffy, Anthem Henderson REALTOR®"
                             fill
                             sizes="112px"
                             className="object-cover"
                           />
                         </div>
                         <div className="mt-3 text-center">
-                          <p className="text-base font-semibold text-foreground">Dr. Jan Duffy</p>
+                          <p className="text-base font-semibold text-foreground">
+                            Dr. Jan Duffy
+                          </p>
                           <p className="mt-0.5 text-xs leading-snug text-muted-foreground">
-                            Las Vegas REALTOR®
+                            Anthem Henderson REALTOR®
                           </p>
                           <p className="mt-1 text-xs text-muted-foreground">
-                            Anthem Henderson specialist
+                            Village matching · Live comps · Private tours
                           </p>
                         </div>
                       </div>
@@ -334,22 +451,31 @@ export default function Home() {
                           href="tel:+17025000453"
                           className="flex items-center gap-2 text-sm text-foreground transition-colors hover:text-primary"
                         >
-                          <Phone className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
+                          <Phone
+                            className="h-4 w-4 shrink-0 text-primary"
+                            aria-hidden="true"
+                          />
                           (702) 500-0453
                         </a>
                         <a
                           href="tel:+17025000453"
                           className="mt-1 inline-flex h-9 w-full cursor-pointer items-center justify-center rounded-lg bg-primary px-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
                         >
-                          Call Dr. Jan
+                          Call for Anthem comps
                         </a>
+                        <OpenChatButton className="inline-flex h-9 w-full items-center justify-center rounded-lg border border-border px-3 text-sm font-medium text-foreground transition hover:border-primary/40" />
                         <p className="text-center text-xs text-muted-foreground">
-                          Free consultation · No obligation
+                          Free Anthem consult · No obligation
                         </p>
                       </div>
                     </div>
                     <div className="mt-4 rounded-lg border border-border bg-card p-4 text-center">
-                      <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground"> Licensed in Nevada </p> <p className="mt-1 text-xs text-muted-foreground"> Licensed since 2008 · 35 years in Las Vegas </p>
+                      <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
+                        Licensed in Nevada
+                      </p>
+                      <p className="mt-1 text-xs text-muted-foreground">
+                        Licensed since 2008 · Anthem Henderson focus
+                      </p>
                       <p className="mt-3 text-xs text-muted-foreground">
                         {officeInfo.address.full}
                       </p>
@@ -384,6 +510,44 @@ export default function Home() {
             </div>
           </section>
 
+          {/* Concierge band */}
+          <section
+            aria-labelledby="concierge-heading"
+            className="relative w-full overflow-hidden border-b border-border"
+          >
+            <div
+              aria-hidden="true"
+              className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_rgba(249,143,58,0.18),_transparent_55%),linear-gradient(135deg,#1a1410_0%,#100c09_55%,#1c1713_100%)]"
+            />
+            <div className="relative mx-auto flex max-w-6xl flex-col gap-6 px-4 py-14 sm:px-6 sm:py-16 lg:flex-row lg:items-end lg:justify-between">
+              <div className="max-w-2xl">
+                <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-primary">
+                  Anthem Concierge
+                </p>
+                <h2
+                  id="concierge-heading"
+                  className="text-balance text-2xl font-bold tracking-tight text-foreground sm:text-3xl"
+                >
+                  Private Anthem guidance — village first, then the address
+                </h2>
+                <p className="mt-3 text-pretty text-sm leading-relaxed text-muted-foreground sm:text-base">
+                  Chat asks which Anthem village fits. Dr. Jan follows with live
+                  comps and a private tour plan. One number: (702) 500-0453.
+                </p>
+              </div>
+              <div className="flex flex-col gap-3 sm:flex-row">
+                <OpenChatButton className="inline-flex h-11 items-center justify-center rounded-lg bg-primary px-5 text-sm font-semibold text-primary-foreground transition hover:bg-primary/90" />
+                <a
+                  href="tel:+17025000453"
+                  className="inline-flex h-11 items-center justify-center gap-2 rounded-lg border border-border bg-card/60 px-5 text-sm font-medium text-foreground transition hover:border-primary/40"
+                >
+                  <Phone className="h-4 w-4" aria-hidden="true" />
+                  Call now
+                </a>
+              </div>
+            </div>
+          </section>
+
           {/* FAQ */}
           <section
             aria-labelledby="faq-heading"
@@ -392,7 +556,7 @@ export default function Home() {
             <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-20">
               <div className="mb-10 text-center">
                 <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-muted-foreground">
-                  Common Questions
+                  Anthem Questions
                 </p>
                 <h2
                   id="faq-heading"
@@ -414,10 +578,15 @@ export default function Home() {
               <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-muted-foreground">
                 Visit / Contact
               </p>
-              <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl"> Anthem Henderson | Homes By Dr. Jan Duffy </h2>
+              <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
+                Anthem Henderson | Homes By Dr. Jan Duffy
+              </h2>
               <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
                 {officeInfo.address.full} · Call{" "}
-                <a href="tel:+17025000453" className="text-primary hover:underline">
+                <a
+                  href="tel:+17025000453"
+                  className="text-primary hover:underline"
+                >
                   (702) 500-0453
                 </a>{" "}
                 · Mon–Fri 9am–6pm, Sat 10am–4pm, Sun by appointment

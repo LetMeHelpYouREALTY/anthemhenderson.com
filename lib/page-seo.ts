@@ -32,7 +32,8 @@ export type PageSeoEntry = {
   directAnswer?: string;
 };
 
-const anthemFaqs = FAQ_DOMAIN_OVERRIDES["anthemhenderson.com"] ?? FAQ_BY_PAGE_TYPE.community;
+const anthemFaqs =
+  FAQ_DOMAIN_OVERRIDES["anthemhenderson.com"] ?? FAQ_BY_PAGE_TYPE.community;
 const buyerFaqs = FAQ_BY_PAGE_TYPE.search;
 const sellerFaqs = FAQ_BY_PAGE_TYPE.search;
 const plusFaqs = FAQ_BY_PAGE_TYPE["55plus"];
@@ -47,7 +48,7 @@ function page(
   title: string,
   description: string,
   breadcrumbs: BreadcrumbItem[],
-  extras: Partial<PageSeoEntry> = {}
+  extras: Partial<PageSeoEntry> = {},
 ): PageSeoEntry {
   return {
     path,
@@ -64,27 +65,28 @@ function page(
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   "/": page(
     "/",
-    "Homes for Sale in Anthem Henderson, NV",
-    `Browse Anthem Henderson homes for sale — Sun City Anthem, Solera, Country Club, and Highlands. ${BRAND}. Call ${PHONE}.`,
+    "Anthem Henderson Homes for Sale | Village Specialist",
+    `Exclusive Anthem Henderson realtor services — village matching, floor-plan comps, 55+ dual-path tours, and Country Club access. ${BRAND}. Call ${PHONE}.`,
     [{ name: "Home", url: "/" }],
     {
       keywords: [
         "Anthem Henderson homes for sale",
-        "Sun City Anthem",
+        "Sun City Anthem realtor",
         "Solera at Anthem",
+        "Anthem Country Club",
         "Homes By Dr. Jan Duffy",
       ],
       faqs: anthemFaqs,
       directAnswer:
-        "Anthem Henderson is a 4,775-acre master plan in Henderson, NV with 14,000+ homes across Sun City Anthem, Solera, Country Club, Highlands, and more. Call Dr. Jan Duffy at 702-500-0453 for live comps.",
-    }
+        "Anthem Henderson is a 4,775-acre master plan in Henderson, NV with 14,000+ homes across Sun City Anthem, Solera, Country Club, Highlands, and more. Dr. Jan Duffy specializes in Anthem village matching and live floor-plan comps — call 702-500-0453.",
+    },
   ),
   "/about": page(
     "/about",
     "About Dr. Jan Duffy — Anthem Henderson REALTOR®",
     `Meet Dr. Jan Duffy, REALTOR® — Anthem Henderson specialist for buyers and sellers, licensed since 2008 · 35 years in Las Vegas. Call ${PHONE}.`,
     crumbs({ name: "About", url: "/about" }),
-    { faqs: anthemFaqs.slice(0, 3) }
+    { faqs: anthemFaqs.slice(0, 3) },
   ),
   "/contact": page(
     "/contact",
@@ -99,27 +101,27 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
         },
         ...anthemFaqs.slice(0, 2),
       ],
-    }
+    },
   ),
   "/faq": page(
     "/faq",
     "Anthem Henderson Real Estate FAQ",
     `Answers about buying and selling in Anthem Henderson — HOAs, Sun City Anthem vs Solera, pricing, and working with Dr. Jan Duffy.`,
     crumbs({ name: "FAQ", url: "/faq" }),
-    { faqs: anthemFaqs }
+    { faqs: anthemFaqs },
   ),
   "/listings": page(
     "/listings",
     "Anthem Henderson MLS Listings",
     `Live MLS homes for sale serving Anthem Henderson and Henderson NV. Search with ${BRAND}.`,
-    crumbs({ name: "Listings", url: "/listings" })
+    crumbs({ name: "Listings", url: "/listings" }),
   ),
   "/buyers": page(
     "/buyers",
-    "Buy a Home in Anthem Henderson",
-    `Buyer representation for Anthem Henderson — comps, private showings, and offer strategy. ${BRAND}. Call ${PHONE}.`,
+    "Buy in Anthem Henderson — Village Matching & Comps",
+    `Anthem buyer representation: village matching, floor-plan comps, gate tours, and offer strategy. ${BRAND}. Call ${PHONE}.`,
     crumbs({ name: "Buyers", url: "/buyers" }),
-    { faqs: buyerFaqs.slice(0, 4) }
+    { faqs: buyerFaqs.slice(0, 4) },
   ),
   "/buyers/california-relocator": page(
     "/buyers/california-relocator",
@@ -127,9 +129,9 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Relocating from California to Anthem Henderson? Dr. Jan Duffy handles tours, comps, and closing. Call ${PHONE}.`,
     crumbs(
       { name: "Buyers", url: "/buyers" },
-      { name: "California Relocator", url: "/buyers/california-relocator" }
+      { name: "California Relocator", url: "/buyers/california-relocator" },
     ),
-    { faqs: FAQ_BY_PAGE_TYPE.lifestyle?.slice(0, 4) ?? buyerFaqs.slice(0, 4) }
+    { faqs: FAQ_BY_PAGE_TYPE.lifestyle?.slice(0, 4) ?? buyerFaqs.slice(0, 4) },
   ),
   "/buyers/first-time-buyers": page(
     "/buyers/first-time-buyers",
@@ -137,8 +139,8 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `First-time buyer guidance for Henderson and Anthem — financing paths, comps, and inspection support. Call ${PHONE}.`,
     crumbs(
       { name: "Buyers", url: "/buyers" },
-      { name: "First-Time Buyers", url: "/buyers/first-time-buyers" }
-    )
+      { name: "First-Time Buyers", url: "/buyers/first-time-buyers" },
+    ),
   ),
   "/buyers/luxury-homes-las-vegas": page(
     "/buyers/luxury-homes-las-vegas",
@@ -146,16 +148,16 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Luxury buyer representation for Anthem Country Club and Henderson estates. Discreet showings. Call ${PHONE}.`,
     crumbs(
       { name: "Buyers", url: "/buyers" },
-      { name: "Luxury Homes", url: "/buyers/luxury-homes-las-vegas" }
+      { name: "Luxury Homes", url: "/buyers/luxury-homes-las-vegas" },
     ),
-    { faqs: luxuryFaqs.slice(0, 4) }
+    { faqs: luxuryFaqs.slice(0, 4) },
   ),
   "/sellers": page(
     "/sellers",
     "Sell Your Anthem Henderson Home",
     `List and sell in Anthem Henderson with floor-plan pricing and Anthem buyer targeting. ${BRAND}. Call ${PHONE}.`,
     crumbs({ name: "Sellers", url: "/sellers" }),
-    { faqs: sellerFaqs.slice(0, 4) }
+    { faqs: sellerFaqs.slice(0, 4) },
   ),
   "/sellers/move-up": page(
     "/sellers/move-up",
@@ -163,8 +165,8 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Sell and buy up within Anthem or Henderson — coordinated timing and comps. Call ${PHONE}.`,
     crumbs(
       { name: "Sellers", url: "/sellers" },
-      { name: "Move-Up", url: "/sellers/move-up" }
-    )
+      { name: "Move-Up", url: "/sellers/move-up" },
+    ),
   ),
   "/sellers/downsizing": page(
     "/sellers/downsizing",
@@ -172,9 +174,9 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Downsizing from a larger home into Anthem 55+ communities? Dr. Jan maps Sun City Anthem vs Solera. Call ${PHONE}.`,
     crumbs(
       { name: "Sellers", url: "/sellers" },
-      { name: "Downsizing", url: "/sellers/downsizing" }
+      { name: "Downsizing", url: "/sellers/downsizing" },
     ),
-    { faqs: plusFaqs.slice(0, 4) }
+    { faqs: plusFaqs.slice(0, 4) },
   ),
   "/sellers/divorce-probate": page(
     "/sellers/divorce-probate",
@@ -182,8 +184,8 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Confidential divorce and probate real estate in Anthem Henderson and Henderson NV. Call ${PHONE}.`,
     crumbs(
       { name: "Sellers", url: "/sellers" },
-      { name: "Divorce & Probate", url: "/sellers/divorce-probate" }
-    )
+      { name: "Divorce & Probate", url: "/sellers/divorce-probate" },
+    ),
   ),
   "/sellers/relocation": page(
     "/sellers/relocation",
@@ -191,34 +193,37 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Selling your Anthem home for a move out of state? Timeline, pricing, and coordination with Dr. Jan. Call ${PHONE}.`,
     crumbs(
       { name: "Sellers", url: "/sellers" },
-      { name: "Relocation", url: "/sellers/relocation" }
-    )
+      { name: "Relocation", url: "/sellers/relocation" },
+    ),
   ),
   "/luxury-homes": page(
     "/luxury-homes",
     "Anthem Country Club & Luxury Homes",
     `Guard-gated Anthem Country Club and Henderson luxury listings. Private tours with Dr. Jan Duffy. Call ${PHONE}.`,
     crumbs({ name: "Luxury Homes", url: "/luxury-homes" }),
-    { faqs: luxuryFaqs.slice(0, 4), geoFocus: "Anthem Country Club, Henderson NV" }
+    {
+      faqs: luxuryFaqs.slice(0, 4),
+      geoFocus: "Anthem Country Club, Henderson NV",
+    },
   ),
   "/new-construction": page(
     "/new-construction",
     "New Construction Near Anthem Henderson",
     `Buyer representation for new construction near Anthem and Henderson — incentives and contract review. Call ${PHONE}.`,
-    crumbs({ name: "New Construction", url: "/new-construction" })
+    crumbs({ name: "New Construction", url: "/new-construction" }),
   ),
   "/investment-properties": page(
     "/investment-properties",
     "Investment Properties — Henderson & Anthem",
     `Investment property guidance in Henderson and the Anthem corridor. ROI analysis with Dr. Jan. Call ${PHONE}.`,
     crumbs({ name: "Investment Properties", url: "/investment-properties" }),
-    { faqs: FAQ_BY_PAGE_TYPE.investment?.slice(0, 4) ?? buyerFaqs.slice(0, 4) }
+    { faqs: FAQ_BY_PAGE_TYPE.investment?.slice(0, 4) ?? buyerFaqs.slice(0, 4) },
   ),
   "/relocation": page(
     "/relocation",
     "Relocate to Anthem Henderson, NV",
     `Relocation specialist for moves into Anthem Henderson — neighborhood tours and live MLS. Call ${PHONE}.`,
-    crumbs({ name: "Relocation", url: "/relocation" })
+    crumbs({ name: "Relocation", url: "/relocation" }),
   ),
   "/home-valuation": page(
     "/home-valuation",
@@ -233,54 +238,56 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
         },
         ...anthemFaqs.slice(0, 2),
       ],
-    }
+    },
   ),
   "/market-report": page(
     "/market-report",
     "Anthem Henderson Market Report",
     `Anthem and Henderson market context — ask Dr. Jan for live sub-community comps. Call ${PHONE}.`,
-    crumbs({ name: "Market Report", url: "/market-report" })
+    crumbs({ name: "Market Report", url: "/market-report" }),
   ),
   "/market-update": page(
     "/market-update",
     "Anthem Henderson Market Update",
     `Current Anthem Henderson market update from Dr. Jan Duffy, REALTOR®.`,
-    crumbs({ name: "Market Update", url: "/market-update" })
+    crumbs({ name: "Market Update", url: "/market-update" }),
   ),
   "/market-insights": page(
     "/market-insights",
     "Anthem & Henderson Market Insights",
     `Local market insights for Anthem Henderson buyers and sellers. Call ${PHONE}.`,
-    crumbs({ name: "Market Insights", url: "/market-insights" })
+    crumbs({ name: "Market Insights", url: "/market-insights" }),
   ),
   "/services": page(
     "/services",
     "Anthem Henderson Real Estate Services",
     `Buy, sell, 55+, luxury, and valuation services focused on Anthem Henderson. ${BRAND}.`,
-    crumbs({ name: "Services", url: "/services" })
+    crumbs({ name: "Services", url: "/services" }),
   ),
   "/google-business": page(
     "/google-business",
     "Google Business Profile — Dr. Jan Duffy",
     `GBP details for Dr. Jan Duffy, REALTOR® — Anthem Henderson real estate. Call ${PHONE}.`,
-    crumbs({ name: "Google Business", url: "/google-business" })
+    crumbs({ name: "Google Business", url: "/google-business" }),
   ),
   "/why-berkshire-hathaway": page(
     "/why-berkshire-hathaway",
-    "Why Work With Dr. Jan Duffy — Anthem", `Why work with Dr. Jan Duffy, a Las Vegas REALTOR® licensed since 2008 · 35 years in Las Vegas, for Anthem Henderson. ${BRAND}.`, crumbs({ name: "Why Dr. Jan", url: "/why-berkshire-hathaway" })
+    "Why Work With Dr. Jan Duffy — Anthem",
+    `Why work with Dr. Jan Duffy, a Las Vegas REALTOR® licensed since 2008 · 35 years in Las Vegas, for Anthem Henderson. ${BRAND}.`,
+    crumbs({ name: "Why Dr. Jan", url: "/why-berkshire-hathaway" }),
   ),
   "/security-policy": page(
     "/security-policy",
     "Security Policy — Anthemhenderson.com",
     `Security and responsible disclosure policy for anthemhenderson.com.`,
     crumbs({ name: "Security Policy", url: "/security-policy" }),
-    { faqs: [] }
+    { faqs: [] },
   ),
   "/neighborhoods": page(
     "/neighborhoods",
     "Anthem & Henderson Neighborhoods",
     `Explore Anthem Henderson sub-communities and greater Henderson neighborhoods with Dr. Jan Duffy.`,
-    crumbs({ name: "Neighborhoods", url: "/neighborhoods" })
+    crumbs({ name: "Neighborhoods", url: "/neighborhoods" }),
   ),
   "/neighborhoods/henderson": page(
     "/neighborhoods/henderson",
@@ -288,9 +295,9 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Henderson real estate guide with Anthem focus — master-planned communities and live MLS. Call ${PHONE}.`,
     crumbs(
       { name: "Neighborhoods", url: "/neighborhoods" },
-      { name: "Henderson", url: "/neighborhoods/henderson" }
+      { name: "Henderson", url: "/neighborhoods/henderson" },
     ),
-    { geoFocus: "Henderson, NV" }
+    { geoFocus: "Henderson, NV" },
   ),
   "/neighborhoods/summerlin": page(
     "/neighborhoods/summerlin",
@@ -298,9 +305,9 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Summerlin homes for sale with guidance from Dr. Jan — compare with Anthem Henderson options. Call ${PHONE}.`,
     crumbs(
       { name: "Neighborhoods", url: "/neighborhoods" },
-      { name: "Summerlin", url: "/neighborhoods/summerlin" }
+      { name: "Summerlin", url: "/neighborhoods/summerlin" },
     ),
-    { geoFocus: "Summerlin, Las Vegas NV" }
+    { geoFocus: "Summerlin, Las Vegas NV" },
   ),
   "/neighborhoods/green-valley": page(
     "/neighborhoods/green-valley",
@@ -308,8 +315,8 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Green Valley Henderson homes — nearby to Anthem. Expert guidance from Dr. Jan Duffy. Call ${PHONE}.`,
     crumbs(
       { name: "Neighborhoods", url: "/neighborhoods" },
-      { name: "Green Valley", url: "/neighborhoods/green-valley" }
-    )
+      { name: "Green Valley", url: "/neighborhoods/green-valley" },
+    ),
   ),
   "/neighborhoods/the-ridges": page(
     "/neighborhoods/the-ridges",
@@ -317,9 +324,9 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `The Ridges Summerlin luxury homes with Dr. Jan Duffy. Call ${PHONE}.`,
     crumbs(
       { name: "Neighborhoods", url: "/neighborhoods" },
-      { name: "The Ridges", url: "/neighborhoods/the-ridges" }
+      { name: "The Ridges", url: "/neighborhoods/the-ridges" },
     ),
-    { faqs: luxuryFaqs.slice(0, 3) }
+    { faqs: luxuryFaqs.slice(0, 3) },
   ),
   "/neighborhoods/southern-highlands": page(
     "/neighborhoods/southern-highlands",
@@ -327,8 +334,8 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Southern Highlands Las Vegas homes — compare with Anthem Henderson. Call ${PHONE}.`,
     crumbs(
       { name: "Neighborhoods", url: "/neighborhoods" },
-      { name: "Southern Highlands", url: "/neighborhoods/southern-highlands" }
-    )
+      { name: "Southern Highlands", url: "/neighborhoods/southern-highlands" },
+    ),
   ),
   "/neighborhoods/north-las-vegas": page(
     "/neighborhoods/north-las-vegas",
@@ -336,8 +343,8 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `North Las Vegas homes for sale with Dr. Jan Duffy, REALTOR®. Call ${PHONE}.`,
     crumbs(
       { name: "Neighborhoods", url: "/neighborhoods" },
-      { name: "North Las Vegas", url: "/neighborhoods/north-las-vegas" }
-    )
+      { name: "North Las Vegas", url: "/neighborhoods/north-las-vegas" },
+    ),
   ),
   "/neighborhoods/skye-canyon": page(
     "/neighborhoods/skye-canyon",
@@ -345,8 +352,8 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Skye Canyon Las Vegas homes — new construction and resale. Call ${PHONE}.`,
     crumbs(
       { name: "Neighborhoods", url: "/neighborhoods" },
-      { name: "Skye Canyon", url: "/neighborhoods/skye-canyon" }
-    )
+      { name: "Skye Canyon", url: "/neighborhoods/skye-canyon" },
+    ),
   ),
   "/neighborhoods/centennial-hills": page(
     "/neighborhoods/centennial-hills",
@@ -354,8 +361,8 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Centennial Hills Las Vegas homes with Dr. Jan Duffy. Call ${PHONE}.`,
     crumbs(
       { name: "Neighborhoods", url: "/neighborhoods" },
-      { name: "Centennial Hills", url: "/neighborhoods/centennial-hills" }
-    )
+      { name: "Centennial Hills", url: "/neighborhoods/centennial-hills" },
+    ),
   ),
   "/neighborhoods/inspirada": page(
     "/neighborhoods/inspirada",
@@ -363,9 +370,9 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Inspirada Henderson homes — master-planned living near Anthem. Call ${PHONE}.`,
     crumbs(
       { name: "Neighborhoods", url: "/neighborhoods" },
-      { name: "Inspirada", url: "/neighborhoods/inspirada" }
+      { name: "Inspirada", url: "/neighborhoods/inspirada" },
     ),
-    { geoFocus: "Inspirada, Henderson NV" }
+    { geoFocus: "Inspirada, Henderson NV" },
   ),
   "/neighborhoods/mountains-edge": page(
     "/neighborhoods/mountains-edge",
@@ -373,15 +380,18 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Mountain's Edge Las Vegas homes with Dr. Jan Duffy. Call ${PHONE}.`,
     crumbs(
       { name: "Neighborhoods", url: "/neighborhoods" },
-      { name: "Mountain's Edge", url: "/neighborhoods/mountains-edge" }
-    )
+      { name: "Mountain's Edge", url: "/neighborhoods/mountains-edge" },
+    ),
   ),
   "/55-plus-communities": page(
     "/55-plus-communities",
     "55+ Communities — Sun City Anthem & Solera",
     `Compare Anthem 55+ communities — Sun City Anthem and Solera at Anthem — with Dr. Jan Duffy. Call ${PHONE}.`,
     crumbs({ name: "55+ Communities", url: "/55-plus-communities" }),
-    { faqs: plusFaqs.slice(0, 4), geoFocus: "Sun City Anthem & Solera, Henderson NV" }
+    {
+      faqs: plusFaqs.slice(0, 4),
+      geoFocus: "Sun City Anthem & Solera, Henderson NV",
+    },
   ),
   "/55-plus-communities/sun-city-anthem": page(
     "/55-plus-communities/sun-city-anthem",
@@ -389,14 +399,14 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Sun City Anthem 55+ homes in Henderson — Del Webb resort amenities, live MLS, and comps. Call ${PHONE}.`,
     crumbs(
       { name: "55+ Communities", url: "/55-plus-communities" },
-      { name: "Sun City Anthem", url: "/55-plus-communities/sun-city-anthem" }
+      { name: "Sun City Anthem", url: "/55-plus-communities/sun-city-anthem" },
     ),
     {
       faqs: anthemFaqs,
       geoFocus: "Sun City Anthem, Henderson NV",
       directAnswer:
         "Sun City Anthem is a Del Webb 55+ community in Anthem Henderson with 7,000+ homes and multiple recreation centers. Call 702-500-0453 for live listings.",
-    }
+    },
   ),
   "/55-plus-communities/solera-anthem": page(
     "/55-plus-communities/solera-anthem",
@@ -404,9 +414,9 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Solera at Anthem guard-gated 55+ homes — boutique scale vs Sun City Anthem. Call ${PHONE}.`,
     crumbs(
       { name: "55+ Communities", url: "/55-plus-communities" },
-      { name: "Solera at Anthem", url: "/55-plus-communities/solera-anthem" }
+      { name: "Solera at Anthem", url: "/55-plus-communities/solera-anthem" },
     ),
-    { faqs: anthemFaqs, geoFocus: "Solera at Anthem, Henderson NV" }
+    { faqs: anthemFaqs, geoFocus: "Solera at Anthem, Henderson NV" },
   ),
   "/55-plus-communities/sun-city-summerlin": page(
     "/55-plus-communities/sun-city-summerlin",
@@ -414,9 +424,12 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Sun City Summerlin 55+ homes — compare with Sun City Anthem. Call ${PHONE}.`,
     crumbs(
       { name: "55+ Communities", url: "/55-plus-communities" },
-      { name: "Sun City Summerlin", url: "/55-plus-communities/sun-city-summerlin" }
+      {
+        name: "Sun City Summerlin",
+        url: "/55-plus-communities/sun-city-summerlin",
+      },
     ),
-    { faqs: plusFaqs.slice(0, 4) }
+    { faqs: plusFaqs.slice(0, 4) },
   ),
   "/55-plus-communities/del-webb-lake-las-vegas": page(
     "/55-plus-communities/del-webb-lake-las-vegas",
@@ -424,9 +437,12 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Del Webb Lake Las Vegas 55+ homes with Dr. Jan Duffy. Call ${PHONE}.`,
     crumbs(
       { name: "55+ Communities", url: "/55-plus-communities" },
-      { name: "Del Webb Lake Las Vegas", url: "/55-plus-communities/del-webb-lake-las-vegas" }
+      {
+        name: "Del Webb Lake Las Vegas",
+        url: "/55-plus-communities/del-webb-lake-las-vegas",
+      },
     ),
-    { faqs: plusFaqs.slice(0, 4) }
+    { faqs: plusFaqs.slice(0, 4) },
   ),
   "/55-plus-communities/heritage-stonebridge": page(
     "/55-plus-communities/heritage-stonebridge",
@@ -434,9 +450,12 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Heritage at Stonebridge 55+ Summerlin homes. Call ${PHONE}.`,
     crumbs(
       { name: "55+ Communities", url: "/55-plus-communities" },
-      { name: "Heritage Stonebridge", url: "/55-plus-communities/heritage-stonebridge" }
+      {
+        name: "Heritage Stonebridge",
+        url: "/55-plus-communities/heritage-stonebridge",
+      },
     ),
-    { faqs: plusFaqs.slice(0, 4) }
+    { faqs: plusFaqs.slice(0, 4) },
   ),
   "/55-plus-communities/trilogy-summerlin": page(
     "/55-plus-communities/trilogy-summerlin",
@@ -444,9 +463,12 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Trilogy at Sunstone / Summerlin 55+ homes. Call ${PHONE}.`,
     crumbs(
       { name: "55+ Communities", url: "/55-plus-communities" },
-      { name: "Trilogy Summerlin", url: "/55-plus-communities/trilogy-summerlin" }
+      {
+        name: "Trilogy Summerlin",
+        url: "/55-plus-communities/trilogy-summerlin",
+      },
     ),
-    { faqs: plusFaqs.slice(0, 4) }
+    { faqs: plusFaqs.slice(0, 4) },
   ),
   "/55-plus-communities/sun-city-aliante": page(
     "/55-plus-communities/sun-city-aliante",
@@ -454,9 +476,12 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Sun City Aliante 55+ homes in North Las Vegas. Call ${PHONE}.`,
     crumbs(
       { name: "55+ Communities", url: "/55-plus-communities" },
-      { name: "Sun City Aliante", url: "/55-plus-communities/sun-city-aliante" }
+      {
+        name: "Sun City Aliante",
+        url: "/55-plus-communities/sun-city-aliante",
+      },
     ),
-    { faqs: plusFaqs.slice(0, 4) }
+    { faqs: plusFaqs.slice(0, 4) },
   ),
 };
 
@@ -479,8 +504,8 @@ export function getPageSeo(pathname: string): PageSeoEntry {
       `Property details and Anthem Henderson market context from ${BRAND}. Call ${PHONE}.`,
       crumbs(
         { name: "Listings", url: "/listings" },
-        { name: "Property", url: path }
-      )
+        { name: "Property", url: path },
+      ),
     );
   }
 
@@ -489,7 +514,7 @@ export function getPageSeo(pathname: string): PageSeoEntry {
     BRAND,
     siteConfig.description,
     crumbs({ name: "Page", url: path }),
-    { faqs: anthemFaqs.slice(0, 3) }
+    { faqs: anthemFaqs.slice(0, 3) },
   );
 }
 
@@ -497,14 +522,8 @@ export function createPageMetadata(pathname: string): Metadata {
   const seo = getPageSeo(pathname);
   const canonical = `${BASE_URL}${seo.path === "/" ? "" : seo.path}`;
   // Homepage: single concise title (30–60 chars); layout template must not append brand again.
-  const ogTitle =
-    seo.path === "/"
-      ? seo.title
-      : `${seo.title} | ${BRAND}`;
-  const title =
-    seo.path === "/"
-      ? { absolute: seo.title }
-      : seo.title;
+  const ogTitle = seo.path === "/" ? seo.title : `${seo.title} | ${BRAND}`;
+  const title = seo.path === "/" ? { absolute: seo.title } : seo.title;
 
   return {
     title,
@@ -529,10 +548,10 @@ export function createPageMetadata(pathname: string): Metadata {
       locale: "en_US",
       images: [
         {
-          url: `${BASE_URL}/realty/heroes/hero-homes-for-sale.png`,
+          url: `${BASE_URL}/images/hero/anthem-henderson-hero-h1.jpg`,
           width: 1536,
           height: 1024,
-          alt: "Anthem Henderson homes — Homes By Dr. Jan Duffy",
+          alt: "Anthem Henderson foothill homes — Homes By Dr. Jan Duffy",
         },
       ],
     },
@@ -540,7 +559,7 @@ export function createPageMetadata(pathname: string): Metadata {
       card: "summary_large_image",
       title: ogTitle,
       description: seo.description,
-      images: [`${BASE_URL}/realty/heroes/hero-homes-for-sale.png`],
+      images: [`${BASE_URL}/images/hero/anthem-henderson-hero-h1.jpg`],
     },
     robots: {
       index: true,

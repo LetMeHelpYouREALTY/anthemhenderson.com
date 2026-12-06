@@ -16,6 +16,8 @@ jobs:
   deploy-preview:
     name: Deploy to Vercel Preview
     runs-on: ubuntu-latest
+    # Native Vercel Git integration is the source of truth; this workflow is best-effort.
+    continue-on-error: true
     outputs:
       preview-url: ${{ steps.deploy.outputs.url }}
     steps:
@@ -28,23 +30,47 @@ jobs:
           node-version: '20'
           cache: 'npm'
 
+      - name: Check Vercel secrets
+        id: secrets
+        run: |
+          if [ -z "${{ secrets.VERCEL_TOKEN }}" ] || [ -z "${{ secrets.VERCEL_ORG_ID }}" ] || [ -z "${{ secrets.VERCEL_PROJECT_ID }}" ]; then
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo "Skipping GH Action Vercel preview — secrets missing (native Vercel Git integration still deploys)."
+          else
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Install Vercel CLI
+        if: steps.secrets.outputs.configured == 'true'
         run: npm install -g vercel@latest
 
       - name: Pull Vercel Environment Information
+        id: pull
+        if: steps.secrets.outputs.configured == 'true'
+        continue-on-error: true
         run: vercel pull --yes --environment=preview --token=${{ secrets.VERCEL_TOKEN }}
 
       - name: Build Project Artifacts
+        id: build
+        if: steps.secrets.outputs.configured == 'true' && steps.pull.outcome == 'success'
+        continue-on-error: true
         run: vercel build --token=${{ secrets.VERCEL_TOKEN }}
 
       - name: Deploy to Vercel
         id: deploy
+        if: steps.secrets.outputs.configured == 'true' && steps.build.outcome == 'success'
+        continue-on-error: true
         run: |
           url=$(vercel deploy --prebuilt --token=${{ secrets.VERCEL_TOKEN }})
           echo "url=$url" >> $GITHUB_OUTPUT
           echo "Deployed to: $url"
 
+      - name: Note soft-skip
+        if: steps.pull.outcome == 'failure' || steps.secrets.outputs.configured != 'true'
+        run: echo "Vercel GH Action preview skipped or failed — check VERCEL_ORG_ID/PROJECT_ID. Native Vercel deploy still runs."
+
       - name: Comment PR with Preview URL
+        if: steps.deploy.outputs.url != ''
         uses: actions/github-script@v7
         with:
           script: |

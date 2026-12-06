@@ -1,58 +1,48 @@
-# Image Assets Guide
+# Anthem Henderson image assets
 
-## Folder Structure
+All photos on this site support Anthem Henderson H1/H2/H3 content — not generic Las Vegas skyline placeholders.
+
+## Structure
 
 ```
 images/
-├── hero/           # Homepage hero backgrounds
+├── hero/           # Homepage H1 backgrounds
 ├── agent/          # Dr. Jan Duffy photos
-├── properties/     # Listing photos
-├── neighborhoods/  # Area/community photos
+├── neighborhoods/  # Anthem village / section photos (H2–H3)
+├── services/       # Anthem-unique realtor service visuals
+├── properties/     # Listing photos (MLS / RealScout)
 ├── testimonials/   # Client headshots
 └── logos/          # Brand assets
 ```
 
-## Recommended Specifications
+## Live assets (Dec 2026)
 
-| Folder | Size | Format | Notes |
-|--------|------|--------|-------|
-| hero/ | 1920x1080+ | WebP, JPG | 16:9 ratio, compress <200KB |
-| agent/ | 400x400+ | WebP, JPG | Square, professional headshot |
-| properties/ | 1200x800+ | WebP, JPG | Landscape, MLS-quality |
-| neighborhoods/ | 1200x800+ | WebP, JPG | Scenic community shots |
-| testimonials/ | 200x200 | WebP, JPG | Square, optional |
-| logos/ | Various | PNG, SVG | Transparent background |
+| Path                                       | Supports                                   |
+| ------------------------------------------ | ------------------------------------------ |
+| `hero/anthem-henderson-hero-h1.jpg`        | Homepage H1 — Anthem foothill master plan  |
+| `neighborhoods/anthem-listings-h2.jpg`     | H2 — Current Anthem homes for sale         |
+| `neighborhoods/anthem-country-club-h2.jpg` | H2 — Why Anthem specialists / Country Club |
+| `neighborhoods/anthem-55plus-h3.jpg`       | H3 — Sun City Anthem / Solera amenities    |
+| `neighborhoods/anthem-highlands-h3.jpg`    | H3 — Highlands / Coventry / Madeira        |
+| `services/anthem-realtor-services-h3.jpg`  | H3 — Anthem-unique realtor services        |
+| `agent/dr-jan-duffy.jpg`                   | About + sidebar agent photo                |
 
-## Naming Conventions
-
-- Use lowercase with hyphens: `summerlin-aerial.webp`
-- Be descriptive: `dr-jan-duffy-headshot.jpg`
-- Include size if multiple: `hero-desktop.webp`, `hero-mobile.webp`
-
-## Image Optimization
-
-Before uploading, optimize images:
-
-1. **Online tools**: [Squoosh](https://squoosh.app), [TinyPNG](https://tinypng.com)
-2. **CLI**: `npx @squoosh/cli --webp '{"quality":80}' image.jpg`
-3. **Target**: <200KB for hero, <100KB for thumbnails
-
-## Usage in Code
+## Usage
 
 ```tsx
-import Image from 'next/image'
+import Image from "next/image";
 
-<Image 
-  src="/images/hero/las-vegas-skyline.webp"
-  alt="Las Vegas skyline at sunset"
-  width={1920}
-  height={1080}
-  priority // for above-fold images
-/>
+<Image
+  src="/images/hero/anthem-henderson-hero-h1.jpg"
+  alt="Anthem Henderson foothill homes with McCullough Range mountain views at golden hour"
+  fill
+  priority
+  sizes="100vw"
+/>;
 ```
 
-## Notes
+## Rules
 
-- Next.js auto-optimizes images via `next/image`
-- WebP preferred for web (30% smaller than JPEG)
-- Always include descriptive alt text for SEO/accessibility
+- Prefer Anthem-specific alt text naming village + geography.
+- Fair Housing: describe place/amenities — never protected-class proxies.
+- Optimize large heroes (<200KB when practical); Next.js Image handles formats.

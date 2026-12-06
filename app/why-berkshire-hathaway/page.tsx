@@ -3,7 +3,15 @@ import { createPageMetadata } from "@/lib/page-seo";
 import Footer from "@/components/layouts/Footer";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import Link from "next/link";
-import { Shield, Users, Globe, Award, TrendingUp, CheckCircle, Phone } from "lucide-react";
+import {
+  Shield,
+  Users,
+  Globe,
+  Award,
+  TrendingUp,
+  CheckCircle,
+  Phone,
+} from "lucide-react";
 
 export const metadata = createPageMetadata("/why-berkshire-hathaway");
 
@@ -13,7 +21,7 @@ const organizationSchema = {
   "@type": "Organization",
   name: "Berkshire Hathaway HomeServices",
   url: "https://www.bhhs.com",
-  logo: "https://anthemhenderson.com/favicon-32x32.png",
+  logo: "https://www.anthemhenderson.com/favicon-32x32.png",
   description:
     "Berkshire Hathaway HomeServices is a real estate brokerage network, part of Berkshire Hathaway Inc., one of the world's most respected and trusted companies.",
   parentOrganization: {
@@ -42,8 +50,9 @@ export default function WhyBerkshireHathawayPage() {
               Why Work With Dr. Jan Duffy?
             </h1>
             <p className="text-xl text-slate-600 leading-relaxed">
-              Licensed since 2008 · 35 years in Las Vegas, Dr. Jan Duffy brings trust, ethical standards, and local
-              knowledge to every Anthem and Henderson move.
+              Licensed since 2008 · 35 years in Las Vegas, Dr. Jan Duffy brings
+              trust, ethical standards, and local knowledge to every Anthem and
+              Henderson move.
             </p>
           </div>
 
@@ -57,9 +66,12 @@ export default function WhyBerkshireHathawayPage() {
                 <div className="bg-blue-100 rounded-full p-4 w-16 h-16 flex items-center justify-center mb-6">
                   <Shield className="h-8 w-8 text-blue-600" />
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-3">Unmatched Trust</h3>
+                <h3 className="text-xl font-bold text-slate-900 mb-3">
+                  Unmatched Trust
+                </h3>
                 <p className="text-slate-600">
-                  Integrity and reliability in every transaction, built over a career licensed since 2008 · 35 years in Las Vegas.
+                  Integrity and reliability in every transaction, built over a
+                  career licensed since 2008 · 35 years in Las Vegas.
                 </p>
               </div>
 
@@ -67,10 +79,13 @@ export default function WhyBerkshireHathawayPage() {
                 <div className="bg-blue-100 rounded-full p-4 w-16 h-16 flex items-center justify-center mb-6">
                   <Users className="h-8 w-8 text-blue-600" />
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-3">Referral Network</h3>
+                <h3 className="text-xl font-bold text-slate-900 mb-3">
+                  Referral Network
+                </h3>
                 <p className="text-slate-600">
-                  A nationwide network of trusted agents means seamless referrals for relocations
-                  and connections to buyers from across the country.
+                  A nationwide network of trusted agents means seamless
+                  referrals for relocations and connections to buyers from
+                  across the country.
                 </p>
               </div>
 
@@ -78,10 +93,13 @@ export default function WhyBerkshireHathawayPage() {
                 <div className="bg-blue-100 rounded-full p-4 w-16 h-16 flex items-center justify-center mb-6">
                   <Globe className="h-8 w-8 text-blue-600" />
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-3">World-Class Marketing</h3>
+                <h3 className="text-xl font-bold text-slate-900 mb-3">
+                  World-Class Marketing
+                </h3>
                 <p className="text-slate-600">
-                  Professional photography, MLS syndication, and targeted digital advertising put
-                  your property in front of qualified buyers.
+                  Professional photography, MLS syndication, and targeted
+                  digital advertising put your property in front of qualified
+                  buyers.
                 </p>
               </div>
 
@@ -89,10 +107,12 @@ export default function WhyBerkshireHathawayPage() {
                 <div className="bg-blue-100 rounded-full p-4 w-16 h-16 flex items-center justify-center mb-6">
                   <Award className="h-8 w-8 text-blue-600" />
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-3">Ethical Standards</h3>
+                <h3 className="text-xl font-bold text-slate-900 mb-3">
+                  Ethical Standards
+                </h3>
                 <p className="text-slate-600">
-                  Dr. Jan follows strict ethical guidelines that go beyond industry requirements.
-                  Your interests always come first.
+                  Dr. Jan follows strict ethical guidelines that go beyond
+                  industry requirements. Your interests always come first.
                 </p>
               </div>
 
@@ -100,10 +120,12 @@ export default function WhyBerkshireHathawayPage() {
                 <div className="bg-blue-100 rounded-full p-4 w-16 h-16 flex items-center justify-center mb-6">
                   <TrendingUp className="h-8 w-8 text-blue-600" />
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-3">Las Vegas REALTOR®</h3>
+                <h3 className="text-xl font-bold text-slate-900 mb-3">
+                  Las Vegas REALTOR®
+                </h3>
                 <p className="text-slate-600">
-                  Ranked among the top 1% of Las Vegas REALTORS®, with $127M+ in closed
-                  transactions.
+                  Ranked among the top 1% of Las Vegas REALTORS®, with $127M+
+                  in closed transactions.
                 </p>
               </div>
 
@@ -111,10 +133,12 @@ export default function WhyBerkshireHathawayPage() {
                 <div className="bg-blue-100 rounded-full p-4 w-16 h-16 flex items-center justify-center mb-6">
                   <CheckCircle className="h-8 w-8 text-blue-600" />
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-3">Proven Results</h3>
+                <h3 className="text-xl font-bold text-slate-900 mb-3">
+                  Proven Results
+                </h3>
                 <p className="text-slate-600">
-                  500+ transactions helping families achieve their real estate goals in Southern
-                  Nevada.
+                  500+ transactions helping families achieve their real estate
+                  goals in Southern Nevada.
                 </p>
               </div>
             </div>
@@ -128,9 +152,10 @@ export default function WhyBerkshireHathawayPage() {
                   Your Local Expert in Las Vegas
                 </h2>
                 <p className="text-lg text-slate-700 mb-6">
-                  Dr. Jan Duffy serves Las Vegas, Henderson, Summerlin, and all of Southern
-                  Nevada. Licensed since 2008 · 35 years in Las Vegas with $127M+ in Dr. Duffy Group career sales, she
-                  brings hometown expertise to every move.
+                  Dr. Jan Duffy serves Las Vegas, Henderson, Summerlin, and all
+                  of Southern Nevada. Licensed since 2008 · 35 years in Las
+                  Vegas with $127M+ in Dr. Duffy Group career sales, she brings
+                  hometown expertise to every move.
                 </p>
                 <ul className="space-y-3 mb-8">
                   {[
@@ -155,9 +180,10 @@ export default function WhyBerkshireHathawayPage() {
               </div>
               <div className="bg-slate-100 rounded-lg p-8">
                 <blockquote className="text-lg text-slate-700 italic mb-4">
-                  "When clients ask why they should choose me, I tell them: you get a REALTOR®
-                  who has been licensed since 2008 · 35 years in Las Vegas, world-class marketing, and someone who
-                  puts your interests first."
+                  "When clients ask why they should choose me, I tell them: you
+                  get a REALTOR® who has been licensed since 2008 · 35 years in
+                  Las Vegas, world-class marketing, and someone who puts your
+                  interests first."
                 </blockquote>
                 <cite className="text-slate-900 font-semibold">
                   — Dr. Jan Duffy, REALTOR®
@@ -200,7 +226,8 @@ export default function WhyBerkshireHathawayPage() {
               Experience the Difference
             </h2>
             <p className="text-xl text-slate-300 mb-8">
-              Ready to work with a Las Vegas REALTOR®? Contact Dr. Jan Duffy today.
+              Ready to work with a Las Vegas REALTOR®? Contact Dr. Jan Duffy
+              today.
             </p>
             <a
               href="tel:+17025000453"
@@ -213,7 +240,9 @@ export default function WhyBerkshireHathawayPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">
+          Last Updated: January 2026
+        </div>
       </main>
       <RealScoutListings />
       <Footer />

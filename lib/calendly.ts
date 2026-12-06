@@ -7,7 +7,12 @@ export const CALENDLY_EVENTS = {
 
 export type CalendlyEvent = keyof typeof CALENDLY_EVENTS;
 
-const SELLER_PATHS = ["/home-valuation", "/sellers", "/market-report", "/market-insights"];
+const SELLER_PATHS = [
+  "/home-valuation",
+  "/sellers",
+  "/market-report",
+  "/market-insights",
+];
 const BUYER_PATHS = ["/buyers", "/luxury-homes"];
 
 export function calendlyEventForPath(pathname: string): CalendlyEvent {
@@ -18,7 +23,11 @@ export function calendlyEventForPath(pathname: string): CalendlyEvent {
 }
 
 /** Booking URL with UTMs; utm_source = bare domain for the Calendly → FUB worker. */
-export function calendlyUrl(event: CalendlyEvent, medium: string, pathname: string): string {
+export function calendlyUrl(
+  event: CalendlyEvent,
+  medium: string,
+  pathname: string,
+): string {
   const path = pathname.replace(/^\/|\/$/g, "");
   const params = new URLSearchParams({
     hide_gdpr_banner: "1",

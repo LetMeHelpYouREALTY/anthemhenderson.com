@@ -3,8 +3,9 @@ import { GeistSans } from "geist/font/sans";
 import "./globals.css";
 import { headers } from "next/headers";
 import { Analytics } from "@vercel/analytics/react";
-import Script from "next/script";
 import RouteJsonLd from "@/components/seo/RouteJsonLd";
+import RealScoutScript from "@/components/realscout/RealScoutScript";
+import AIChatWidget from "@/components/chat/AIChatWidget";
 import { createPageMetadata, normalizePath } from "@/lib/page-seo";
 import { siteConfig } from "@/lib/site-config";
 
@@ -41,23 +42,16 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${GeistSans.className} dark`}>
+      <head>
+        <link rel="preconnect" href="https://em.realscout.com" />
+        <link rel="dns-prefetch" href="https://em.realscout.com" />
+        <link rel="dns-prefetch" href="https://d1buiexcd5gara.cloudfront.net" />
+      </head>
       <body className="antialiased">
         <RouteJsonLd />
-        <Script
-          src="https://em.realscout.com/widgets/realscout-web-components.umd.js"
-          type="module"
-          strategy="afterInteractive"
-        />
-        <Script id="widget-tracker" strategy="afterInteractive">{`
-          (function(w,i,d,g,e,t){w["WidgetTrackerObject"]=g;(w[g]=w[g]||function()
-          {(w[g].q=w[g].q||[]).push(arguments);}),(w[g].ds=1*new Date());(e="script"),
-          (t=d.createElement(e)),(e=d.getElementsByTagName(e)[0]);t.async=1;t.src=i;
-          e.parentNode.insertBefore(t,e);})
-          (window,"https://widgetbe.com/agent",document,"widgetTracker");
-          window.widgetTracker("create","WT-XQHVYQWW");
-          window.widgetTracker("send","pageview");
-        `}</Script>
+        <RealScoutScript />
         {children}
+        <AIChatWidget />
         <Analytics />
       </body>
     </html>

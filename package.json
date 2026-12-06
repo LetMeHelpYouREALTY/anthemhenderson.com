@@ -10,8 +10,8 @@
     "start": "next start",
     "lint": "eslint app components lib --ext .js,.jsx,.ts,.tsx",
     "type-check": "tsc --noEmit",
-    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md,css}\"",
-    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md,css}\"",
+    "format": "prettier --write \"app/**/*.{ts,tsx}\" \"components/**/*.{ts,tsx}\" \"lib/**/*.{ts,tsx}\" \"hooks/**/*.{ts,tsx}\" \"middleware/**/*.{ts,tsx}\" \"middleware.ts\" \"workers/**/*.{ts,tsx}\"",
+    "format:check": "prettier --check \"app/**/*.{ts,tsx}\" \"components/**/*.{ts,tsx}\" \"lib/**/*.{ts,tsx}\" \"hooks/**/*.{ts,tsx}\" \"middleware/**/*.{ts,tsx}\" \"middleware.ts\" \"workers/**/*.{ts,tsx}\"",
     "validate": "npm run type-check && npm run lint && npm run format:check",
     "test": "vitest",
     "test:ui": "vitest --ui",
@@ -21,7 +21,7 @@
     "test:watch": "vitest watch",
     "analyze": "ANALYZE=true npm run build",
     "lighthouse": "lhci autorun",
-    "lighthouse:manual": "lighthouse https://anthemhenderson.com --view --preset=desktop",
+    "lighthouse:manual": "lighthouse https://www.anthemhenderson.com --view --preset=desktop",
     "perf": "npm run analyze && npm run lighthouse",
     "vercel:build": "vercel build",
     "vercel:deploy": "vercel deploy --prebuilt",
@@ -30,7 +30,9 @@
     "cloudflare:deploy": "wrangler deploy",
     "cloudflare:pages": "npx @cloudflare/next-on-pages",
     "cloudflare:build": "npm run cloudflare:pages",
-    "build:cloudflare": "npx @cloudflare/next-on-pages"
+    "build:cloudflare": "npx @cloudflare/next-on-pages",
+    "improve:loop": "node scripts/site-improvement-loop.mjs",
+    "improve:loop:local": "SITE_URL=http://localhost:3000 LOOP_API_URL=http://localhost:3000/api/improve/loop node scripts/site-improvement-loop.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.24.0",

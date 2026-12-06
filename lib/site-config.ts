@@ -104,26 +104,50 @@ export const anthemCommunities = [
   {
     name: "Sun City Anthem",
     slug: "sun-city-anthem",
-    description: "Del Webb 55+ active adult community with recreation centers, golf, and resort amenities",
-    highlights: ["55+ active adult", "7,000+ homes", "Multiple rec centers", "Golf & pickleball"],
+    description:
+      "Del Webb 55+ active adult community with recreation centers, golf, and resort amenities",
+    highlights: [
+      "55+ active adult",
+      "7,000+ homes",
+      "Multiple rec centers",
+      "Golf & pickleball",
+    ],
   },
   {
     name: "Solera at Anthem",
     slug: "solera-at-anthem",
-    description: "Boutique guard-gated 55+ community with clubhouse, pools, and fitness",
-    highlights: ["55+ guard-gated", "~1,000–1,800 homes", "Clubhouse & pools", "Lower scale than SCA"],
+    description:
+      "Boutique guard-gated 55+ community with clubhouse, pools, and fitness",
+    highlights: [
+      "55+ guard-gated",
+      "~1,000–1,800 homes",
+      "Clubhouse & pools",
+      "Lower scale than SCA",
+    ],
   },
   {
     name: "Anthem Country Club",
     slug: "anthem-country-club",
-    description: "Guard-gated luxury golf community with custom and semi-custom estates",
-    highlights: ["24/7 guard-gated", "Golf course living", "Custom estates", "Luxury inventory"],
+    description:
+      "Guard-gated luxury golf community with custom and semi-custom estates",
+    highlights: [
+      "24/7 guard-gated",
+      "Golf course living",
+      "Custom estates",
+      "Luxury inventory",
+    ],
   },
   {
     name: "Anthem Highlands",
     slug: "anthem-highlands",
-    description: "Established single-family neighborhoods with foothill and valley views",
-    highlights: ["Single-family homes", "Foothill setting", "Trail access", "Henderson location"],
+    description:
+      "Established single-family neighborhoods with foothill and valley views",
+    highlights: [
+      "Single-family homes",
+      "Foothill setting",
+      "Trail access",
+      "Henderson location",
+    ],
   },
 ];
 
@@ -132,23 +156,40 @@ export const neighborhoods = [
   {
     name: "Anthem",
     slug: "anthem",
-    description: "Henderson's largest master-planned community on the McCullough Range foothills",
+    description:
+      "Henderson's largest master-planned community on the McCullough Range foothills",
     medianPrice: "Call for comps",
-    highlights: ["4,775 acres", "14,000+ homes", "55+ & luxury options", "Sloan Canyon access"],
+    highlights: [
+      "4,775 acres",
+      "14,000+ homes",
+      "55+ & luxury options",
+      "Sloan Canyon access",
+    ],
   },
   {
     name: "Henderson",
     slug: "henderson",
-    description: "Nevada's second-largest city with master-planned communities and Lake Las Vegas",
+    description:
+      "Nevada's second-largest city with master-planned communities and Lake Las Vegas",
     medianPrice: "$485,000",
-    highlights: ["Master-planned communities", "Lake Las Vegas", "Green Valley", "Anthem"],
+    highlights: [
+      "Master-planned communities",
+      "Lake Las Vegas",
+      "Green Valley",
+      "Anthem",
+    ],
   },
   {
     name: "Summerlin",
     slug: "summerlin",
     description: "Master-planned community with parks, trails, and golf",
     medianPrice: "$625,000",
-    highlights: ["Red Rock views", "150+ parks", "Golf courses", "Village living"],
+    highlights: [
+      "Red Rock views",
+      "150+ parks",
+      "Golf courses",
+      "Village living",
+    ],
   },
   {
     name: "Green Valley",
@@ -162,28 +203,48 @@ export const neighborhoods = [
     slug: "the-ridges",
     description: "Ultra-luxury guard-gated community in Summerlin",
     medianPrice: "$2.5M",
-    highlights: ["Celebrity homes", "Custom estates", "Bear's Best Golf", "Strip views"],
+    highlights: [
+      "Celebrity homes",
+      "Custom estates",
+      "Bear's Best Golf",
+      "Strip views",
+    ],
   },
   {
     name: "Southern Highlands",
     slug: "southern-highlands",
     description: "Master-planned luxury community with championship golf",
     medianPrice: "$750,000",
-    highlights: ["Golf community", "Guard-gated", "Mountain views", "Luxury amenities"],
+    highlights: [
+      "Golf community",
+      "Guard-gated",
+      "Mountain views",
+      "Luxury amenities",
+    ],
   },
   {
     name: "Inspirada",
     slug: "inspirada",
     description: "Henderson master-planned community with resort-style living",
     medianPrice: "$525,000",
-    highlights: ["Resort pools", "Walking trails", "New construction", "Village amenities"],
+    highlights: [
+      "Resort pools",
+      "Walking trails",
+      "New construction",
+      "Village amenities",
+    ],
   },
   {
     name: "MacDonald Highlands",
     slug: "macdonald-highlands",
     description: "Henderson guard-gated luxury community",
     medianPrice: "Call for comps",
-    highlights: ["Guard-gated", "Luxury estates", "Golf", "Henderson foothills"],
+    highlights: [
+      "Guard-gated",
+      "Luxury estates",
+      "Golf",
+      "Henderson foothills",
+    ],
   },
 ];
 
@@ -192,13 +253,15 @@ export const services = [
   {
     name: "Home Buying",
     slug: "buyers",
-    description: "Expert guidance through every step of the home buying process",
+    description:
+      "Expert guidance through every step of the home buying process",
     icon: "Home",
   },
   {
     name: "Home Selling",
     slug: "sellers",
-    description: "Maximize your home's value with professional marketing and negotiation",
+    description:
+      "Maximize your home's value with professional marketing and negotiation",
     icon: "TrendingUp",
   },
   {
@@ -260,7 +323,9 @@ export const commonFAQs = {
         "Dr. Jan Duffy is a Las Vegas REALTOR® licensed since 2008 · 35 years in Las Vegas, with 500+ transactions. When you're making the biggest purchase of your life, that trust matters.",
     },
     {
-      question: "What areas does Dr. Jan Duffy cover?", answer: "Dr. Jan Duffy serves all of Las Vegas, Henderson, North Las Vegas, and surrounding areas, with specialized expertise in Anthem Henderson, Summerlin, The Ridges, Skye Canyon, Southern Highlands, Green Valley, and Henderson's master-planned communities.",
+      question: "What areas does Dr. Jan Duffy cover?",
+      answer:
+        "Dr. Jan Duffy serves all of Las Vegas, Henderson, North Las Vegas, and surrounding areas, with specialized expertise in Anthem Henderson, Summerlin, The Ridges, Skye Canyon, Southern Highlands, Green Valley, and Henderson's master-planned communities.",
     },
     {
       question: "How do REALTORS® get paid?",
