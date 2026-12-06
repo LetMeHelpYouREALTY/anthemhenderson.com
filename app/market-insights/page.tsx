@@ -15,6 +15,7 @@ import {
   DollarSign,
   CheckCircle,
 } from "lucide-react";
+import { gbpRealEstateAgentNode } from "@/lib/gbp-nap";
 
 export const metadata = createPageMetadata("/market-insights");
 
@@ -22,15 +23,14 @@ const reportSchema = {
   "@context": "https://schema.org",
   "@type": "Report",
   name: "Las Vegas Real Estate Market Insights 2026",
-  author: {
-    "@type": "RealEstateAgent",
-    name: "Dr. Jan Duffy",
-    worksFor: "Berkshire Hathaway HomeServices Nevada Properties",
-  },
+  author: gbpRealEstateAgentNode({
+    description:
+      "Anthem Henderson market insights and village-level comps guidance",
+  }),
   datePublished: "2026-01-23",
   about: {
     "@type": "Place",
-    name: "Las Vegas, Nevada",
+    name: "Anthem Henderson, Nevada",
   },
 };
 

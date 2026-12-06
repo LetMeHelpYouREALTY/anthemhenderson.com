@@ -12,6 +12,8 @@ import {
   CheckCircle,
   Phone,
 } from "lucide-react";
+import { gbpRealEstateAgentNode, wwwUrl } from "@/lib/gbp-nap";
+import { siteConfig } from "@/lib/site-config";
 
 export const metadata = createPageMetadata("/why-berkshire-hathaway");
 
@@ -21,7 +23,7 @@ const organizationSchema = {
   "@type": "Organization",
   name: "Berkshire Hathaway HomeServices",
   url: "https://www.bhhs.com",
-  logo: "https://www.anthemhenderson.com/favicon-32x32.png",
+  logo: wwwUrl("/favicon-32x32.png"),
   description:
     "Berkshire Hathaway HomeServices is a real estate brokerage network, part of Berkshire Hathaway Inc., one of the world's most respected and trusted companies.",
   parentOrganization: {
@@ -29,6 +31,9 @@ const organizationSchema = {
     name: "Berkshire Hathaway Inc.",
     founder: "Warren Buffett",
   },
+  department: gbpRealEstateAgentNode({
+    description: `${siteConfig.name} — Anthem Henderson real estate services`,
+  }),
 };
 
 export default function WhyBerkshireHathawayPage() {

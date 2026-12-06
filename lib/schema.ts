@@ -7,6 +7,14 @@
  */
 
 import { siteConfig, agentInfo, officeInfo, agentStats } from "./site-config";
+import {
+  GBP_HOST,
+  GBP_PHONE_TEL,
+  GBP_WEBSITE,
+  gbpOpeningHoursSpecification,
+  gbpPostalAddress,
+  wwwUrl,
+} from "./gbp-nap";
 
 // ============================================================================
 // Types
@@ -108,27 +116,20 @@ export function generateRealEstateAgentSchema() {
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
     "@id": `${BASE_URL}#organization`,
-    name: "Anthem Henderson | Homes By Dr. Jan Duffy",
+    name: siteConfig.name,
     alternateName: [
-      "Anthem Henderson | Homes By Dr. Jan Duffy",
+      siteConfig.name,
       "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
       "BHHS Nevada Properties",
     ],
-    url: siteConfig.websiteUri,
-    logo: `${BASE_URL}/realty/dr-jan-duffy.jpg`,
-    image: `${BASE_URL}/realty/dr-jan-duffy.jpg`,
+    url: GBP_WEBSITE,
+    logo: wwwUrl("/realty/dr-jan-duffy.jpg"),
+    image: wwwUrl("/realty/dr-jan-duffy.jpg"),
     description: siteConfig.description,
-    telephone: "+17025000453",
+    telephone: GBP_PHONE_TEL,
     email: agentInfo.email,
     priceRange: "$$",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: officeInfo.address.street,
-      addressLocality: officeInfo.address.city,
-      addressRegion: officeInfo.address.state,
-      postalCode: officeInfo.address.zip,
-      addressCountry: "US",
-    },
+    address: gbpPostalAddress(),
     geo: {
       "@type": "GeoCoordinates",
       latitude: officeInfo.coordinates.lat,
@@ -153,14 +154,7 @@ export function generateRealEstateAgentSchema() {
       { "@type": "Place", name: "Summerlin" },
       { "@type": "AdministrativeArea", name: "Clark County, NV" },
     ],
-    openingHoursSpecification: [
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: [...officeInfo.hours.days],
-        opens: officeInfo.hours.opens,
-        closes: officeInfo.hours.closes,
-      },
-    ],
+    openingHoursSpecification: gbpOpeningHoursSpecification(),
     hasCredential: {
       "@type": "EducationalOccupationalCredential",
       credentialCategory: "Real Estate License",
@@ -274,7 +268,7 @@ export function generateWebSiteSchema() {
     "@type": "WebSite",
     "@id": `${BASE_URL}#website`,
     name: siteConfig.name,
-    url: siteConfig.websiteUri,
+    url: GBP_WEBSITE,
     description: siteConfig.description,
     publisher: {
       "@id": `${BASE_URL}#organization`,
@@ -283,7 +277,7 @@ export function generateWebSiteSchema() {
       "@type": "SearchAction",
       target: {
         "@type": "EntryPoint",
-        urlTemplate: `${BASE_URL}/listings?q={search_term_string}`,
+        urlTemplate: `${GBP_HOST}/listings?q={search_term_string}`,
       },
       "query-input": "required name=search_term_string",
     },

@@ -18,6 +18,7 @@ import {
   Camera,
   Users,
 } from "lucide-react";
+import { gbpRealEstateAgentNode } from "@/lib/gbp-nap";
 
 export const metadata = createPageMetadata("/luxury-homes");
 
@@ -25,11 +26,7 @@ const luxurySchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "Anthem Henderson Luxury Home Services",
-  provider: {
-    "@type": "RealEstateAgent",
-    name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
-    telephone: "+17025000453",
-  },
+  provider: gbpRealEstateAgentNode(),
   areaServed:
     "Anthem Country Club, Anthem Henderson luxury estates, Henderson foothills",
   serviceType: "Luxury Real Estate",

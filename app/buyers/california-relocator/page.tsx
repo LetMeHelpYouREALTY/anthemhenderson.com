@@ -17,7 +17,7 @@ import {
   CheckCircle,
   TrendingUp,
 } from "lucide-react";
-import { officeInfo, siteConfig } from "@/lib/site-config";
+import { gbpRealEstateAgentNode } from "@/lib/gbp-nap";
 
 export const metadata = createPageMetadata("/buyers/california-relocator");
 
@@ -70,34 +70,18 @@ const faqSchema = {
 
 const realEstateAgentSchema = {
   "@context": "https://schema.org",
-  "@type": "RealEstateAgent",
-  name: siteConfig.name,
-  telephone: "+17025000453",
-  url: siteConfig.websiteUri,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: officeInfo.address.street,
-    addressLocality: officeInfo.address.city,
-    addressRegion: officeInfo.address.state,
-    postalCode: officeInfo.address.zip,
-    addressCountry: "US",
-  },
-  openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: [...officeInfo.hours.days],
-      opens: officeInfo.hours.opens,
-      closes: officeInfo.hours.closes,
-    },
-  ],
-  areaServed: [
-    "Anthem, Henderson, NV",
-    "Sun City Anthem",
-    "Solera at Anthem",
-    "Anthem Country Club",
-    "Anthem Highlands",
-  ],
-  priceRange: "$$",
+  ...gbpRealEstateAgentNode({
+    areaServed: [
+      "Anthem, Henderson, NV",
+      "Sun City Anthem",
+      "Solera at Anthem",
+      "Anthem Country Club",
+      "Anthem Highlands",
+    ],
+    priceRange: "$$",
+    description:
+      "California relocation into Anthem Henderson — remote tours, village matching, and closing coordination",
+  }),
 };
 
 export default function CaliforniaRelocatorPage() {

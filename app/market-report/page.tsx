@@ -12,6 +12,7 @@ import {
   BarChart,
   Phone,
 } from "lucide-react";
+import { gbpRealEstateAgentNode } from "@/lib/gbp-nap";
 
 export const metadata = createPageMetadata("/market-report");
 
@@ -20,15 +21,13 @@ const reportSchema = {
   "@context": "https://schema.org",
   "@type": "Report",
   name: "Las Vegas Real Estate Market Report - January 2026",
-  author: {
-    "@type": "RealEstateAgent",
-    name: "Dr. Jan Duffy",
-    worksFor: "Berkshire Hathaway HomeServices Nevada Properties",
-  },
+  author: gbpRealEstateAgentNode({
+    description: "Anthem Henderson and Henderson market report author",
+  }),
   datePublished: "2026-01-23",
   about: {
     "@type": "Place",
-    name: "Las Vegas, Nevada",
+    name: "Anthem Henderson, Nevada",
   },
 };
 

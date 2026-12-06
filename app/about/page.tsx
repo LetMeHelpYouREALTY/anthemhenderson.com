@@ -18,43 +18,23 @@ import {
   Clock,
   ArrowRight,
 } from "lucide-react";
-import { officeInfo, siteConfig } from "@/lib/site-config";
+import { officeInfo } from "@/lib/site-config";
+import { gbpRealEstateAgentNode, wwwUrl } from "@/lib/gbp-nap";
 
 export const metadata = createPageMetadata("/about");
 
-// Person Schema for Dr. Jan Duffy
+// Person Schema for Dr. Jan Duffy (worksFor = GBP business entity)
 const personSchema = {
   "@context": "https://schema.org",
   "@type": "RealEstateAgent",
   name: "Dr. Jan Duffy",
   jobTitle: "REALTOR®",
   description:
-    "Anthem Henderson REALTOR® with Berkshire Hathaway HomeServices Nevada Properties — village matching, floor-plan comps, and private showings across Sun City Anthem, Solera, Country Club, and Highlands.",
+    "Anthem Henderson REALTOR® — village matching, floor-plan comps, and private showings across Sun City Anthem, Solera, Country Club, and Highlands.",
   telephone: "+17025000453",
   email: "homes@heyberkshire.com",
-  url: `${siteConfig.url}/about`,
-  worksFor: {
-    "@type": "RealEstateAgent",
-    name: siteConfig.name,
-    url: siteConfig.websiteUri,
-    telephone: "+17025000453",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: officeInfo.address.street,
-      addressLocality: officeInfo.address.city,
-      addressRegion: officeInfo.address.state,
-      postalCode: officeInfo.address.zip,
-      addressCountry: "US",
-    },
-    openingHoursSpecification: [
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: [...officeInfo.hours.days],
-        opens: officeInfo.hours.opens,
-        closes: officeInfo.hours.closes,
-      },
-    ],
-  },
+  url: wwwUrl("/about"),
+  worksFor: gbpRealEstateAgentNode(),
   hasCredential: {
     "@type": "EducationalOccupationalCredential",
     credentialCategory: "Real Estate License",

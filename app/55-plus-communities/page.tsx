@@ -23,6 +23,7 @@ import {
   Star,
   ArrowRight,
 } from "lucide-react";
+import { gbpRealEstateAgentNode, wwwUrl } from "@/lib/gbp-nap";
 
 export const metadata = createPageMetadata("/55-plus-communities");
 
@@ -83,25 +84,23 @@ const faqSchema = {
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
-  "@type": "RealEstateAgent",
-  name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
-  description:
-    "55+ community specialist helping active adults find their perfect Las Vegas retirement home",
-  telephone: "(702) 500-0453",
-  url: "https://www.anthemhenderson.com/55-plus-communities",
-  areaServed: {
-    "@type": "City",
-    name: "Las Vegas",
-    containedIn: "Nevada",
-  },
-  knowsAbout: [
-    "55+ Communities",
-    "Active Adult Living",
-    "Sun City Summerlin",
-    "Sun City Aliante",
-    "Del Webb",
-    "Heritage at Stonebridge",
-  ],
+  ...gbpRealEstateAgentNode({
+    description:
+      "55+ Anthem Henderson guidance — Sun City Anthem and Solera at Anthem dual-path matching, comps, and private tours",
+    url: wwwUrl("/55-plus-communities"),
+    areaServed: [
+      { "@type": "Place", name: "Sun City Anthem" },
+      { "@type": "Place", name: "Solera at Anthem" },
+      { "@type": "Place", name: "Anthem Henderson, NV" },
+    ],
+    knowsAbout: [
+      "55+ Communities",
+      "Sun City Anthem",
+      "Solera at Anthem",
+      "Active Adult Living",
+      "Anthem Henderson",
+    ],
+  }),
 };
 
 const communities = [

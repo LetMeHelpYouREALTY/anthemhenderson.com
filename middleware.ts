@@ -24,9 +24,20 @@ function isSearchActionTemplateQuery(value: string | null): boolean {
 }
 
 export function middleware(request: NextRequest) {
-  const hostname = request.headers.get("host") || "";
+  const hostname = (request.headers.get("host") || "")
+    .toLowerCase()
+    .split(":")[0];
   const pathname = request.nextUrl.pathname || "/";
   const searchParams = request.nextUrl.searchParams;
+
+  // GSC / GBP primary host: force apex → www (belt + suspenders with next.config)
+  if (hostname === "anthemhenderson.com") {
+    const www = request.nextUrl.clone();
+    www.hostname = "www.anthemhenderson.com";
+    www.protocol = "https:";
+    www.port = "";
+    return NextResponse.redirect(www, 308);
+  }
 
   if (
     pathname === "/listings" &&

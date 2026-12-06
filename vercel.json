@@ -72,6 +72,12 @@
       "source": "/home",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "anthemhenderson.com" }],
+      "destination": "https://www.anthemhenderson.com/:path*",
+      "permanent": true
     }
   ]
 }

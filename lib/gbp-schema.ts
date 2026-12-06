@@ -2,6 +2,11 @@
 // Supports GBP ranking factors: Relevance, Distance, Prominence
 
 import { officeInfo, siteConfig } from "@/lib/site-config";
+import {
+  GBP_WEBSITE,
+  gbpOpeningHoursSpecification,
+  gbpPostalAddress,
+} from "@/lib/gbp-nap";
 
 export const businessInfo = {
   // NAP - Must match GBP exactly
@@ -18,7 +23,7 @@ export const businessInfo = {
     tel: "+17025000453",
   },
   email: "homes@heyberkshire.com",
-  url: siteConfig.websiteUri,
+  url: GBP_WEBSITE,
 
   // Business Details
   license: "S.0197614.LLC",
@@ -177,7 +182,7 @@ Specialized services include: buyer and seller representation, luxury home sales
 Dr. Jan's approach is simple: treat every client like family, know the market inside and out, and never stop working until the deal closes successfully.`,
 
   // Section 3: Where - Areas served (~250 words)
-  whereWeServe: `anthemhenderson.com is exclusive to Anthem Henderson. Dr. Jan Duffy specializes in the six Anthem villages — Sun City Anthem, Solera at Anthem, Anthem Country Club, Anthem Highlands, Coventry, and Madeira Canyon — with village matching, floor-plan comps, and lot-position pricing.
+  whereWeServe: `This site focuses on Anthem Henderson real estate across the six Anthem villages — Sun City Anthem, Solera at Anthem, Anthem Country Club, Anthem Highlands, Coventry, and Madeira Canyon — with village matching, floor-plan comps, and lot-position pricing.
 
 55+ dual-path expertise compares resort-scale Sun City Anthem with smaller guard-gated Solera. Luxury work centers on Anthem Country Club estates, membership paths, and private showings. Greater Henderson context is used only to position Anthem comps — not to dilute Anthem focus.
 
@@ -189,7 +194,7 @@ export const gbpFAQs = [
   {
     question: "What areas does Dr. Jan Duffy serve?",
     answer:
-      "anthemhenderson.com focuses exclusively on Anthem Henderson — Sun City Anthem, Solera at Anthem, Anthem Country Club, Anthem Highlands, Coventry, and Madeira Canyon. Call (702) 500-0453 for Anthem village matching.",
+      "This site focuses on Anthem Henderson — Sun City Anthem, Solera at Anthem, Anthem Country Club, Anthem Highlands, Coventry, and Madeira Canyon. Call (702) 500-0453 for Anthem village matching.",
   },
   {
     question: "Does Dr. Jan help buyers relocating from California?",
@@ -251,23 +256,13 @@ export function generateLocalBusinessSchema() {
     telephone: businessInfo.phone.tel,
     email: businessInfo.email,
     priceRange: businessInfo.priceRange,
-    address: {
-      "@type": "PostalAddress",
-      ...businessInfo.address,
-    },
+    address: gbpPostalAddress(),
     geo: {
       "@type": "GeoCoordinates",
       latitude: businessInfo.geo.latitude,
       longitude: businessInfo.geo.longitude,
     },
-    openingHoursSpecification: [
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: [...officeInfo.hours.days],
-        opens: officeInfo.hours.opens,
-        closes: officeInfo.hours.closes,
-      },
-    ],
+    openingHoursSpecification: gbpOpeningHoursSpecification(),
     areaServed: businessInfo.serviceAreas.map((area) => ({
       "@type": "City",
       name: area,

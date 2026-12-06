@@ -127,7 +127,7 @@ export default function Home() {
                 data-speakable
                 className="motion-fade-up motion-delay-2 mt-4 max-w-2xl text-pretty text-base leading-relaxed text-white/85 sm:text-lg"
               >
-                Exclusive Anthem focus: Sun City Anthem, Solera, Country Club,
+                Anthem focus: Sun City Anthem, Solera, Country Club,
                 Highlands, Coventry, and Madeira Canyon. Live floor-plan comps,
                 gate access, and private showings — not generic valley listings.
               </p>

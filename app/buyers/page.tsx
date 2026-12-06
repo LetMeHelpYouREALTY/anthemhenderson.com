@@ -19,6 +19,7 @@ import {
   Clock,
   ArrowRight,
 } from "lucide-react";
+import { gbpRealEstateAgentNode } from "@/lib/gbp-nap";
 
 export const metadata = createPageMetadata("/buyers");
 
@@ -26,11 +27,7 @@ const buyerSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "Anthem Henderson Home Buying Services",
-  provider: {
-    "@type": "RealEstateAgent",
-    name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
-    telephone: "+17025000453",
-  },
+  provider: gbpRealEstateAgentNode(),
   areaServed:
     "Anthem Henderson, Sun City Anthem, Solera at Anthem, Anthem Country Club, Anthem Highlands",
   serviceType: "Buyer Representation",

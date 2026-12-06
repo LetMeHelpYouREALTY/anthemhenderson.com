@@ -66,7 +66,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   "/": page(
     "/",
     "Anthem Henderson Homes for Sale | Village Specialist",
-    `Exclusive Anthem Henderson realtor services — village matching, floor-plan comps, 55+ dual-path tours, and Country Club access. ${BRAND}. Call ${PHONE}.`,
+    `Anthem Henderson realtor services — village matching, floor-plan comps, 55+ dual-path tours, and Country Club access. ${BRAND}. Call ${PHONE}.`,
     [{ name: "Home", url: "/" }],
     {
       keywords: [
@@ -286,7 +286,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   "/neighborhoods": page(
     "/neighborhoods",
     "Anthem Henderson Neighborhoods — Six Villages",
-    `Exclusive Anthem Henderson villages: Sun City Anthem, Solera, Country Club, Highlands, Coventry, Madeira Canyon. Call ${PHONE}.`,
+    `Anthem Henderson villages: Sun City Anthem, Solera, Country Club, Highlands, Coventry, Madeira Canyon. Call ${PHONE}.`,
     crumbs({ name: "Neighborhoods", url: "/neighborhoods" }),
   ),
   "/neighborhoods/henderson": page(
@@ -578,6 +578,15 @@ export function createPageMetadata(pathname: string): Metadata {
       "geo.position": `${officeInfo.coordinates.lat};${officeInfo.coordinates.lng}`,
       ICBM: `${officeInfo.coordinates.lat}, ${officeInfo.coordinates.lng}`,
       "llms-txt": `${BASE_URL}/llms.txt`,
+      // GBP NAP mirror for crawlers / local SEO tools
+      "business:contact_data:street_address": officeInfo.address.street,
+      "business:contact_data:locality": officeInfo.address.city,
+      "business:contact_data:region": officeInfo.address.state,
+      "business:contact_data:postal_code": officeInfo.address.zip,
+      "business:contact_data:country_name": "United States",
+      "business:contact_data:phone_number": officeInfo.phone,
+      "business:contact_data:website": siteConfig.websiteUri,
+      "og:locale:alternate": "en_US",
     },
   };
 }

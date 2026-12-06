@@ -24,6 +24,8 @@ const AI_CRAWLERS = [
 ];
 
 export default function robots(): MetadataRoute.Robots {
+  // GSC primary host is www — sitemap + host must never emit apex URLs
+  const primaryHost = siteConfig.url; // https://www.anthemhenderson.com
   return {
     rules: [
       {
@@ -36,7 +38,7 @@ export default function robots(): MetadataRoute.Robots {
         allow: ["/", "/llms.txt"],
       },
     ],
-    sitemap: `${siteConfig.url}/sitemap.xml`,
-    host: siteConfig.url,
+    sitemap: `${primaryHost}/sitemap.xml`,
+    host: primaryHost,
   };
 }

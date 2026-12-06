@@ -19,6 +19,7 @@ import {
   Shield,
   Globe,
 } from "lucide-react";
+import { gbpRealEstateAgentNode } from "@/lib/gbp-nap";
 
 export const metadata = createPageMetadata("/relocation");
 
@@ -26,11 +27,7 @@ const relocationSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "Las Vegas Relocation Services",
-  provider: {
-    "@type": "RealEstateAgent",
-    name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
-    telephone: "+17025000453",
-  },
+  provider: gbpRealEstateAgentNode(),
   areaServed: "Las Vegas, Henderson, Summerlin, Clark County NV",
   serviceType: "Relocation Services",
 };

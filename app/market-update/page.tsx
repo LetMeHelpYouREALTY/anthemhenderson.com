@@ -14,6 +14,8 @@ import {
   BarChart3,
   ArrowRight,
 } from "lucide-react";
+import { GBP_WEBSITE, gbpRealEstateAgentNode } from "@/lib/gbp-nap";
+import { siteConfig } from "@/lib/site-config";
 
 export const metadata = createPageMetadata("/market-update");
 
@@ -22,22 +24,19 @@ const articleSchema = {
   "@type": "NewsArticle",
   headline: "Las Vegas Real Estate Market Update - Week of January 20, 2026",
   description:
-    "Weekly market analysis from Berkshire Hathaway HomeServices Nevada Properties covering Las Vegas Valley real estate trends, statistics, and expert insights.",
+    "Weekly Anthem Henderson and Henderson market analysis covering village comps, inventory, and buyer/seller timing.",
   datePublished: "2026-01-20",
   dateModified: "2026-01-24",
   author: {
     "@type": "Person",
     name: "Dr. Jan Duffy",
     jobTitle: "REALTOR®",
-    worksFor: {
-      "@type": "RealEstateAgent",
-      name: "Berkshire Hathaway HomeServices Nevada Properties",
-    },
+    worksFor: gbpRealEstateAgentNode(),
   },
   publisher: {
     "@type": "Organization",
-    name: "Berkshire Hathaway HomeServices Nevada Properties",
-    url: "https://www.anthemhenderson.com",
+    name: siteConfig.name,
+    url: GBP_WEBSITE,
   },
 };
 

@@ -19,17 +19,14 @@ import Navbar from "@/components/layouts/Navbar";
 import { createPageMetadata } from "@/lib/page-seo";
 import Footer from "@/components/layouts/Footer";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
+import { gbpRealEstateAgentNode } from "@/lib/gbp-nap";
 
 export const metadata = createPageMetadata("/services");
 
 const servicesSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  provider: {
-    "@type": "RealEstateAgent",
-    name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
-    telephone: "+17025000453",
-  },
+  provider: gbpRealEstateAgentNode(),
   areaServed: "Anthem Henderson, Henderson, NV",
   serviceType: "Anthem Henderson Real Estate Services",
 };
@@ -47,7 +44,7 @@ const coreServices = [
       "Tour sequencing",
       "Buyer advocacy",
     ],
-    stats: { label: "Anthem Focus", value: "Exclusive" },
+    stats: { label: "Anthem Focus", value: "Hyperlocal" },
   },
   {
     icon: TrendingUp,

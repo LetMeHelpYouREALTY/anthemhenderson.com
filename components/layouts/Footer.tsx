@@ -1,7 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Phone } from "lucide-react";
-import { officeInfo } from "@/lib/site-config";
+import { officeInfo, siteConfig } from "@/lib/site-config";
+import { GBP_PHONE_DISPLAY, GBP_WEBSITE } from "@/lib/gbp-nap";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -62,9 +63,18 @@ export default function Footer() {
                 Anthem Henderson | Homes By Dr. Jan Duffy
               </p>
               <p className="text-xs text-muted-foreground">
-                © {currentYear} Dr. Jan Duffy · Berkshire Hathaway HomeServices
-                Nevada Properties since September 2008 · License S.0197614.LLC ·
-                {officeInfo.address.full}
+                © {currentYear} {siteConfig.name} · Berkshire Hathaway
+                HomeServices Nevada Properties · License S.0197614.LLC
+              </p>
+              <p className="text-xs text-muted-foreground">
+                {officeInfo.address.full} · {GBP_PHONE_DISPLAY} · Open{" "}
+                {officeInfo.hours.display}, 7 days ·{" "}
+                <a
+                  href={GBP_WEBSITE}
+                  className="underline-offset-2 hover:underline"
+                >
+                  www.anthemhenderson.com
+                </a>
               </p>
             </div>
             <div className="flex items-center gap-2 text-xs text-muted-foreground">

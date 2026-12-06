@@ -60,11 +60,13 @@ export default function GoogleBusinessPage() {
                     </span>
                   </div>
                   <h1 className="text-4xl md:text-5xl font-bold mb-4">
-                    Dr. Jan Duffy
+                    {businessInfo.name}
                   </h1>
-                  <p className="text-xl text-blue-200 mb-2">REALTOR®</p>{" "}
+                  <p className="text-xl text-blue-200 mb-2">
+                    Real Estate Agent · Anthem Henderson
+                  </p>
                   <p className="text-slate-300 mb-6">
-                    Licensed since 2008 · 35 years in Las Vegas
+                    Open {officeInfo.hours.display}, 7 days
                   </p>
                   {/* NAP - Exact match to GBP */}
                   <div className="space-y-3">
@@ -91,12 +93,16 @@ export default function GoogleBusinessPage() {
                       </a>
                     </div>
                     <div className="flex items-center gap-3">
+                      <Clock className="h-5 w-5 text-blue-400 flex-shrink-0" />
+                      <span>{officeInfo.hours.displayLong}</span>
+                    </div>
+                    <div className="flex items-center gap-3">
                       <Mail className="h-5 w-5 text-blue-400 flex-shrink-0" />
                       <a
-                        href={`mailto:${businessInfo.email}`}
-                        className="hover:text-blue-300"
+                        href={businessInfo.url}
+                        className="hover:text-blue-300 break-all"
                       >
-                        {businessInfo.email}
+                        {businessInfo.url}
                       </a>
                     </div>
                   </div>

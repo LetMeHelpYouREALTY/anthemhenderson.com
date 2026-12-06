@@ -3,6 +3,7 @@ import { getAllSeoPaths } from "@/lib/page-seo";
 import { siteConfig } from "@/lib/site-config";
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  // Only www URLs — matches GSC primary host and GBP websiteUri host
   const baseUrl = siteConfig.url;
   const priorityFor = (path: string): number => {
     if (path === "/") return 1;

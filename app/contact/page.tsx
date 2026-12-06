@@ -15,36 +15,15 @@ import {
 } from "lucide-react";
 import CalendlyWidget from "@/components/calendly/CalendlyWidget";
 import Link from "next/link";
-import { officeInfo, siteConfig } from "@/lib/site-config";
+import { officeInfo } from "@/lib/site-config";
+import { gbpRealEstateAgentNode } from "@/lib/gbp-nap";
 
 export const metadata = createPageMetadata("/contact");
 
 const contactSchema = {
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  mainEntity: {
-    "@type": "RealEstateAgent",
-    name: siteConfig.name,
-    telephone: "+17025000453",
-    url: siteConfig.websiteUri,
-    email: "homes@heyberkshire.com",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: officeInfo.address.street,
-      addressLocality: officeInfo.address.city,
-      addressRegion: officeInfo.address.state,
-      postalCode: officeInfo.address.zip,
-      addressCountry: "US",
-    },
-    openingHoursSpecification: [
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: [...officeInfo.hours.days],
-        opens: officeInfo.hours.opens,
-        closes: officeInfo.hours.closes,
-      },
-    ],
-  },
+  mainEntity: gbpRealEstateAgentNode(),
 };
 
 export default function ContactPage() {

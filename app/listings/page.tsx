@@ -18,6 +18,7 @@ import {
   Star,
   ArrowRight,
 } from "lucide-react";
+import { gbpRealEstateAgentNode } from "@/lib/gbp-nap";
 
 export const metadata = createPageMetadata("/listings");
 
@@ -27,11 +28,7 @@ const listingsSchema = {
   name: "Las Vegas MLS Property Listings",
   description:
     "Live MLS property listings for Las Vegas, Henderson, and Summerlin homes for sale",
-  provider: {
-    "@type": "RealEstateAgent",
-    name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
-    telephone: "+17025000453",
-  },
+  provider: gbpRealEstateAgentNode(),
   areaServed: [
     { "@type": "City", name: "Las Vegas, NV" },
     { "@type": "City", name: "Henderson, NV" },
