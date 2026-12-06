@@ -64,19 +64,20 @@ function page(
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   "/": page(
     "/",
-    "Homes for Sale in Anthem Henderson, NV",
-    `Browse Anthem Henderson homes for sale — Sun City Anthem, Solera, Country Club, and Highlands. ${BRAND}. Call ${PHONE}.`,
+    "Anthem Henderson Homes for Sale | Village Specialist",
+    `Exclusive Anthem Henderson realtor services — village matching, floor-plan comps, 55+ dual-path tours, and Country Club access. ${BRAND}. Call ${PHONE}.`,
     [{ name: "Home", url: "/" }],
     {
       keywords: [
         "Anthem Henderson homes for sale",
-        "Sun City Anthem",
+        "Sun City Anthem realtor",
         "Solera at Anthem",
+        "Anthem Country Club",
         "Homes By Dr. Jan Duffy",
       ],
       faqs: anthemFaqs,
       directAnswer:
-        "Anthem Henderson is a 4,775-acre master plan in Henderson, NV with 14,000+ homes across Sun City Anthem, Solera, Country Club, Highlands, and more. Call Dr. Jan Duffy at 702-500-0453 for live comps.",
+        "Anthem Henderson is a 4,775-acre master plan in Henderson, NV with 14,000+ homes across Sun City Anthem, Solera, Country Club, Highlands, and more. Dr. Jan Duffy specializes in Anthem village matching and live floor-plan comps — call 702-500-0453.",
     }
   ),
   "/about": page(
@@ -116,8 +117,8 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   ),
   "/buyers": page(
     "/buyers",
-    "Buy a Home in Anthem Henderson",
-    `Buyer representation for Anthem Henderson — comps, private showings, and offer strategy. ${BRAND}. Call ${PHONE}.`,
+    "Buy in Anthem Henderson — Village Matching & Comps",
+    `Anthem buyer representation: village matching, floor-plan comps, gate tours, and offer strategy. ${BRAND}. Call ${PHONE}.`,
     crumbs({ name: "Buyers", url: "/buyers" }),
     { faqs: buyerFaqs.slice(0, 4) }
   ),
@@ -529,10 +530,10 @@ export function createPageMetadata(pathname: string): Metadata {
       locale: "en_US",
       images: [
         {
-          url: `${BASE_URL}/realty/heroes/hero-homes-for-sale.png`,
+          url: `${BASE_URL}/images/hero/anthem-henderson-hero-h1.jpg`,
           width: 1536,
           height: 1024,
-          alt: "Anthem Henderson homes — Homes By Dr. Jan Duffy",
+          alt: "Anthem Henderson foothill homes — Homes By Dr. Jan Duffy",
         },
       ],
     },
@@ -540,7 +541,7 @@ export function createPageMetadata(pathname: string): Metadata {
       card: "summary_large_image",
       title: ogTitle,
       description: seo.description,
-      images: [`${BASE_URL}/realty/heroes/hero-homes-for-sale.png`],
+      images: [`${BASE_URL}/images/hero/anthem-henderson-hero-h1.jpg`],
     },
     robots: {
       index: true,

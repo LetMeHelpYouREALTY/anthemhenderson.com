@@ -24,79 +24,79 @@ export const metadata = createPageMetadata("/luxury-homes");
 const luxurySchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "Las Vegas Luxury Home Services",
+  name: "Anthem Henderson Luxury Home Services",
   provider: {
     "@type": "RealEstateAgent",
     name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
     telephone: "+17025000453",
   },
-  areaServed: "Las Vegas, Henderson, Summerlin luxury communities",
+  areaServed: "Anthem Country Club, Anthem Henderson luxury estates, Henderson foothills",
   serviceType: "Luxury Real Estate",
   priceRange: "$1,000,000+",
 };
 
 const luxuryNeighborhoods = [
   {
-    name: "The Ridges",
-    location: "Summerlin",
-    priceRange: "$2M - $15M+",
+    name: "Anthem Country Club",
+    location: "Anthem Henderson",
+    priceRange: "Call for live comps",
     description:
-      "Ultra-exclusive guard-gated community with custom estates, celebrity residents, and Bear's Best Golf Club. One of the most prestigious addresses in Las Vegas with stunning Red Rock views.",
-    features: ["Guard-gated", "Custom estates", "Celebrity homes", "Golf course"],
+      "24/7 guard-gated golf community with custom and semi-custom estates on the McCullough foothills. Dr. Jan coordinates gate access, membership options, and offer strategy specific to Anthem Country Club streets.",
+    features: ["Guard-gated", "Golf estates", "Custom homes", "Membership options"],
+  },
+  {
+    name: "Anthem Highlands Estates",
+    location: "Anthem Henderson",
+    priceRange: "Call for live comps",
+    description:
+      "Foothill single-family and view lots where elevation and ridge orientation drive premiums. Priced with Anthem Highlands comps — not valley averages.",
+    features: ["Foothill views", "Lot premiums", "Trail access", "Village HOA"],
+  },
+  {
+    name: "Madeira Canyon",
+    location: "Anthem Henderson",
+    priceRange: "Call for live comps",
+    description:
+      "Trail-adjacent gated options inside the Anthem master plan for buyers who want privacy without leaving Anthem amenities.",
+    features: ["Gated", "Trail access", "Anthem master plan", "Private showings"],
   },
   {
     name: "MacDonald Highlands",
-    location: "Henderson",
-    priceRange: "$1.5M - $10M+",
+    location: "Nearby Henderson",
+    priceRange: "Call for live comps",
     description:
-      "Prestigious hillside community with Dragon Ridge Country Club and panoramic Strip views. Features modern contemporary architecture and exclusive amenities.",
-    features: ["Hillside location", "Strip views", "Country club", "Private lots"],
-  },
-  {
-    name: "Southern Highlands",
-    location: "Las Vegas",
-    priceRange: "$800K - $5M+",
-    description:
-      "Guard-gated luxury community featuring championship golf, stunning mountain views, and resort-style living. Multiple neighborhoods within the community.",
-    features: ["Guard-gated", "Golf community", "Mountain views", "Multiple villages"],
-  },
-  {
-    name: "The Summit Club",
-    location: "Summerlin",
-    priceRange: "$3M - $20M+",
-    description:
-      "Ultra-private Tom Fazio golf community with only 250 homesites. Las Vegas's most exclusive address with membership by invitation only.",
-    features: ["Private golf", "250 homesites", "Invitation only", "Tom Fazio design"],
+      "Compared only when Anthem inventory is thin — hillside Henderson luxury with country club amenities. Dr. Jan will say when it is (or is not) the right alternative to Anthem Country Club.",
+    features: ["Hillside location", "Country club", "Private lots", "Compare-to-Anthem"],
   },
   {
     name: "Ascaya",
-    location: "Henderson",
-    priceRange: "$2M - $12M+",
+    location: "Nearby Henderson",
+    priceRange: "Call for live comps",
     description:
-      "Modern architectural community with panoramic views and contemporary custom homes. Known for innovative design and dramatic hillside settings.",
+      "Modern hillside architecture used as a contrast set for Anthem Country Club buyers who want contemporary design — never as a substitute for Anthem village expertise.",
     features: ["Modern architecture", "Panoramic views", "Custom homes", "Hillside lots"],
   },
   {
-    name: "Lake Las Vegas",
-    location: "Henderson",
-    priceRange: "$800K - $8M+",
+    name: "Solera Premium Lots",
+    location: "Anthem Henderson",
+    priceRange: "Call for live comps",
     description:
-      "Resort-style living on a 320-acre private lake with Mediterranean-inspired architecture. Golf, water sports, and a European village atmosphere.",
-    features: ["Lakefront living", "Resort amenities", "Golf courses", "Mediterranean style"],
+      "Select Solera at Anthem homes with upgraded finishes and preferred lot positions — for buyers who want guard-gated 55+ privacy with Anthem master-plan access.",
+    features: ["Guard-gated 55+", "Preferred lots", "Anthem amenities", "Private tours"],
   },
 ];
 
 const luxuryServices = [
-  "Private, off-market listing opportunities",
-  "Professional architectural photography",
-  "Drone and aerial video production",
-  "Global syndication to luxury platforms",
-  "Targeted marketing to high-net-worth buyers",
-  "Confidential transactions available",
-  "International buyer connections",
-  "Concierge closing coordination",
-  "Staging consultations with luxury specialists",
-  "Market analysis for pricing strategy",
+  "Anthem Country Club gate-access coordination",
+  "Membership option and dues clarity before offers",
+  "Floor-plan and lot-position luxury comps",
+  "Discreet private showings inside Anthem",
+  "Off-market Anthem estate opportunities",
+  "Professional photography + aerial for foothill lots",
+  "Targeted marketing to Anthem-qualified buyers",
+  "Concierge closing for custom/semi-custom estates",
+  "Staging guidance for Country Club and Highlands",
+  "Confidential seller representation available",
 ];
 
 export default function LuxuryHomesPage() {
@@ -115,28 +115,28 @@ export default function LuxuryHomesPage() {
               Dr. Jan Duffy, REALTOR®
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
-              Las Vegas Luxury Real Estate
+              Anthem Country Club &amp; Anthem Luxury Homes
             </h1>
             <p className="text-xl text-slate-600 mb-8">
-              When you're buying or selling a $1M+ home, trust matters more than ever. Dr. Jan Duffy's network, discretion, and expertise ensure your luxury transaction 
-              receives the exceptional service it deserves.
+              Guard-gated Anthem Country Club estates and foothill luxury inside the Anthem master
+              plan — with discreet showings, membership clarity, and offers built on Anthem comps.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-slate-500">
-              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> White Glove Service</span>
-              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Global Buyer Network</span>
-              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Discrete Transactions</span>
+              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Gate Access Coordination</span>
+              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Membership Clarity</span>
+              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Anthem-Only Comps</span>
             </div>
           </div>
 
           {/* Luxury Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-4 text-center">
-              Las Vegas Luxury Market Statistics | January 2026
+              Anthem Luxury Reality — Call for Live Numbers
             </h2>
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
-              The Las Vegas luxury market continues to attract affluent buyers from California, 
-              the Midwest, and international markets. Understanding current market conditions 
-              is essential for both buyers and sellers in this segment.
+              Anthem Country Club and foothill estate pricing moves with membership dues, lot
+              position, and custom finish levels. Dr. Jan quotes live comps — never frozen medians —
+              before you tour or list.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">

@@ -30,7 +30,9 @@
     "cloudflare:deploy": "wrangler deploy",
     "cloudflare:pages": "npx @cloudflare/next-on-pages",
     "cloudflare:build": "npm run cloudflare:pages",
-    "build:cloudflare": "npx @cloudflare/next-on-pages"
+    "build:cloudflare": "npx @cloudflare/next-on-pages",
+    "improve:loop": "node scripts/site-improvement-loop.mjs",
+    "improve:loop:local": "SITE_URL=http://localhost:3000 LOOP_API_URL=http://localhost:3000/api/improve/loop node scripts/site-improvement-loop.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.24.0",

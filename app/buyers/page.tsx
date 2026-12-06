@@ -25,13 +25,13 @@ export const metadata = createPageMetadata("/buyers");
 const buyerSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "Home Buying Services Las Vegas",
+  name: "Anthem Henderson Home Buying Services",
   provider: {
     "@type": "RealEstateAgent",
     name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
     telephone: "+17025000453",
   },
-  areaServed: "Las Vegas, Henderson, Summerlin, Clark County NV",
+  areaServed: "Anthem Henderson, Sun City Anthem, Solera at Anthem, Anthem Country Club, Anthem Highlands",
   serviceType: "Buyer Representation",
 };
 
@@ -46,7 +46,7 @@ const buyingSteps = [
     icon: Search,
     title: "Define Your Priorities & Search",
     description:
-      "Dr. Jan provides access to all MLS listings, off-market opportunities, and new construction. She'll help you identify which Las Vegas neighborhoods match your lifestyle while setting up automated alerts so you never miss a new listing.",
+      "Dr. Jan maps you to the right Anthem village first, then opens MLS + private inventory with alerts filtered by floor plan, elevation, and HOA tier — so you never miss the Anthem listing that fits.",
   },
   {
     icon: FileText,
@@ -64,17 +64,17 @@ const buyingSteps = [
     icon: Key,
     title: "Close & Get Your Keys",
     description:
-      "Dr. Jan coordinates with lenders, title, and escrow to ensure a smooth closing. The typical closing process takes 30-45 days from offer acceptance—then you get the keys to your new Las Vegas home!",
+      "Dr. Jan coordinates lenders, title, and escrow through closing — typically 30–45 days — then you get the keys to your Anthem Henderson home.",
   },
 ];
 
 const neighborhoods = [
-  { name: "Summerlin", price: "$625K", description: "Master-planned community with Red Rock views" },
-  { name: "Henderson", price: "$485K", description: "Master-planned communities and parks" },
-  { name: "Green Valley", price: "$520K", description: "Established with mature landscaping" },
-  { name: "The Ridges", price: "$2.5M", description: "Ultra-luxury guard-gated estates" },
-  { name: "North Las Vegas", price: "$385K", description: "Affordable new construction" },
-  { name: "Southern Highlands", price: "$750K", description: "Golf course community" },
+  { name: "Sun City Anthem", price: "Call comps", description: "Del Webb 55+ resort scale — 7,000+ homes" },
+  { name: "Solera at Anthem", price: "Call comps", description: "Smaller guard-gated 55+ alternative" },
+  { name: "Anthem Country Club", price: "Luxury", description: "24/7 guard-gated golf estates" },
+  { name: "Anthem Highlands", price: "Call comps", description: "Foothill single-family with ridge views" },
+  { name: "Anthem Coventry", price: "Call comps", description: "Established foothill neighborhood streets" },
+  { name: "Madeira Canyon", price: "Call comps", description: "Trail-adjacent gated Anthem options" },
 ];
 
 export default function BuyersPage() {
@@ -93,16 +93,17 @@ export default function BuyersPage() {
               Dr. Jan Duffy, REALTOR®
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
-              Buy Your Las Vegas Home with Confidence
+              Buy Inside Anthem Henderson With Village-Level Expertise
             </h1>
             <p className="text-xl text-slate-600 mb-8">
-              When you work with Dr. Jan Duffy as your buyer's agent, you get experienced representation—and it costs you nothing.
-              The seller pays the commission, but the representation is yours.
+              Dr. Jan Duffy represents Anthem buyers with village matching, live floor-plan comps,
+              and private showings — buyer representation that costs you nothing while the seller
+              pays commission.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-slate-500">
-              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Free Buyer Representation</span>
-              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Full MLS Access</span>
-              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Expert Negotiation</span>
+              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Anthem Village Matching</span>
+              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Floor-Plan Comps</span>
+              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Gate Access Tours</span>
             </div>
           </div>
 
@@ -110,11 +111,11 @@ export default function BuyersPage() {
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <div className="grid md:grid-cols-2 gap-8 items-center">
               <div>
-                <h2 className="text-3xl font-bold mb-4">Why You Need a Buyer's Agent</h2>
+                <h2 className="text-3xl font-bold mb-4">Why Anthem Buyers Need Their Own Agent</h2>
                 <p className="text-slate-300 mb-6">
-                  Here's what many buyers don't know: having your own agent costs you nothing. The
-                  seller pays the commission, but the representation is yours.{" "} Dr. Jan Duffy protects your interests, not the seller's. In a competitive market like Las Vegas, having expert 
-                  representation can mean the difference between winning your dream home and losing out.
+                  Buyer representation costs you nothing — the seller pays commission — while Dr. Jan
+                  protects your interests inside Anthem&apos;s HOA tiers, gate logistics, and
+                  floor-plan premiums. That edge decides Anthem deals.
                 </p>
                 <ul className="space-y-2">
                   {[
@@ -409,7 +410,7 @@ export default function BuyersPage() {
 
           {/* CTA */}
           <section className="text-center bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready to Find Your Las Vegas Home?</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready to Tour Anthem Henderson?</h2>
             <p className="text-xl text-slate-300 mb-8">
               Questions about buying in Las Vegas? Call or text Dr. Jan Duffy for a free buyer
               consultation. Get expert guidance—the seller pays the commission, so representation is free for you.

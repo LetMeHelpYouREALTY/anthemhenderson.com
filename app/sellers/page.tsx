@@ -24,13 +24,13 @@ export const metadata = createPageMetadata("/sellers");
 const sellerSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "Home Selling Services Las Vegas",
+  name: "Anthem Henderson Home Selling Services",
   provider: {
     "@type": "RealEstateAgent",
     name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
     telephone: "+17025000453",
   },
-  areaServed: "Las Vegas, Henderson, Summerlin, Clark County NV",
+  areaServed: "Anthem Henderson, Sun City Anthem, Solera at Anthem, Anthem Country Club, Anthem Highlands",
   serviceType: "Seller Representation",
 };
 
@@ -125,15 +125,16 @@ export default function SellersPage() {
               Dr. Jan Duffy, REALTOR®
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
-              Sell Your Las Vegas Home for Top Dollar
+              Sell Your Anthem Henderson Home With Village-Level Pricing
             </h1>
             <p className="text-xl text-slate-600 mb-8">
-              When you list with Dr. Jan Duffy, you get world-class marketing, expert pricing, and a REALTOR® buyers trust. She has been licensed since 2008 · 35 years in Las Vegas—helping sellers achieve top-dollar results 
-              with proven marketing strategies and skilled negotiation.
+              List with Dr. Jan Duffy for Anthem-specific comps by floor plan and lot position,
+              marketing that speaks to 55+, golf, and foothill buyers, and negotiation that protects
+              your net — licensed since 2008.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-slate-500">
-              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Free Home Valuation</span>
-              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> World-Class Marketing</span>
+              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Free Anthem CMA</span>
+              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Village Buyer Targeting</span>
               <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Expert Negotiation</span>
             </div>
           </div>
@@ -141,12 +142,12 @@ export default function SellersPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-4 text-center">
-              Las Vegas Seller Market Statistics | January 2026
+              Anthem Seller Reality Check
             </h2>
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
-              The Las Vegas housing market remains favorable for sellers with low inventory and 
-              steady demand. Well-priced homes are selling quickly, and appreciation continues 
-              to outpace national averages. Here's what sellers need to know about current conditions.
+              Anthem pricing is village-specific. Overpricing a Sun City Anthem floor plan against
+              the wrong Solera or Highlands comps costs days on market. Dr. Jan prices to the
+              buyers already shopping this master plan — call for live numbers.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
@@ -401,7 +402,7 @@ export default function SellersPage() {
 
           {/* CTA */}
           <section className="text-center bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready to Sell Your Las Vegas Home?</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready to Sell Your Anthem Home?</h2>
             <p className="text-xl text-slate-300 mb-8">
               Schedule a free listing consultation with Dr. Jan Duffy and discover what your home could sell for. No obligation, no pressure—just 
               honest advice and expert analysis.

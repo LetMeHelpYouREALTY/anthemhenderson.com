@@ -582,10 +582,10 @@ export function generateWebPageSchema(page: {
     about: {
       "@id": `${BASE_URL}#organization`,
     },
-    primaryImageOfPage: {
-      "@type": "ImageObject",
-      url: `${BASE_URL}/realty/heroes/hero-homes-for-sale.png`,
-    },
+      primaryImageOfPage: {
+        "@type": "ImageObject",
+        url: `${BASE_URL}/images/hero/anthem-henderson-hero-h1.jpg`,
+      },
     ...(page.speakable !== false && {
       speakable: {
         "@type": "SpeakableSpecification",

@@ -2,6 +2,7 @@ import Navbar from "@/components/layouts/Navbar";
 import { createPageMetadata } from "@/lib/page-seo";
 import Footer from "@/components/layouts/Footer";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
+import Image from "next/image";
 import Link from "next/link";
 import { 
   Phone, 
@@ -27,7 +28,7 @@ const personSchema = {
   name: "Dr. Jan Duffy",
   jobTitle: "REALTOR®",
   description:
-    "Licensed real estate agent with Berkshire Hathaway HomeServices Nevada Properties, serving Las Vegas, Henderson, and Summerlin since 2008.",
+    "Anthem Henderson REALTOR® with Berkshire Hathaway HomeServices Nevada Properties — village matching, floor-plan comps, and private showings across Sun City Anthem, Solera, Country Club, and Highlands.",
   telephone: "+17025000453",
   email: "homes@heyberkshire.com",
   url: "https://www.anthemhenderson.com/about",
@@ -60,44 +61,46 @@ const personSchema = {
 
 const specializations = [
   {
-    title: "Residential Home Sales",
-    description: "Single-family homes, condos, and townhomes throughout Las Vegas and Henderson",
+    title: "Anthem village matching",
+    description:
+      "Match buyers to Sun City Anthem, Solera, Country Club, Highlands, Coventry, or Madeira Canyon before the first tour",
   },
   {
-    title: "Luxury Properties ($1M+)",
-    description: "The Ridges, MacDonald Highlands, Southern Highlands, and other guard-gated communities",
+    title: "Floor-plan & lot-position comps",
+    description:
+      "Live Anthem comps by elevation, golf adjacency, cul-de-sac premiums, and floor-plan demand — not valley averages",
   },
   {
-    title: "New Construction",
-    description: "Free buyer representation with Toll Brothers, Lennar, Century Communities, and more",
+    title: "55+ dual-path (SCA vs Solera)",
+    description:
+      "Side-by-side Del Webb tours of resort-scale Sun City Anthem and smaller guard-gated Solera at Anthem",
   },
   {
-    title: "Investment Properties",
-    description: "Rental properties, fix-and-flip opportunities, and portfolio building",
+    title: "Anthem Country Club luxury",
+    description:
+      "Guard-gated showing coordination, membership option decoding, and offer strategy for custom estates",
   },
   {
-    title: "55+ Active Adult Communities",
-    description: "Sun City Summerlin, Sun City Anthem, Del Webb Lake Las Vegas expertise",
+    title: "Anthem seller positioning",
+    description:
+      "Market Anthem homes to 55+, golf, and foothill buyers who already know this master plan",
   },
   {
-    title: "California Relocation",
-    description: "Helping CA families transition to Nevada's tax advantages and lower costs",
+    title: "Relocators into Anthem",
+    description:
+      "Help out-of-area buyers decode Anthem HOA tiers, amenities, and commute facts with private tours",
   },
 ];
 
 const areasServed = [
-  "Las Vegas",
-  "Henderson",
-  "Summerlin",
-  "Green Valley",
-  "North Las Vegas",
-  "Southern Highlands",
-  "Skye Canyon",
-  "Centennial Hills",
-  "The Ridges",
-  "Inspirada",
-  "Mountains Edge",
-  "Spring Valley",
+  "Sun City Anthem",
+  "Solera at Anthem",
+  "Anthem Country Club",
+  "Anthem Highlands",
+  "Anthem Coventry",
+  "Madeira Canyon",
+  "Anthem Henderson",
+  "Henderson foothills",
 ];
 
 export default function AboutPage() {
@@ -116,11 +119,12 @@ export default function AboutPage() {
               Dr. Jan Duffy, REALTOR®
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
-              Meet Dr. Jan Duffy, Your Las Vegas REALTOR®
+              Meet Dr. Jan Duffy — Anthem Henderson REALTOR®
             </h1>
             <p className="text-xl text-slate-600">
-              Dr. Jan Duffy has been licensed since 2008, with 35 years in Las Vegas, and is a Las Vegas REALTOR®. Whether you're buying, selling, investing, or 
-              relocating, you'll receive expert guidance with integrity and professionalism.
+              Licensed since 2008. Hyper-focused on Anthem Henderson: village matching, live
+              floor-plan comps, 55+ dual-path tours, and Country Club access — not generic valley
+              brokerage.
             </p>
           </div>
 
@@ -128,19 +132,24 @@ export default function AboutPage() {
           <section className="mb-16">
             <div className="grid md:grid-cols-2 gap-12 items-start max-w-6xl mx-auto">
               <div>
-                <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Dr. Jan Duffy</h2>
+                <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+                  Anthem Henderson specialist
+                </h2>
                 <p className="text-lg text-blue-600 mb-6">
-                  Las Vegas REALTOR®
+                  Homes By Dr. Jan Duffy · BHHS Nevada Properties
                 </p>
 
                 <div className="prose prose-lg text-slate-700 mb-8 space-y-4">
                   <p>
-                    When you choose to work with me, you're choosing trust, integrity, and excellence. I've been licensed since 2008 · 35 years in Las Vegas, and I bring world-class resources and local expertise to every client I serve.
+                    When you work with me inside Anthem, you get village-level expertise: which HOA
+                    tier you are buying into, which floor plans hold value, and how gate access and
+                    amenity dues change the real monthly cost.
                   </p>
                   <p>
-                    I've led the Dr. Duffy Group to $127M+ in career sales and helped hundreds of families find their perfect home in Las Vegas, Henderson,
-                    Summerlin, and throughout Southern Nevada. My expertise spans luxury properties,
-                    new construction, investment real estate, 55+ active adult communities, and 
+                    The Dr. Duffy Group has closed $127M+ in career sales. On this site the focus is
+                    exclusive — Sun City Anthem, Solera, Country Club, Highlands, Coventry, and
+                    Madeira Canyon — with private showings and live comps on your timeline. My
+                    Anthem work includes 55+ Del Webb paths, foothill single-family, and 
                     relocations—particularly for California families seeking Nevada's tax advantages.
                   </p>
                   <p>
@@ -204,13 +213,15 @@ export default function AboutPage() {
 
               {/* Stats & Credentials */}
               <div className="space-y-6">
-                {/* Agent Photo Placeholder */}
-                <div className="bg-gradient-to-br from-blue-100 to-slate-100 rounded-lg p-8 aspect-square flex items-center justify-center">
-                  <div className="text-center">
-                    <div className="text-6xl mb-4">👩‍💼</div>
-                    <p className="text-slate-600 font-semibold">Dr. Jan Duffy</p>
-                    <p className="text-sm text-slate-500">REALTOR®</p>
-                  </div>
+                <div className="relative aspect-square overflow-hidden rounded-lg border border-slate-200">
+                  <Image
+                    src="/images/agent/dr-jan-duffy.jpg"
+                    alt="Dr. Jan Duffy, Anthem Henderson REALTOR® with Berkshire Hathaway HomeServices Nevada Properties"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 400px"
+                    className="object-cover"
+                    priority
+                  />
                 </div>
 
                 {/* Stats Grid */}

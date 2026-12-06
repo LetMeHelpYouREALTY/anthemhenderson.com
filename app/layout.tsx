@@ -5,6 +5,7 @@ import { headers } from "next/headers";
 import { Analytics } from "@vercel/analytics/react";
 import RouteJsonLd from "@/components/seo/RouteJsonLd";
 import RealScoutScript from "@/components/realscout/RealScoutScript";
+import AIChatWidget from "@/components/chat/AIChatWidget";
 import { createPageMetadata, normalizePath } from "@/lib/page-seo";
 import { siteConfig } from "@/lib/site-config";
 
@@ -50,6 +51,7 @@ export default function RootLayout({
         <RouteJsonLd />
         <RealScoutScript />
         {children}
+        <AIChatWidget />
         <Analytics />
       </body>
     </html>
