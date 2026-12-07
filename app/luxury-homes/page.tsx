@@ -175,29 +175,23 @@ export default function LuxuryHomesPage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-400 mb-1">
-                  $1.2M
+                  Live
                 </div>
-                <div className="text-slate-300 text-sm">
-                  Median Luxury Price
-                </div>
+                <div className="text-slate-300 text-sm">Country Club Comps</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">
-                  +8.5%
+                  Gate
                 </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-slate-300 text-sm">Access Tours</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">890</div>
-                <div className="text-slate-300 text-sm">
-                  Active $1M+ Listings
-                </div>
+                <div className="text-3xl font-bold mb-1">Dues</div>
+                <div className="text-slate-300 text-sm">Membership Clarity</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">45 Days</div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
+                <div className="text-3xl font-bold mb-1">Private</div>
+                <div className="text-slate-300 text-sm">Off-Market Options</div>
               </div>
             </div>
           </section>
@@ -218,7 +212,7 @@ export default function LuxuryHomesPage() {
                 {
                   icon: Shield,
                   title: "Trusted Advisor",
-                  desc: "A Las Vegas REALTOR® whose reputation attracts serious, qualified buyers to your property",
+                  desc: "An Anthem REALTOR® whose reputation attracts serious, qualified Country Club and foothill buyers",
                 },
                 {
                   icon: Globe,
@@ -275,13 +269,13 @@ export default function LuxuryHomesPage() {
           {/* Luxury Neighborhoods */}
           <section className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              Premier Las Vegas Luxury Communities
+              Premier Anthem Luxury Communities
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Las Vegas offers some of the most desirable luxury communities in
-              the Southwest. From ultra-exclusive guard-gated enclaves to
-              lakefront estates, these premier neighborhoods attract discerning
-              buyers seeking the finest in design, amenities, and lifestyle.
+              Start with Anthem Country Club, Highlands estates, Madeira Canyon,
+              and premium Solera lots. Nearby Henderson alternatives are listed
+              only as compare sets — never as a substitute for Anthem village
+              expertise.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {luxuryNeighborhoods.map((neighborhood) => (
@@ -365,10 +359,10 @@ export default function LuxuryHomesPage() {
                   For Luxury Buyers
                 </h3>
                 <p className="text-slate-600 mb-4">
-                  Access to exclusive listings, off-market opportunities, and
-                  discrete showings. Dr. Jan provides personalized search
-                  services for discerning buyers seeking Las Vegas's finest
-                  properties.
+                  Access to exclusive Anthem listings, off-market Country Club
+                  opportunities, and discreet gate showings. Dr. Jan matches
+                  buyers to the right Anthem luxury street with dues clarity
+                  before the first tour.
                 </p>
                 <ul className="space-y-2">
                   <li className="flex items-center text-slate-700">
@@ -424,38 +418,38 @@ export default function LuxuryHomesPage() {
           {/* FAQ */}
           <section className="mb-16 max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              Frequently Asked Questions About Las Vegas Luxury Homes
+              Frequently Asked Questions About Anthem Luxury Homes
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Luxury real estate transactions involve unique considerations.
-              Here are answers to common questions from buyers and sellers in
-              this market segment.
+              Anthem Country Club and foothill estate deals have unique dues,
+              gate, and comps considerations. Call (702) 500-0453 for live
+              numbers.
             </p>
             <div className="space-y-4">
               {[
                 {
-                  q: "What defines a luxury home in Las Vegas?",
-                  a: "Generally, homes priced at $1 million and above are considered luxury in Las Vegas. The ultra-luxury segment starts around $3 million. Features typically include custom architecture, premium locations in guard-gated communities, high-end finishes, and exclusive amenities like private pools, home theaters, and wine cellars.",
+                  q: "What defines luxury inside Anthem Henderson?",
+                  a: "Anthem luxury usually means Anthem Country Club estates, premium foothill lots, and upgraded Solera or Highlands homes where gate access, membership options, and lot position drive value. Call for live comps — thresholds move with inventory.",
                 },
                 {
-                  q: "How long do luxury homes take to sell in Las Vegas?",
-                  a: "Luxury homes average 45 days on market, longer than the overall market average of 28 days. However, exceptional properties priced correctly can sell quickly, sometimes within weeks. Marketing strategy and pricing are crucial at this level—overpricing can lead to properties sitting for months.",
+                  q: "How long do Anthem luxury homes take to sell?",
+                  a: "Days on market vary by Country Club street, dues, and finish level. Correct Anthem comps and discreet marketing matter more than valley averages. Overpricing against the wrong compare set burns weeks.",
                 },
                 {
-                  q: "Can I sell my luxury home privately without public listing?",
-                  a: "Yes. Dr. Jan offers confidential, off-market sales for clients who prefer discretion. Her network can connect your property with qualified buyers without public marketing, protecting your privacy while still reaching serious buyers.",
+                  q: "Can I sell my Anthem luxury home privately without a public listing?",
+                  a: "Yes. Dr. Jan offers confidential, off-market Anthem sales for clients who prefer discretion — connecting qualified buyers without public marketing while protecting privacy.",
                 },
                 {
-                  q: "What commission do you charge for luxury home sales?",
-                  a: "Commission rates are negotiable and discussed during your consultation. Dr. Jan provides transparent pricing based on your property and marketing needs. The value of strong marketing reach often results in higher sale prices that more than offset commission.",
+                  q: "What commission do you charge for Anthem luxury sales?",
+                  a: "Commission rates are negotiable and discussed during your consultation. Dr. Jan provides transparent pricing based on your property and marketing needs.",
                 },
                 {
-                  q: "Do you work with international buyers?",
-                  a: "Yes. Dr. Jan has experience working with buyers from Asia, Europe, and the Middle East who are interested in Las Vegas luxury properties.",
+                  q: "Do you work with out-of-area or international luxury buyers?",
+                  a: "Yes. Dr. Jan coordinates remote village matching, video walkthroughs, and private Country Club showings for relocating and international buyers focused on Anthem.",
                 },
                 {
-                  q: "What's the process for buying a luxury home in Las Vegas?",
-                  a: "The process is similar to standard purchases but with additional considerations. Proof of funds is typically required before showings. Inspections are more extensive. Dr. Jan coordinates all aspects, including working with attorneys, financial advisors, and other professionals as needed.",
+                  q: "What's the process for buying an Anthem luxury home?",
+                  a: "Proof of funds is typically required before gated showings. Inspections and HOA/membership review are more extensive. Dr. Jan coordinates gate logistics, dues clarity, and closing professionals.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">
@@ -469,12 +463,12 @@ export default function LuxuryHomesPage() {
           {/* CTA */}
           <section className="text-center bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Discover Las Vegas Luxury Living
+              Discover Anthem Luxury Living
             </h2>
             <p className="text-xl text-slate-300 mb-8">
-              Whether buying or selling a luxury property, Dr. Jan Duffy
-              provides the expertise and discretion your transaction deserves.
-              Confidential consultations available for discerning clients.
+              Buying or selling Anthem Country Club or foothill estates? Dr. Jan
+              Duffy brings gate logistics, dues clarity, and discreet
+              representation. Confidential consults available.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a

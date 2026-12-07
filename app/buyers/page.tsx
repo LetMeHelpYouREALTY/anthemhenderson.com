@@ -164,7 +164,7 @@ export default function BuyersPage() {
                     "Contract and disclosure review",
                     "Inspection coordination and repair negotiation",
                     "Lender and service provider referrals",
-                    "Local market expertise, licensed since 2008 · 35 years in Las Vegas",
+                    "Anthem village expertise — floor-plan and lot-position comps",
                   ].map((item) => (
                     <li key={item} className="flex items-center">
                       <CheckCircle className="h-5 w-5 text-green-400 mr-2 flex-shrink-0" />
@@ -184,8 +184,8 @@ export default function BuyersPage() {
                   table and beyond.
                 </p>
                 <div className="text-sm text-slate-500">
-                  Licensed since 2008 · 35 years in Las Vegas | $127M+ in Dr.
-                  Duffy Group career sales
+                  Anthem Henderson focus | $127M+ in Dr. Duffy Group career
+                  sales
                 </div>
               </div>
             </div>
@@ -194,13 +194,13 @@ export default function BuyersPage() {
           {/* Buying Process */}
           <section className="mb-16 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              The Home Buying Process in Las Vegas
+              The Home Buying Process Inside Anthem Henderson
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Buying a home is one of the most significant financial decisions
-              you'll make. Understanding the process helps reduce stress and
-              ensures you're prepared at each step. Here's what to expect when
-              purchasing a home in Las Vegas with Dr. Jan Duffy.
+              Anthem deals turn on village fit, HOA tier, and floor-plan comps —
+              not valley averages. Here is what to expect when you buy with Dr.
+              Jan Duffy inside Sun City Anthem, Solera, Country Club, Highlands,
+              Coventry, or Madeira Canyon.
             </p>
             <div className="space-y-6">
               {buyingSteps.map((step, index) => {
@@ -235,7 +235,7 @@ export default function BuyersPage() {
           {/* Neighborhood Guide */}
           <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              Las Vegas Neighborhoods for Home Buyers
+              Anthem Villages for Home Buyers
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Start inside Anthem Henderson villages, then compare nearby
@@ -296,9 +296,9 @@ export default function BuyersPage() {
                   California Relocators
                 </h3>
                 <p className="text-slate-600 text-sm mb-3">
-                  0% state income tax, 40-60% lower home prices. See what your
-                  CA equity buys in Las Vegas. Dr. Jan specializes in helping
-                  California families transition to Nevada.
+                  0% state income tax and strong CA equity stretch. See what
+                  your budget buys inside Anthem villages — with remote tours
+                  and village matching before you fly in.
                 </p>
                 <span className="text-blue-600 font-semibold text-sm">
                   Learn More →
@@ -330,9 +330,9 @@ export default function BuyersPage() {
                   Luxury Home Buyers
                 </h3>
                 <p className="text-slate-600 text-sm mb-3">
-                  $1M+ properties with discrete service. The Ridges, MacDonald
-                  Highlands, Southern Highlands, and Las Vegas Strip views.
-                  Off-market opportunities available.
+                  Anthem Country Club estates and foothill luxury — guard-gated
+                  access, membership path clarity, and discrete private
+                  showings.
                 </p>
                 <span className="text-blue-600 font-semibold text-sm">
                   Learn More →
@@ -347,10 +347,9 @@ export default function BuyersPage() {
               Why Buy with Dr. Jan Duffy
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Not all real estate agents are created equal. When you choose Dr.
-              Jan Duffy, a Las Vegas REALTOR® licensed since 2008 · 35 years in
-              Las Vegas, you're choosing trust, ethical standards, and
-              experience.
+              Anthem is not one neighborhood — it is six villages with different
+              dues, elevations, and buyer pools. Dr. Jan maps village fit first,
+              then floor-plan comps, then the offer.
             </p>
             <div className="grid md:grid-cols-4 gap-6">
               <div className="text-center">
@@ -358,24 +357,21 @@ export default function BuyersPage() {
                   <Award className="h-7 w-7 text-blue-600" />
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">
-                  Trusted Advisor
+                  Village Matching
                 </h3>{" "}
                 <p className="text-slate-600 text-sm">
                   {" "}
-                  Licensed since 2008 · 35 years in Las Vegas{" "}
+                  SCA, Solera, Country Club, Highlands, Coventry, Madeira{" "}
                 </p>
               </div>
               <div className="text-center">
                 <div className="bg-blue-100 w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-3">
                   <Users className="h-7 w-7 text-blue-600" />
                 </div>
-                <h3 className="font-bold text-slate-900 mb-2">
-                  Referral Network
-                </h3>{" "}
+                <h3 className="font-bold text-slate-900 mb-2">55+ Dual-Path</h3>{" "}
                 <p className="text-slate-600 text-sm">
                   {" "}
-                  Trusted agents nationwide for seamless relocations and
-                  referrals{" "}
+                  Side-by-side Sun City Anthem vs Solera tours{" "}
                 </p>
               </div>
               <div className="text-center">
@@ -383,11 +379,10 @@ export default function BuyersPage() {
                   <MapPin className="h-7 w-7 text-blue-600" />
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">
-                  Local Expertise
+                  Floor-Plan Comps
                 </h3>
                 <p className="text-slate-600 text-sm">
-                  Dr. Jan has been licensed since 2008 · 35 years in Las Vegas
-                  with $127M+ in transactions
+                  Live comps by elevation, golf adjacency, and cul-de-sac
                 </p>
               </div>
               <div className="text-center">
@@ -395,10 +390,10 @@ export default function BuyersPage() {
                   <TrendingUp className="h-7 w-7 text-blue-600" />
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">
-                  Expert Negotiation
+                  Gate Access Tours
                 </h3>
                 <p className="text-slate-600 text-sm">
-                  500+ successful transactions mean proven negotiation skills
+                  Private showings coordinated for ACC and Solera gates
                 </p>
               </div>
             </div>
@@ -423,30 +418,30 @@ export default function BuyersPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-4 text-center">
-              Las Vegas Buyer Market Statistics | January 2026
+              Anthem Buyer Focus | Live Comps Beat Valley Averages
             </h2>
             <p className="text-blue-100 text-center max-w-3xl mx-auto mb-8">
-              Understanding the current market helps you make informed decisions
-              about timing, pricing, and negotiation strategies. Here's a
-              snapshot of what buyers are facing in the Las Vegas market right
-              now.
+              Anthem pricing swings by village, elevation, golf adjacency, and
+              floor plan. Call for current comps — not a valley-wide median.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">$450K</div>
-                <div className="text-blue-200 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold mb-1">6</div>
+                <div className="text-blue-200 text-sm">Anthem Villages</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">4,850</div>
-                <div className="text-blue-200 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold mb-1">7,000+</div>
+                <div className="text-blue-200 text-sm">
+                  Sun City Anthem Homes
+                </div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">28 Days</div>
-                <div className="text-blue-200 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold mb-1">Live</div>
+                <div className="text-blue-200 text-sm">Floor-Plan Comps</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">+4.2%</div>
-                <div className="text-blue-200 text-sm">Year-Over-Year</div>
+                <div className="text-3xl font-bold mb-1">Private</div>
+                <div className="text-blue-200 text-sm">Gate Access Tours</div>
               </div>
             </div>
           </section>
@@ -454,34 +449,33 @@ export default function BuyersPage() {
           {/* FAQ */}
           <section className="mb-16 max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              Frequently Asked Questions About Buying in Las Vegas
+              Frequently Asked Questions About Buying in Anthem
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Get answers to the most common questions from Las Vegas home
-              buyers. If you don't see your question here, call Dr. Jan Duffy at
-              (702) 500-0453 for a free consultation.
+              Common Anthem buyer questions. Call Dr. Jan Duffy at (702)
+              500-0453 for a free village-matching consult.
             </p>
             <div className="space-y-4">
               {[
                 {
-                  q: "How much do I need for a down payment in Las Vegas?",
-                  a: "Down payments vary by loan type: FHA requires 3.5%, conventional loans typically 3-20%, VA loans 0% for eligible veterans, and USDA loans 0% for rural areas. Nevada also offers down payment assistance programs for first-time buyers. Dr. Jan can connect you with lenders who specialize in low down payment programs.",
+                  q: "How much do I need for a down payment on an Anthem home?",
+                  a: "Down payments vary by loan type: FHA 3.5%, conventional typically 3–20%, VA 0% when eligible. Dr. Jan connects you with lenders who understand Anthem HOA dues and 55+ community underwriting.",
                 },
                 {
-                  q: "Should I get pre-approved before looking at homes?",
-                  a: "Yes! Pre-approval shows sellers you're serious and gives you a clear budget. In competitive situations, pre-approved buyers have a significant advantage. The process typically takes 1-3 days with proper documentation.",
+                  q: "Should I get pre-approved before touring Anthem?",
+                  a: "Yes. Pre-approval clarifies budget before village tours and strengthens offers inside Anthem Country Club and competitive Sun City Anthem floor plans.",
                 },
                 {
-                  q: "Does Dr. Jan help with new construction purchases?",
-                  a: "Yes! Dr. Jan provides free representation for new construction purchases from builders like Toll Brothers, Lennar, and Century Communities. The builder pays her commission, but she works for you—reviewing contracts, negotiating upgrades, and protecting your interests during the build process.",
+                  q: "Does Dr. Jan help with new construction near Anthem?",
+                  a: "Yes. She represents buyers on new construction so the builder’s agent is not your only advocate — contract review, upgrades, and timing through close.",
                 },
                 {
-                  q: "What if I'm relocating from another state?",
-                  a: "Relocations are seamless. Dr. Jan can coordinate with agents in your current city while helping you find the perfect Las Vegas home remotely through virtual tours and video calls.",
+                  q: "What if I'm relocating into Anthem from another state?",
+                  a: "Dr. Jan coordinates remote village matching, video walkthroughs, and private showings so you compare Sun City Anthem, Solera, and Country Club before you fly in.",
                 },
                 {
-                  q: "How competitive is the Las Vegas housing market?",
-                  a: "The Las Vegas market is moderately competitive with 2.1 months of inventory—a slight seller's market. Well-priced homes in desirable areas like Summerlin and Henderson often receive multiple offers within the first week. Having a pre-approval and experienced agent gives you a significant advantage.",
+                  q: "How competitive is Anthem inventory right now?",
+                  a: "It varies by village and floor plan. Well-priced Sun City Anthem and Solera listings can move quickly; Country Club estates often need dues-aware offer strategy. Get live comps before you write.",
                 },
                 {
                   q: "Which Anthem villages should buyers compare first?",
@@ -502,9 +496,9 @@ export default function BuyersPage() {
               Ready to Tour Anthem Henderson?
             </h2>
             <p className="text-xl text-slate-300 mb-8">
-              Questions about buying in Las Vegas? Call or text Dr. Jan Duffy
-              for a free buyer consultation. Get expert guidance—the seller pays
-              the commission, so representation is free for you.
+              Questions about buying in Anthem? Call or text Dr. Jan Duffy for a
+              free village-matching consult — the seller pays commission, so
+              buyer representation costs you nothing.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a

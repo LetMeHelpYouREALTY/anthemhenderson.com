@@ -35,82 +35,82 @@ const sellerSchema = {
 const sellingBenefits = [
   {
     icon: Globe,
-    title: "World-Class Marketing",
+    title: "Anthem Buyer-Pool Marketing",
     description:
-      "Your home gets exposure through the most recognized real estate brand in the world. Professional photography, virtual tours, drone video, and syndication to 100+ websites ensures maximum visibility to qualified buyers.",
+      "Position your listing for the buyers who already want Anthem — 55+, Country Club, and foothill searchers — with photography, syndication, and village-specific messaging.",
   },
   {
     icon: Users,
-    title: "Global Buyer Network",
+    title: "Village-Matched Buyers",
     description:
-      "A broad referral network means your listing reaches qualified buyers from across the country—especially important for Las Vegas's strong relocation and international buyer markets.",
+      "Reach relocators and local move-up buyers comparing Sun City Anthem, Solera, Country Club, Highlands, Coventry, and Madeira Canyon — not generic valley traffic.",
   },
   {
     icon: BarChart,
-    title: "Expert Pricing Strategy",
+    title: "Floor-Plan & Lot Pricing",
     description:
-      "Dr. Jan has been licensed since 2008 · 35 years in Las Vegas, which means accurate pricing that attracts buyers without leaving money on the table. Overpriced homes sit and lose value; well-priced homes generate competition and sell for more.",
+      "Price with Anthem comps by elevation, golf adjacency, cul-de-sac premiums, and floor-plan demand so you attract offers without leaving money on the table.",
   },
   {
     icon: DollarSign,
-    title: "Skilled Negotiation",
+    title: "Offer Strategy That Closes",
     description:
-      "From offer review to closing negotiations, Dr. Jan protects your interests and maximizes your net proceeds. $127M+ in closed transactions means she knows how to handle any situation and close deals successfully.",
+      "From offer review to closing, Dr. Jan protects net proceeds with Anthem-aware negotiation — HOA dues, gate logistics, and buyer qualification.",
   },
 ];
 
 const sellingProcess = [
   {
     step: 1,
-    title: "Free Home Valuation",
+    title: "Free Anthem CMA",
     description:
-      "Dr. Jan analyzes comparable sales, market conditions, and your home's unique features to determine optimal pricing. You'll understand exactly what your home could sell for before making any decisions.",
+      "Dr. Jan prices with Anthem comps by village, floor plan, elevation, and lot position — not a valley-wide median — so you know what buyers will actually pay before you list.",
   },
   {
     step: 2,
     title: "Preparation & Staging",
     description:
-      "Receive a customized preparation checklist to maximize your home's appeal. Dr. Jan provides staging consultations and can recommend contractors for any needed repairs or updates.",
+      "Get a village-specific prep checklist (55+ lifestyle, Country Club presentation, or foothill curb appeal). Staging guidance and contractor referrals when ROI supports it.",
   },
   {
     step: 3,
-    title: "Professional Marketing",
+    title: "Anthem Buyer-Pool Marketing",
     description:
-      "Your home is photographed professionally, with virtual tours and drone video. It's listed on the MLS and syndicated to 100+ websites, plus promoted through referral networks and targeted digital advertising.",
+      "Professional photos, virtual tours, and drone for view lots — listed on MLS, syndicated widely, and messaged to buyers already shopping Sun City Anthem, Solera, and Country Club.",
   },
   {
     step: 4,
-    title: "Showings & Open Houses",
+    title: "Gate Showings & Feedback",
     description:
-      "Dr. Jan coordinates all showings and open houses, gathering feedback from every visit. You'll receive regular updates on activity and market response.",
+      "Dr. Jan coordinates gate access, private showings, and open houses, then reports buyer feedback so you can adjust price or presentation without guessing.",
   },
   {
     step: 5,
     title: "Offer Review & Negotiation",
     description:
-      "When offers come in, Dr. Jan analyzes each one for price, terms, contingencies, and buyer qualification. She negotiates on your behalf to get the best possible outcome.",
+      "Every offer is scored on price, terms, contingencies, HOA timing, and buyer qualification. Dr. Jan negotiates to protect your Anthem net proceeds.",
   },
   {
     step: 6,
     title: "Contract to Close",
     description:
-      "Dr. Jan manages every detail from accepted offer to closing—inspections, appraisals, repairs, and coordination with title, escrow, and the buyer's agent. You'll close with confidence.",
+      "Inspections, appraisals, repairs, title, and escrow stay coordinated through closing — including Anthem HOA and gate logistics that trip up valley-generic agents.",
   },
 ];
 
 const includedServices = [
+  "Anthem village CMA & floor-plan pricing",
   "Professional photography & virtual tour",
-  "Drone video for properties with views or large lots",
-  "Comprehensive market analysis & pricing strategy",
+  "Drone video for foothill and golf-view lots",
   "MLS listing syndicated to 100+ websites",
-  "Nationwide referral network exposure",
-  "Social media marketing campaign",
-  "Targeted digital advertising",
-  "Open house coordination",
-  "Showing feedback & regular updates",
-  "Expert negotiation on all offers",
-  "Transaction coordination through closing",
-  "Staging consultation with recommendations",
+  "Marketing aimed at 55+, golf, and relocators",
+  "Social media + targeted digital advertising",
+  "Gate-access showing coordination",
+  "Open house planning inside Anthem",
+  "Showing feedback & weekly updates",
+  "Offer negotiation that protects net",
+  "HOA / disclosure coordination",
+  "Transaction management through closing",
 ];
 
 export default function SellersPage() {
@@ -166,30 +166,20 @@ export default function SellersPage() {
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  +4.2%
-                </div>
-                <div className="text-slate-300 text-sm">
-                  Year-Over-Year Appreciation
-                </div>
+                <div className="text-3xl font-bold text-green-400 mb-1">6</div>
+                <div className="text-slate-300 text-sm">Anthem Villages</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">28 Days</div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
+                <div className="text-3xl font-bold mb-1">Live</div>
+                <div className="text-slate-300 text-sm">Floor-Plan Comps</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">2.1 Mo</div>
-                <div className="text-slate-300 text-sm">
-                  Inventory (Seller's Market)
-                </div>
+                <div className="text-3xl font-bold mb-1">55+</div>
+                <div className="text-slate-300 text-sm">& Golf Buyer Pools</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">98.5%</div>
-                <div className="text-slate-300 text-sm">
-                  List-to-Sale Price Ratio
-                </div>
+                <div className="text-3xl font-bold mb-1">Gate</div>
+                <div className="text-slate-300 text-sm">Showing Logistics</div>
               </div>
             </div>
           </section>
@@ -197,13 +187,13 @@ export default function SellersPage() {
           {/* Benefits */}
           <section className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              The Dr. Jan Duffy Selling Advantage
+              The Anthem Selling Advantage
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Not all real estate agents can deliver the same results. When you
-              choose Dr. Jan Duffy, you're choosing world-class marketing, a
-              broad network of buyers, and a Las Vegas REALTOR® licensed since
-              2008 · 35 years in Las Vegas.
+              Valley-generic marketing misses the buyers already comparing Sun
+              City Anthem, Solera, and Country Club. List with Dr. Jan Duffy for
+              village comps, gate logistics, and messaging that matches how
+              Anthem shoppers actually search — licensed since 2008.
             </p>
             <div className="grid md:grid-cols-2 gap-8">
               {sellingBenefits.map((benefit) => {
@@ -229,13 +219,12 @@ export default function SellersPage() {
           {/* Selling Process */}
           <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              The Home Selling Process
+              The Anthem Home Selling Process
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Selling a home involves many steps, but you don't have to navigate
-              them alone. Dr. Jan Duffy manages every detail from initial
-              valuation to closing day, keeping you informed and in control
-              throughout the process.
+              From village CMA to gate showings to HOA close-out, Dr. Jan
+              manages every Anthem detail so you stay informed without chasing
+              logistics.
             </p>
             <div className="space-y-6">
               {sellingProcess.map((item) => (
@@ -343,14 +332,12 @@ export default function SellersPage() {
             </h2>
             <div className="bg-slate-50 rounded-lg p-8">
               <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Pricing your home correctly from day one is the single most
-                important factor in getting top dollar. Overpriced homes sit on
-                the market, and every day on market costs you money—both in
-                carrying costs and buyer perception. That's why I use
-                comprehensive market analysis and my experience licensed since
-                2008 · 35 years in Las Vegas to price homes right the first
-                time. The result? My listings typically sell within 2% of asking
-                price."
+                "Pricing an Anthem home correctly from day one is the single
+                most important factor in getting top dollar. Wrong village comps
+                — Solera against Sun City Anthem, or Highlands against Country
+                Club — burn days on market. I price by floor plan, elevation,
+                and lot position so Anthem buyers compete instead of waiting for
+                a cut."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 — Dr. Jan Duffy, REALTOR® | Licensed Since 2008
@@ -389,25 +376,24 @@ export default function SellersPage() {
                   What's Your Home Worth?
                 </h2>
                 <p className="text-blue-100 mb-6">
-                  Get a free, no-obligation home valuation from Dr. Jan Duffy.
-                  Using current MLS data and expertise as a REALTOR® licensed
-                  since 2008 · 35 years in Las Vegas, you'll know exactly what
-                  your home could sell for in today's market. No algorithms—just
-                  real analysis from a local expert.
+                  Get a free Anthem CMA from Dr. Jan Duffy — village,
+                  floor-plan, and lot comps from live MLS, not a valley
+                  algorithm. Know what buyers shopping your street will actually
+                  pay.
                 </p>
                 <Link
                   href="/home-valuation"
                   className="inline-block bg-white text-blue-600 px-8 py-3 rounded-md font-bold hover:bg-blue-50 transition-colors"
                 >
-                  Get Free Valuation
+                  Get Free Anthem CMA
                 </Link>
               </div>
               <div className="text-center">
                 <TrendingUp className="h-24 w-24 text-blue-200 mx-auto mb-4" />
-                <p className="text-2xl font-bold">$450,000</p>
-                <p className="text-blue-200">Median Home Price (Jan 2026)</p>
+                <p className="text-2xl font-bold">Live Comps</p>
+                <p className="text-blue-200">By Anthem Village & Floor Plan</p>
                 <p className="text-blue-300 text-sm mt-2">
-                  Up 4.2% from last year
+                  Call (702) 500-0453 for current numbers
                 </p>
               </div>
             </div>
@@ -416,37 +402,37 @@ export default function SellersPage() {
           {/* FAQ */}
           <section className="mb-16 max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              Frequently Asked Questions About Selling in Las Vegas
+              Frequently Asked Questions About Selling in Anthem
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Selling your home raises many questions. Here are answers to the
-              most common concerns from Las Vegas home sellers.
+              Common Anthem seller questions. Call Dr. Jan Duffy at (702)
+              500-0453 for a free village CMA.
             </p>
             <div className="space-y-4">
               {[
                 {
-                  q: "How long will it take to sell my Las Vegas home?",
-                  a: "Well-priced Las Vegas homes are selling in an average of 28 days. Luxury homes ($1M+) may take 45+ days. The key is pricing correctly from day one—overpriced homes can sit for months, losing both time and money.",
+                  q: "How long will it take to sell my Anthem home?",
+                  a: "Days on market vary by village and floor plan. Well-priced Sun City Anthem and Solera homes can move quickly; Country Club estates often need dues-aware pricing. The key is correct Anthem comps from day one — wrong comps cost weeks.",
                 },
                 {
-                  q: "What do I need to do to prepare my home for sale?",
-                  a: "Dr. Jan provides a personalized preparation checklist for every listing. Generally, decluttering, minor repairs, fresh paint, and professional staging consultation yield the highest ROI. She'll walk through your home and identify exactly what improvements will generate the best return.",
+                  q: "What do I need to do to prepare my Anthem home for sale?",
+                  a: "Dr. Jan builds a village-specific prep list. Decluttering, minor repairs, fresh paint, and staging usually yield the highest ROI — plus curb appeal that matches 55+, golf, or foothill buyer expectations.",
                 },
                 {
-                  q: "How will Dr. Jan market my home?",
-                  a: "Your home gets professional photography, virtual tours, drone video (when appropriate), MLS syndication to 100+ websites, referral network exposure, social media promotion, and targeted digital advertising. It's the most comprehensive marketing available in Las Vegas real estate.",
+                  q: "How will Dr. Jan market my Anthem listing?",
+                  a: "Professional photography, virtual tours, drone for view lots, MLS syndication, and messaging aimed at buyers already comparing Anthem villages — not generic valley blast ads.",
                 },
                 {
                   q: "What are your commission rates?",
-                  a: "Commission structures are negotiable and competitive with other full-service brokerages. Dr. Jan offers transparent pricing and will walk you through all costs during your listing consultation. The value of strong marketing and negotiation typically results in higher sale prices that more than offset commission.",
+                  a: "Commission structures are negotiable and competitive with other full-service brokerages. Dr. Jan walks through all costs in your listing consult. Strong Anthem marketing and negotiation typically protect net proceeds.",
                 },
                 {
-                  q: "Should I wait for prices to go higher?",
-                  a: "Current appreciation of 4.2% year-over-year suggests prices are stable with gradual increases. Timing the market is difficult—most sellers do better by listing when ready rather than waiting. Dr. Jan can provide a personalized market analysis to help you decide.",
+                  q: "Should I wait for Anthem prices to go higher?",
+                  a: "Timing the market is hard. Most sellers do better listing when ready with correct village comps. Dr. Jan can run a live Anthem CMA so you decide with current floor-plan data — not valley headlines.",
                 },
                 {
-                  q: "Do I need to be moved out before listing?",
-                  a: "Not necessarily. Many homes sell while occupied. However, vacant homes are easier to show and stage. Dr. Jan will help you develop a strategy based on your specific situation and timeline.",
+                  q: "Do I need to be moved out before listing in Anthem?",
+                  a: "Not necessarily. Many Anthem homes sell occupied. Vacant homes are easier for gate showings and staging. Dr. Jan builds a plan around your timeline, HOA rules, and access logistics.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">
