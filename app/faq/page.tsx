@@ -131,7 +131,7 @@ const faqCategories = [
       },
       {
         q: "How do I contact Dr. Jan Duffy?",
-        a: "Call or text (702) 500-0453 or email homes@heyberkshire.com. Office address is shown in the footer.",
+        a: "Call or text (702) 500-0453 or email homes@heyberkshire.com. Office: 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134.",
       },
       {
         q: "What areas does Dr. Jan cover?",

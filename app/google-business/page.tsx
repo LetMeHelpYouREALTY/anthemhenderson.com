@@ -26,6 +26,7 @@ import {
   generateFAQSchema,
 } from "@/lib/gbp-schema";
 import { officeInfo } from "@/lib/site-config";
+import OfficeLocationBlock from "@/components/shared/OfficeLocationBlock";
 
 export const metadata = createPageMetadata("/google-business");
 
@@ -152,6 +153,10 @@ export default function GoogleBusinessPage() {
                 ))}
               </div>
             </div>
+            <OfficeLocationBlock
+              actionsOnly
+              className="mt-6 rounded-xl border border-slate-200 bg-white p-6"
+            />
           </section>
 
           {/* About - 750 Word Description Structure */}

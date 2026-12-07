@@ -42,8 +42,9 @@ export const officeInfo = {
     full: "9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134",
   },
   coordinates: {
-    lat: 36.1893,
-    lng: -115.2821,
+    // 9406 W Lake Mead Blvd, Las Vegas, NV 89134 (verified GBP pin)
+    lat: 36.20735,
+    lng: -115.3008,
   },
   phone: "(702) 500-0453",
   phoneTel: "tel:+17025000453",

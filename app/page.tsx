@@ -15,6 +15,7 @@ import OpenChatButton from "@/components/chat/OpenChatButton";
 import { getFaqsForDomain } from "@/lib/faq-config";
 import { createPageMetadata } from "@/lib/page-seo";
 import { siteConfig } from "@/lib/site-config";
+import { GBP_ADDRESS_FULL } from "@/lib/gbp-nap";
 
 export const metadata = createPageMetadata("/");
 
@@ -676,8 +677,7 @@ export default function Home() {
                 >
                   (702) 500-0453
                 </a>{" "}
-                · Open 7 days, 8:00 AM-8:00 PM. Office address is listed in the
-                footer.
+                · Open 7 days, 8:00 AM-8:00 PM · {GBP_ADDRESS_FULL}.
               </p>
             </div>
           </section>
