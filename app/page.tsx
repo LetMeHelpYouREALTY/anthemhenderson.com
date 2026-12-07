@@ -14,7 +14,7 @@ import AnthemFaqAccordion from "@/components/sections/AnthemFaqAccordion";
 import OpenChatButton from "@/components/chat/OpenChatButton";
 import { getFaqsForDomain } from "@/lib/faq-config";
 import { createPageMetadata } from "@/lib/page-seo";
-import { officeInfo, siteConfig } from "@/lib/site-config";
+import { siteConfig } from "@/lib/site-config";
 
 export const metadata = createPageMetadata("/");
 
@@ -86,8 +86,14 @@ const anthemServices = [
 const exploreAnthemLinks = [
   { href: "/listings", label: "Anthem homes for sale (live MLS)" },
   { href: "/neighborhoods", label: "Anthem neighborhoods guide" },
-  { href: "/55-plus-communities/sun-city-anthem", label: "Sun City Anthem homes for sale" },
-  { href: "/55-plus-communities/solera-anthem", label: "Solera at Anthem homes for sale" },
+  {
+    href: "/55-plus-communities/sun-city-anthem",
+    label: "Sun City Anthem homes for sale",
+  },
+  {
+    href: "/55-plus-communities/solera-anthem",
+    label: "Solera at Anthem homes for sale",
+  },
   { href: "/luxury-homes", label: "Anthem Country Club & luxury listings" },
   { href: "/55-plus-communities", label: "All 55+ communities" },
   { href: "/home-valuation", label: "Free Anthem home valuation" },
@@ -162,9 +168,9 @@ export default function Home() {
                 data-speakable
                 className="motion-fade-up motion-delay-2 mt-4 max-w-2xl text-pretty text-base leading-relaxed text-white/85 sm:text-lg"
               >
-                Anthem focus: Sun City Anthem, Solera, Country Club,
-                Highlands, Coventry, and Madeira Canyon. Live floor-plan comps,
-                gate access, and private showings — not generic valley listings.
+                Anthem focus: Sun City Anthem, Solera, Country Club, Highlands,
+                Coventry, and Madeira Canyon. Live floor-plan comps, gate
+                access, and private showings — not generic valley listings.
               </p>
               <div className="motion-fade-up motion-delay-2 mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <a
@@ -565,7 +571,8 @@ export default function Home() {
                         Anthem Henderson concierge
                       </p>
                       <p className="mt-1 text-xs text-muted-foreground">
-                        Village-first guidance, live comps, and private tour planning
+                        Village-first guidance, live comps, and private tour
+                        planning
                       </p>
                       <div className="mt-3 flex flex-wrap justify-center gap-2">
                         <a
@@ -669,8 +676,8 @@ export default function Home() {
                 >
                   (702) 500-0453
                 </a>{" "}
-                · Open 7 days, 8:00 AM-8:00 PM. Office address is listed in
-                the footer.
+                · Open 7 days, 8:00 AM-8:00 PM. Office address is listed in the
+                footer.
               </p>
             </div>
           </section>

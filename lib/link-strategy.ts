@@ -55,7 +55,10 @@ export const FOOTER_LINK_COLUMNS: LinkCluster[] = [
       { href: "/neighborhoods", label: "Anthem neighborhoods" },
       { href: "/neighborhoods/henderson", label: "Henderson real estate" },
       { href: "/luxury-homes", label: "Anthem Country Club homes" },
-      { href: "/55-plus-communities/sun-city-anthem", label: "Sun City Anthem" },
+      {
+        href: "/55-plus-communities/sun-city-anthem",
+        label: "Sun City Anthem",
+      },
       { href: "/55-plus-communities/solera-anthem", label: "Solera at Anthem" },
     ],
   },

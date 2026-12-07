@@ -64,7 +64,10 @@ export default function RealScoutScript() {
         cancelled = true;
         observer?.disconnect();
         mutationObserver?.disconnect();
-        if (idleId !== null && typeof window.cancelIdleCallback === "function") {
+        if (
+          idleId !== null &&
+          typeof window.cancelIdleCallback === "function"
+        ) {
           window.cancelIdleCallback(idleId);
         }
         if (timeoutId !== null) clearTimeout(timeoutId);

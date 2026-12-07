@@ -15,10 +15,16 @@ type Message = {
 type AIChatWidgetProps = {
   /** Open the panel when this event name is dispatched on window */
   openEventName?: string;
+  /**
+   * Incremented by the always-mounted loader when a page button asks to open
+   * chat. Covers clicks that happen before this chunk finishes loading.
+   */
+  openToken?: number;
 };
 
 export default function AIChatWidget({
   openEventName = "anthem:open-chat",
+  openToken = 0,
 }: AIChatWidgetProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState<Message[]>([
@@ -37,6 +43,10 @@ export default function AIChatWidget({
   useEffect(() => {
     if (isOpen) inputRef.current?.focus();
   }, [isOpen]);
+
+  useEffect(() => {
+    if (openToken > 0) setIsOpen(true);
+  }, [openToken]);
 
   useEffect(() => {
     const onOpen = () => setIsOpen(true);
