@@ -27,7 +27,7 @@ const listingsSchema = {
   "@type": "RealEstateListing",
   name: "Anthem Henderson MLS Property Listings",
   description:
-    "Live MLS listings focused on Anthem Henderson villages — Sun City Anthem, Solera, Country Club, Highlands, and more",
+    "Live MLS office listings with Anthem Henderson village guidance — Sun City Anthem, Solera, Country Club, Highlands, and more",
   provider: gbpRealEstateAgentNode(),
   areaServed: [
     { "@type": "Place", name: "Anthem Henderson, NV" },
@@ -152,9 +152,10 @@ export default function ListingsPage() {
               Anthem Henderson Homes for Sale
             </h1>
             <p className="text-xl text-slate-600 mb-8">
-              Search live MLS inventory focused on Anthem villages — Sun City
-              Anthem, Solera, Country Club, Highlands, and more — with guidance
-              from Dr. Jan Duffy on floor plans, dues, and gate logistics.
+              Browse live MLS inventory below, then use Anthem village links to
+              refine — Sun City Anthem, Solera, Country Club, Highlands, and
+              more — with Dr. Jan Duffy on floor plans, dues, and gate
+              logistics.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-slate-500">
               <span className="flex items-center">
@@ -163,7 +164,7 @@ export default function ListingsPage() {
               </span>
               <span className="flex items-center">
                 <CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Anthem
-                Village Filters
+                Village Guides
               </span>
               <span className="flex items-center">
                 <CheckCircle className="h-4 w-4 text-green-500 mr-1" />{" "}
@@ -175,6 +176,10 @@ export default function ListingsPage() {
           {/* RealScout Widget - Live MLS Listings */}
           <section className="mb-16">
             <div className="max-w-7xl mx-auto">
+              <p className="text-sm text-slate-500 text-center mb-4">
+                Live office MLS feed (not pre-filtered to Anthem). Use the
+                Anthem village searches below to narrow by community.
+              </p>
               <div
                 dangerouslySetInnerHTML={{
                   __html: `<realscout-office-listings 

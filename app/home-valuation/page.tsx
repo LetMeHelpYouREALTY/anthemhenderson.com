@@ -24,26 +24,26 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "How accurate are online home value estimates like Zillow's Zestimate?",
+      name: "How accurate are online estimates for Anthem homes?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Online estimates like Zillow's Zestimate can be off by 5-15% or more, especially in markets like Las Vegas where home features vary significantly. They cannot account for upgrades, condition, views, or lot characteristics. A professional CMA from a local expert provides far more accurate pricing.",
+        text: "Online AVMs often miss Anthem village, floor-plan, elevation, and golf-adjacency premiums. A professional Anthem CMA from Dr. Jan Duffy uses live MLS comps for Sun City Anthem, Solera, Country Club, and foothill streets.",
       },
     },
     {
       "@type": "Question",
-      name: "What factors affect my Las Vegas home's value?",
+      name: "What factors affect my Anthem home's value?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Key factors include location (neighborhood, school zone, proximity to amenities), square footage, lot size, number of bedrooms and bathrooms, age of the home, upgrades (kitchen, bathrooms, flooring), pool, views, HOA fees, and current market conditions. In Las Vegas, features like solar panels, energy efficiency, and covered patios also significantly impact value.",
+        text: "Village (Sun City Anthem vs Solera vs Country Club vs Highlands), floor plan, elevation, lot position, golf adjacency, upgrades, pool, views, HOA dues, and current Anthem buyer demand. Valley-wide medians are the wrong tool.",
       },
     },
     {
       "@type": "Question",
-      name: "How long does a home valuation take?",
+      name: "How long does an Anthem CMA take?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Dr. Jan Duffy typically provides a comprehensive market analysis within 24-48 hours of receiving your property information. The analysis includes recent comparable sales, current competition, and a recommended price range.",
+        text: "Dr. Jan typically delivers a comprehensive Anthem market analysis within 24–48 hours of receiving your property details — recent comps, active competition, and a recommended price range.",
       },
     },
     {
@@ -51,7 +51,7 @@ const faqSchema = {
       name: "Is a home valuation the same as an appraisal?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. A home valuation or CMA (Comparative Market Analysis) is a real estate agent's estimate based on market data. An appraisal is a formal valuation by a licensed appraiser, typically required by lenders. CMAs are free and useful for listing decisions; appraisals cost $400-600 and are required for financing.",
+        text: "No. A CMA is a real estate agent's market analysis used for listing strategy. An appraisal is a formal valuation by a licensed appraiser, typically required by lenders. CMAs are free; appraisals usually cost $400–600.",
       },
     },
   ],
@@ -88,12 +88,12 @@ export default function HomeValuationPage() {
               Dr. Jan Duffy, REALTOR®
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
-              What's Your Las Vegas Home Worth?
+              What&apos;s Your Anthem Home Worth?
             </h1>
             <p className="text-xl text-slate-600">
-              Get a free, no-obligation home valuation from Dr. Jan Duffy.
-              Accurate pricing backed by a career licensed since 2008 · 35 years
-              in Las Vegas and $127M+ in closed transactions.
+              Get a free Anthem CMA from Dr. Jan Duffy — village, floor-plan,
+              and lot comps from live MLS, not a valley algorithm. Licensed
+              since 2008 · $127M+ closed.
             </p>
           </div>
 
@@ -122,19 +122,16 @@ export default function HomeValuationPage() {
                   Why Request a Professional Valuation?
                 </h2>
                 <p className="text-slate-300 mb-6">
-                  Online estimators like Zillow's "Zestimate" can be off by 10%
-                  or more—that's $45,000+ on a typical Las Vegas home. Dr. Jan
-                  Duffy provides a comprehensive market analysis using current
-                  MLS data, recent comparable sales, and her expertise licensed
-                  since 2008 · 35 years in Las Vegas. The result? Accurate
-                  pricing that helps you sell faster and for more money.
+                  Online estimators miss Anthem floor-plan and lot premiums. Dr.
+                  Jan prices with live MLS comps by village, elevation, and golf
+                  adjacency — so you list to the buyers already shopping Anthem.
                 </p>
                 <div className="space-y-3">
                   {[
-                    "Accurate pricing based on actual market data",
-                    "Consideration of your home's unique features",
-                    "Current buyer demand analysis",
-                    "Neighborhood-specific insights",
+                    "Anthem village + floor-plan comps",
+                    "Elevation and lot-position adjustments",
+                    "Current Anthem buyer demand",
+                    "HOA dues and gate logistics noted",
                     "No obligation or pressure to sell",
                   ].map((item) => (
                     <div key={item} className="flex items-center">
@@ -148,38 +145,32 @@ export default function HomeValuationPage() {
               {/* Market Stats */}
               <div className="bg-blue-50 rounded-lg p-8">
                 <h3 className="font-bold text-slate-900 mb-4">
-                  Las Vegas Market | January 2026
+                  Anthem CMA Snapshot
                 </h3>
                 <div className="grid grid-cols-2 gap-4">
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-blue-600">
-                      $450K
-                    </div>
+                    <div className="text-2xl font-bold text-blue-600">6</div>
                     <div className="text-sm text-slate-600">
-                      Median Home Price
+                      Anthem Villages
                     </div>
                   </div>
                   <div className="text-center">
                     <div className="text-2xl font-bold text-green-600">
-                      +4.2%
+                      Live
                     </div>
                     <div className="text-sm text-slate-600">
-                      YoY Appreciation
+                      Floor-Plan Comps
                     </div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-blue-600">
-                      28 Days
-                    </div>
+                    <div className="text-2xl font-bold text-blue-600">Gate</div>
                     <div className="text-sm text-slate-600">
-                      Avg. Days on Market
+                      Showing Logistics
                     </div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-blue-600">
-                      2.1 Mo
-                    </div>
-                    <div className="text-sm text-slate-600">Inventory</div>
+                    <div className="text-2xl font-bold text-blue-600">Free</div>
+                    <div className="text-sm text-slate-600">Anthem CMA</div>
                   </div>
                 </div>
               </div>
@@ -305,18 +296,18 @@ export default function HomeValuationPage() {
           {/* Factors Affecting Value */}
           <section className="max-w-5xl mx-auto mb-16 bg-slate-50 rounded-2xl p-8 md:p-12">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Key Factors That Affect Your Las Vegas Home's Value
+              Key Factors That Affect Your Anthem Home&apos;s Value
             </h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               <div className="bg-white rounded-lg p-6 shadow-sm">
                 <MapPin className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">
-                  Location & Neighborhood
+                  Village & Street
                 </h3>
                 <p className="text-slate-600 text-sm">
-                  Summerlin commands 20-40% premiums over comparable homes in
-                  other areas. School zones, HOA quality, and proximity to
-                  amenities significantly impact value.
+                  Sun City Anthem, Solera, Country Club, Highlands, Coventry,
+                  and Madeira Canyon price differently — village first, then
+                  street and elevation.
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 shadow-sm">
@@ -345,9 +336,9 @@ export default function HomeValuationPage() {
                   Market Conditions
                 </h3>
                 <p className="text-slate-600 text-sm">
-                  Interest rates, inventory levels, and seasonal demand
-                  fluctuate. January 2026 shows 2.1 months inventory—still a
-                  seller's market but more balanced than 2021-2022.
+                  Anthem inventory and DOM swing by village and floor plan. Call
+                  for live comps — valley-wide inventory headlines do not price
+                  your street.
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 shadow-sm">
@@ -376,63 +367,63 @@ export default function HomeValuationPage() {
           {/* Neighborhood Values */}
           <section className="max-w-5xl mx-auto mb-16">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Las Vegas Neighborhood Home Values | January 2026
+              Anthem Village Pricing Guide
             </h2>
             <div className="overflow-x-auto">
               <table className="w-full bg-white border border-slate-200 rounded-lg">
                 <thead className="bg-slate-50">
                   <tr>
                     <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">
-                      Neighborhood
+                      Anthem Village
                     </th>
                     <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">
-                      Median Price
+                      Pricing
                     </th>
                     <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">
-                      YoY Change
+                      Focus
                     </th>
                     <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">
-                      Avg $/SqFt
+                      Comps
                     </th>
                   </tr>
                 </thead>
                 <tbody>
                   {[
                     {
-                      area: "Summerlin",
-                      price: "$625,000",
-                      change: "+6.8%",
-                      sqft: "$285",
+                      area: "Sun City Anthem",
+                      price: "Call comps",
+                      change: "55+ floor plans",
+                      sqft: "Live MLS",
                     },
                     {
-                      area: "Henderson",
-                      price: "$485,000",
-                      change: "+5.1%",
-                      sqft: "$245",
+                      area: "Solera at Anthem",
+                      price: "Call comps",
+                      change: "Guard-gated 55+",
+                      sqft: "Live MLS",
                     },
                     {
-                      area: "Green Valley",
-                      price: "$520,000",
-                      change: "+4.5%",
-                      sqft: "$255",
+                      area: "Anthem Country Club",
+                      price: "Luxury",
+                      change: "Gate + dues",
+                      sqft: "Live MLS",
                     },
                     {
-                      area: "Southern Highlands",
-                      price: "$750,000",
-                      change: "+5.5%",
-                      sqft: "$295",
+                      area: "Anthem Highlands",
+                      price: "Call comps",
+                      change: "Foothill views",
+                      sqft: "Live MLS",
                     },
                     {
-                      area: "North Las Vegas",
-                      price: "$385,000",
-                      change: "+3.2%",
-                      sqft: "$210",
+                      area: "Anthem Coventry",
+                      price: "Call comps",
+                      change: "Foothill SFR",
+                      sqft: "Live MLS",
                     },
                     {
-                      area: "Centennial Hills",
-                      price: "$495,000",
-                      change: "+4.8%",
-                      sqft: "$240",
+                      area: "Madeira Canyon",
+                      price: "Call comps",
+                      change: "Trail-adjacent",
+                      sqft: "Live MLS",
                     },
                   ].map((row, index) => (
                     <tr
@@ -443,7 +434,7 @@ export default function HomeValuationPage() {
                         {row.area}
                       </td>
                       <td className="px-6 py-4 text-slate-700">{row.price}</td>
-                      <td className="px-6 py-4 text-green-600 font-medium">
+                      <td className="px-6 py-4 text-slate-700 font-medium">
                         {row.change}
                       </td>
                       <td className="px-6 py-4 text-slate-700">{row.sqft}</td>
@@ -453,8 +444,8 @@ export default function HomeValuationPage() {
               </table>
             </div>
             <p className="text-center text-slate-500 text-sm mt-4">
-              Values represent single-family homes. Your specific home may vary
-              based on features and condition.
+              Call for live floor-plan comps — Anthem pricing moves by village,
+              elevation, and lot position, not a frozen median.
             </p>
           </section>
 
@@ -539,24 +530,24 @@ export default function HomeValuationPage() {
             <div className="space-y-4">
               {[
                 {
-                  q: "How accurate are online home value estimates like Zillow's Zestimate?",
-                  a: "Online estimates like Zillow's Zestimate can be off by 5-15% or more, especially in markets like Las Vegas where home features vary significantly. They cannot account for upgrades, condition, views, or lot characteristics. A professional CMA from a local expert provides far more accurate pricing.",
+                  q: "How accurate are online estimates for Anthem homes?",
+                  a: "Online AVMs often miss Anthem village, floor-plan, elevation, and golf-adjacency premiums. A professional Anthem CMA from Dr. Jan uses live MLS comps for the street you own.",
                 },
                 {
-                  q: "What factors affect my Las Vegas home's value?",
-                  a: "Key factors include location (neighborhood, school zone, proximity to amenities), square footage, lot size, number of bedrooms and bathrooms, age of the home, upgrades (kitchen, bathrooms, flooring), pool, views, HOA fees, and current market conditions. In Las Vegas, features like solar panels, energy efficiency, and covered patios also significantly impact value.",
+                  q: "What factors affect my Anthem home's value?",
+                  a: "Village, floor plan, elevation, lot position, golf adjacency, upgrades, pool, views, HOA dues, and current Anthem buyer demand. Valley-wide medians are the wrong tool.",
                 },
                 {
-                  q: "How long does a home valuation take?",
-                  a: "Dr. Jan Duffy typically provides a comprehensive market analysis within 24-48 hours of receiving your property information. The analysis includes recent comparable sales, current competition, and a recommended price range.",
+                  q: "How long does an Anthem CMA take?",
+                  a: "Typically 24–48 hours after Dr. Jan receives your property details — recent comps, active competition, and a recommended price range.",
                 },
                 {
                   q: "Is a home valuation the same as an appraisal?",
-                  a: "No. A home valuation or CMA (Comparative Market Analysis) is a real estate agent's estimate based on market data. An appraisal is a formal valuation by a licensed appraiser, typically required by lenders. CMAs are free and useful for listing decisions; appraisals cost $400-600 and are required for financing.",
+                  a: "No. A CMA is a market analysis for listing strategy. An appraisal is a formal lender valuation by a licensed appraiser. CMAs are free; appraisals usually cost $400–600.",
                 },
                 {
-                  q: "Do I need to have my home ready to show for a valuation?",
-                  a: "Not necessarily. Dr. Jan can provide an initial valuation based on property records, MLS data, and information you provide. However, a brief walk-through helps identify features and upgrades that add value. There's no need to stage or prepare extensively.",
+                  q: "Do I need to have my Anthem home ready to show for a CMA?",
+                  a: "Not necessarily. Dr. Jan can start from property records and MLS data. A brief walk-through helps capture upgrades and lot position — no need to stage extensively.",
                 },
               ].map((faq, index) => (
                 <div
@@ -573,11 +564,11 @@ export default function HomeValuationPage() {
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Ready to Know What Your Home Is Worth?
+              Ready for a Free Anthem CMA?
             </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Get a free, no-obligation home valuation from Dr. Jan Duffy.
-              Accurate pricing. Expert guidance. Zero pressure.
+              Village, floor-plan, and lot comps from Dr. Jan Duffy. Accurate
+              Anthem pricing. Zero pressure.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a

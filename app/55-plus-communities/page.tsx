@@ -33,50 +33,50 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "What are the age requirements for 55+ communities in Las Vegas?",
+      name: "What are the age requirements for Anthem 55+ communities?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Per the Housing for Older Persons Act (HOPA), at least 80% of occupied units must have one resident 55 or older. The remaining 20% can be younger, but some communities require all residents to be 55+. Spouses can be younger in most communities.",
+        text: "Sun City Anthem typically requires at least one resident 55+ (HOPA 80% standard). Solera at Anthem is stricter — all residents 55+. Policies can change; Dr. Jan confirms the current occupancy rule for the village before you tour or offer.",
       },
     },
     {
       "@type": "Question",
-      name: "Can I buy in a 55+ community if I'm under 55?",
+      name: "Should I choose Sun City Anthem or Solera at Anthem?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Generally no, but there are exceptions. You may purchase if you'll be 55 by close of escrow, or as an investor who will rent to 55+ tenants. Some communities allow residents 45-54 in limited circumstances. A BHHS agent can explain each community's specific rules.",
+        text: "Sun City Anthem is Del Webb resort scale (7,000+ homes) with more clubs and golf adjacency options. Solera is a smaller guard-gated 55+ alternative with its own dues and inventory rhythm. Dr. Jan runs side-by-side tours so you compare floor plans, dues, and lifestyle before you offer.",
       },
     },
     {
       "@type": "Question",
-      name: "What do HOA fees cover in 55+ communities?",
+      name: "What do HOA fees cover in Anthem 55+ communities?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "HOA fees in Las Vegas 55+ communities typically cover access to clubhouses, pools, fitness centers, golf courses, organized activities, landscaping, and exterior maintenance. Fees range from $150-$500/month depending on amenities. Some communities have separate golf memberships.",
+        text: "Anthem 55+ dues typically cover clubhouse access, pools, fitness, activities, landscaping, and exterior maintenance depending on the community. Golf memberships are often separate. Ask for live dues by village — Solera and Sun City Anthem are not interchangeable.",
       },
     },
     {
       "@type": "Question",
-      name: "Are 55+ communities a good investment?",
+      name: "Can I buy in an Anthem 55+ community if I'm under 55?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, Las Vegas 55+ communities have shown strong appreciation due to limited supply and growing demand from retiring Baby Boomers. Sun City Summerlin homes have appreciated 40%+ over 5 years. The lifestyle amenities also make properties easier to sell.",
+        text: "Usually no for occupancy. Exceptions can include becoming 55 by close of escrow, or investor purchases that will be occupied by 55+ residents — subject to each community's rules. Solera's all-residents-55+ rule is stricter than Sun City Anthem. Dr. Jan confirms eligibility before you write.",
       },
     },
     {
       "@type": "Question",
-      name: "Can grandchildren visit or stay in 55+ communities?",
+      name: "Can grandchildren visit or stay in Anthem 55+ communities?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, most communities allow guests of any age to visit and stay temporarily (typically 30-90 days per year). However, children cannot be permanent residents. Each community has specific guest policies that Dr. Jan Duffy can explain.",
+        text: "Most Anthem 55+ communities allow guests of any age for temporary stays (often 30–90 days per year). Children cannot be permanent residents. Dr. Jan reviews the guest policy for the specific village you are considering.",
       },
     },
     {
       "@type": "Question",
-      name: "Why do California residents move to Las Vegas 55+ communities?",
+      name: "Why do California retirees move into Anthem 55+?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "California retirees choose Las Vegas for no state income tax, lower property prices (often 50-60% less than California), lower cost of living, warm weather, world-class healthcare, and the ability to get more home and amenities for their money. Many can sell their California home and buy in Las Vegas with cash to spare.",
+        text: "Nevada has no state income tax, and Anthem 55+ pricing often stretches California equity further than coastal metros. Many relocators compare Sun City Anthem and Solera remotely first, then fly in for private tours with Dr. Jan.",
       },
     },
   ],
@@ -105,61 +105,79 @@ const localBusinessSchema = {
 
 const communities = [
   {
+    name: "Sun City Anthem",
+    slug: "sun-city-anthem",
+    location: "Anthem Henderson",
+    ageRequirement: "55+ (at least one resident)",
+    hoaFees: "Call for live dues",
+    priceRange: "Call for live comps",
+    homes: "7,000+ homes",
+    amenities: ["2 golf courses", "64K sf clubhouse", "80+ clubs", "Pools"],
+    highlights: [
+      "Anthem master-plan 55+ resort scale",
+      "Floor-plan comps drive pricing",
+      "McCullough foothill views",
+      "Dual-path compare with Solera",
+    ],
+    description:
+      "Del Webb resort scale inside Anthem — start here for club density, golf adjacency, and Anthem floor-plan inventory.",
+    color: "green",
+  },
+  {
+    name: "Solera at Anthem",
+    slug: "solera-anthem",
+    location: "Anthem Henderson",
+    ageRequirement: "55+ (all residents)",
+    hoaFees: "Call for live dues",
+    priceRange: "Call for live comps",
+    homes: "1,200+ homes",
+    amenities: ["Guard-gated", "Clubhouse", "Fitness", "Tennis"],
+    highlights: [
+      "Guard-gated Anthem 55+",
+      "Smaller community scale",
+      "Own dues and inventory rhythm",
+      "Side-by-side tours vs SCA",
+    ],
+    description:
+      "Smaller guard-gated 55+ alternative inside Anthem — compare dues, amenities, and floor plans against Sun City Anthem.",
+    color: "teal",
+  },
+  {
     name: "Sun City Summerlin",
     slug: "sun-city-summerlin",
-    location: "Summerlin, Las Vegas",
+    location: "Summerlin (compare)",
     ageRequirement: "55+ (at least one resident)",
     hoaFees: "$155-$195/month",
     priceRange: "$320,000 - $850,000",
     homes: "7,700+ homes",
     amenities: ["3 golf courses", "4 rec centers", "100+ clubs", "Pools"],
     highlights: [
-      "Nevada's largest 55+ community",
+      "Valley compare set — not Anthem",
       "3 championship golf courses",
       "4 recreation centers with pools",
-      "100+ clubs and activities",
-      "Mountain View Hospital nearby",
+      "Use only after Anthem dual-path",
     ],
     description:
-      "Nevada's largest 55+ community with unparalleled amenities against the backdrop of the Spring Mountains.",
+      "Large Summerlin 55+ option used as a compare set after you map Sun City Anthem vs Solera.",
     color: "amber",
-  },
-  {
-    name: "Sun City Anthem",
-    slug: "sun-city-anthem",
-    location: "Henderson",
-    ageRequirement: "55+ (at least one resident)",
-    hoaFees: "$180-$230/month",
-    priceRange: "$350,000 - $1,200,000",
-    homes: "7,100+ homes",
-    amenities: ["2 golf courses", "64K sf clubhouse", "80+ clubs", "Pools"],
-    highlights: [
-      "Henderson's premier 55+ community",
-      "2 championship golf courses",
-      "Stunning mountain views",
-      "Henderson location with public crime data online",
-    ],
-    description:
-      "Henderson's premier 55+ community with stunning mountain views and championship golf.",
-    color: "green",
   },
   {
     name: "Sun City Aliante",
     slug: "sun-city-aliante",
-    location: "North Las Vegas",
+    location: "North Las Vegas (compare)",
     ageRequirement: "55+ (at least one resident)",
     hoaFees: "$140-$175/month",
     priceRange: "$280,000 - $550,000",
     homes: "2,800+ homes",
     amenities: ["Golf course", "Fitness center", "Pools", "Tennis"],
     highlights: [
-      "Most affordable Sun City option",
+      "Value Sun City compare option",
       "18-hole championship golf course",
-      "Brand new Aliante Casino nearby",
+      "Aliante Casino nearby",
       "Easy freeway access",
     ],
     description:
-      "The most affordable Sun City in Las Vegas with full amenities and great value.",
+      "More affordable Sun City compare inventory when Anthem pricing stretches the budget.",
     color: "blue",
   },
   {
@@ -174,55 +192,36 @@ const communities = [
     highlights: [
       "Lakefront and mountain views",
       "Resort-style amenities",
-      "Newest construction (2016+)",
+      "Newer construction (2016+)",
       "Del Webb lifestyle programming",
     ],
     description:
-      "The newest Del Webb community combines modern construction with stunning Lake Las Vegas setting.",
+      "Henderson Del Webb compare path with lake setting — after Anthem dual-path matching.",
     color: "blue",
   },
   {
     name: "Heritage at Stonebridge",
     slug: "heritage-stonebridge",
-    location: "Summerlin",
+    location: "Summerlin (compare)",
     ageRequirement: "55+ (at least one resident)",
     hoaFees: "$175-$220/month",
     priceRange: "$400,000 - $750,000",
     homes: "1,100+ homes",
     amenities: ["Clubhouse", "Pool & spa", "Fitness", "Social clubs"],
     highlights: [
-      "Premium Summerlin location",
-      "Guard-gated security",
-      "Intimate community feel",
+      "Boutique Summerlin 55+",
+      "Guard-gated",
+      "Intimate community size",
       "Near Downtown Summerlin",
     ],
     description:
-      "A boutique 55+ community offering guard-gated privacy in the heart of Summerlin.",
+      "Boutique Summerlin 55+ compare option for buyers who want guard-gated scale smaller than SCA.",
     color: "purple",
-  },
-  {
-    name: "Solera at Anthem",
-    slug: "solera-anthem",
-    location: "Henderson",
-    ageRequirement: "55+ (all residents)",
-    hoaFees: "$170-$210/month",
-    priceRange: "$380,000 - $650,000",
-    homes: "1,200+ homes",
-    amenities: ["Guard-gated", "Clubhouse", "Fitness", "Tennis"],
-    highlights: [
-      "Guard-gated security",
-      "More intimate community size",
-      "Lower HOA than larger communities",
-      "Henderson location",
-    ],
-    description:
-      "A more intimate alternative to larger 55+ communities with guard-gated security.",
-    color: "teal",
   },
   {
     name: "Trilogy at Summerlin",
     slug: "trilogy-summerlin",
-    location: "Summerlin",
+    location: "Summerlin (compare)",
     ageRequirement: "55+ (at least one resident)",
     hoaFees: "$250-$350/month",
     priceRange: "$500,000 - $1,100,000",
@@ -230,31 +229,31 @@ const communities = [
     amenities: ["Farm-to-table dining", "Spa", "Fitness", "Resort pool"],
     highlights: [
       "Luxury resort-style living",
-      "On-site farm-to-table restaurant",
-      "Spa and wellness center",
-      "Contemporary home designs",
+      "On-site dining",
+      "Spa and wellness",
+      "Contemporary designs",
     ],
     description:
-      "Luxury resort-style 55+ living with upscale amenities and contemporary designs.",
+      "Luxury Summerlin 55+ compare set for buyers weighing resort amenities against Anthem Country Club / SCA.",
     color: "rose",
   },
   {
     name: "Siena",
     slug: null, // No dedicated page yet
-    location: "Summerlin",
+    location: "Summerlin (compare)",
     ageRequirement: "55+ (at least one resident)",
     hoaFees: "$140-$180/month",
     priceRange: "$280,000 - $550,000",
     homes: "2,300+ homes",
     amenities: ["Golf course", "Pools", "Fitness", "Social clubs"],
     highlights: [
-      "Most affordable Summerlin 55+ option",
+      "Value Summerlin 55+ compare",
       "18-hole golf course",
-      "Community (1990s)",
-      "Strong sense of community",
+      "1990s community",
+      "Use after Anthem dual-path",
     ],
     description:
-      "Siena offers the Summerlin lifestyle at more accessible price points.",
+      "Accessible Summerlin 55+ pricing as a compare set — not a substitute for Anthem village matching.",
     color: "slate",
   },
 ];
@@ -336,12 +335,13 @@ export default function FiftyFiveCommunitiesPage() {
               Active Adult Living Specialist
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
-              Find Your Perfect 55+ Community in Las Vegas
+              Anthem 55+ Dual-Path: Sun City Anthem vs Solera
             </h1>
             <p className="text-xl md:text-2xl text-slate-600 mb-8">
-              Sun City, Del Webb, Heritage at Stonebridge & more—
+              Start with Anthem Henderson&apos;s two 55+ villages, then compare
+              nearby Del Webb options —
               <br className="hidden md:block" />
-              <strong>Dr. Duffy specializes in active adult living</strong>
+              <strong>Dr. Jan maps floor plans, dues, and private tours</strong>
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
@@ -366,32 +366,32 @@ export default function FiftyFiveCommunitiesPage() {
           {/* Quick Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Las Vegas 55+ Market Overview | January 2026
+              Anthem 55+ Dual-Path Snapshot
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-amber-400 mb-1">
-                  25,000+
+                  7,000+
                 </div>
                 <div className="text-slate-300 text-sm">
-                  55+ Homes Available
+                  Sun City Anthem Homes
                 </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">
-                  $280K-$1.2M
+                  Solera
                 </div>
-                <div className="text-slate-300 text-sm">Price Range</div>
+                <div className="text-slate-300 text-sm">Guard-Gated 55+</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">$140-$350</div>
-                <div className="text-slate-300 text-sm">Monthly HOA Range</div>
+                <div className="text-3xl font-bold mb-1">Live</div>
+                <div className="text-slate-300 text-sm">Floor-Plan Comps</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">
-                  +5.8%
+                  Dual
                 </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-slate-300 text-sm">Path Tours</div>
               </div>
             </div>
           </section>
@@ -512,10 +512,11 @@ export default function FiftyFiveCommunitiesPage() {
           {/* Communities Grid */}
           <section id="communities" className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              Las Vegas 55+ Communities
+              Anthem 55+ First — Then Valley Compare
             </h2>
             <p className="text-lg text-slate-600 text-center mb-8">
-              Click "View Homes" to explore each community in detail
+              Start with Sun City Anthem and Solera. Other Del Webb / Summerlin
+              communities stay as compare sets.
             </p>
             <div className="grid md:grid-cols-2 gap-8">
               {communities.map((community) => (
@@ -699,71 +700,43 @@ export default function FiftyFiveCommunitiesPage() {
               55+ Community Buying FAQs
             </h2>
             <div className="space-y-6">
-              <div className="bg-white border border-slate-200 rounded-lg p-6">
-                <h3 className="font-bold text-slate-900 mb-2 flex items-center">
-                  <HelpCircle className="h-5 w-5 text-blue-600 mr-2" />
-                  What are the age requirements for 55+ communities in Las
-                  Vegas?
-                </h3>
-                <p className="text-slate-600">
-                  Per the Housing for Older Persons Act (HOPA), at least 80% of
-                  occupied units must have one resident 55 or older. The
-                  remaining 20% can be younger, but some communities require all
-                  residents to be 55+. Spouses can be younger in most
-                  communities.
-                </p>
-              </div>
-              <div className="bg-white border border-slate-200 rounded-lg p-6">
-                <h3 className="font-bold text-slate-900 mb-2 flex items-center">
-                  <HelpCircle className="h-5 w-5 text-blue-600 mr-2" />
-                  Can I buy in a 55+ community if I'm under 55?
-                </h3>
-                <p className="text-slate-600">
-                  Generally no, but there are exceptions. You may purchase if
-                  you'll be 55 by close of escrow, or as an investor who will
-                  rent to 55+ tenants. Some communities allow residents 45-54 in
-                  limited circumstances. Dr. Jan can explain each community's
-                  specific rules.
-                </p>
-              </div>
-              <div className="bg-white border border-slate-200 rounded-lg p-6">
-                <h3 className="font-bold text-slate-900 mb-2 flex items-center">
-                  <HelpCircle className="h-5 w-5 text-blue-600 mr-2" />
-                  What do HOA fees cover in 55+ communities?
-                </h3>
-                <p className="text-slate-600">
-                  HOA fees typically cover access to clubhouses, pools, fitness
-                  centers, golf courses, organized activities, landscaping, and
-                  exterior maintenance. Fees range from $140-$350/month
-                  depending on amenities. Some communities have separate golf
-                  memberships.
-                </p>
-              </div>
-              <div className="bg-white border border-slate-200 rounded-lg p-6">
-                <h3 className="font-bold text-slate-900 mb-2 flex items-center">
-                  <HelpCircle className="h-5 w-5 text-blue-600 mr-2" />
-                  Why do California residents choose Las Vegas 55+ communities?
-                </h3>
-                <p className="text-slate-600">
-                  California retirees love Las Vegas for no state income tax,
-                  lower property prices (50-60% less), lower cost of living,
-                  warm weather, world-class healthcare, and the ability to get
-                  more home and amenities for their money. Many sell their
-                  California home and buy in Las Vegas with cash to spare.
-                </p>
-              </div>
-              <div className="bg-white border border-slate-200 rounded-lg p-6">
-                <h3 className="font-bold text-slate-900 mb-2 flex items-center">
-                  <HelpCircle className="h-5 w-5 text-blue-600 mr-2" />
-                  Can grandchildren visit or stay in 55+ communities?
-                </h3>
-                <p className="text-slate-600">
-                  Yes, most communities allow guests of any age to visit and
-                  stay temporarily (typically 30-90 days per year). However,
-                  children cannot be permanent residents. Each community has
-                  specific guest policies that Dr. Jan Duffy can explain.
-                </p>
-              </div>
+              {[
+                {
+                  q: "What are the age requirements for Anthem 55+ communities?",
+                  a: "Sun City Anthem typically requires at least one resident 55+ (HOPA 80% standard). Solera at Anthem is stricter — all residents 55+. Policies can change; Dr. Jan confirms the current occupancy rule for the village before you tour or offer.",
+                },
+                {
+                  q: "Should I choose Sun City Anthem or Solera at Anthem?",
+                  a: "Sun City Anthem is Del Webb resort scale (7,000+ homes) with more clubs and golf adjacency options. Solera is a smaller guard-gated 55+ alternative with its own dues and inventory rhythm. Dr. Jan runs side-by-side tours so you compare floor plans, dues, and lifestyle before you offer.",
+                },
+                {
+                  q: "What do HOA fees cover in Anthem 55+ communities?",
+                  a: "Anthem 55+ dues typically cover clubhouse access, pools, fitness, activities, landscaping, and exterior maintenance depending on the community. Golf memberships are often separate. Ask for live dues by village — Solera and Sun City Anthem are not interchangeable.",
+                },
+                {
+                  q: "Can I buy in an Anthem 55+ community if I'm under 55?",
+                  a: "Usually no for occupancy. Exceptions can include becoming 55 by close of escrow, or investor purchases occupied by 55+ residents — subject to each community's rules. Solera's all-residents-55+ rule is stricter than Sun City Anthem. Dr. Jan confirms eligibility before you write.",
+                },
+                {
+                  q: "Can grandchildren visit or stay in Anthem 55+ communities?",
+                  a: "Most Anthem 55+ communities allow guests of any age for temporary stays (often 30–90 days per year). Children cannot be permanent residents. Dr. Jan reviews the guest policy for the specific village you are considering.",
+                },
+                {
+                  q: "Why do California retirees move into Anthem 55+?",
+                  a: "Nevada has no state income tax, and Anthem 55+ pricing often stretches California equity further than coastal metros. Many relocators compare Sun City Anthem and Solera remotely first, then fly in for private dual-path tours with Dr. Jan.",
+                },
+              ].map((faq) => (
+                <div
+                  key={faq.q}
+                  className="bg-white border border-slate-200 rounded-lg p-6"
+                >
+                  <h3 className="font-bold text-slate-900 mb-2 flex items-center">
+                    <HelpCircle className="h-5 w-5 text-blue-600 mr-2" />
+                    {faq.q}
+                  </h3>
+                  <p className="text-slate-600">{faq.a}</p>
+                </div>
+              ))}
             </div>
           </section>
 
@@ -811,9 +784,9 @@ export default function FiftyFiveCommunitiesPage() {
                     Trusted Guidance
                   </h3>
                   <p className="text-slate-600 text-sm">
-                    Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas,
-                    brings trust and integrity—values that matter when making
-                    one of life's biggest decisions.
+                    Licensed since 2008 with Anthem village expertise — floor
+                    plans, dues, and gate logistics that valley-generic agents
+                    miss.
                   </p>
                 </div>
               </div>
@@ -841,9 +814,8 @@ export default function FiftyFiveCommunitiesPage() {
               Let's Find Your Ideal Lifestyle Match
             </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Ready to explore active adult living in Las Vegas? Contact Dr. Jan
-              Duffy for a free consultation and personalized community
-              recommendations.
+              Ready to compare Sun City Anthem and Solera side by side? Call Dr.
+              Jan Duffy for a free Anthem 55+ dual-path consult.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
               <a

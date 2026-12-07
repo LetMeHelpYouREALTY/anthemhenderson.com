@@ -30,15 +30,15 @@ const faqSchema = {
       name: "How much can I save moving from California to Nevada?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Nevada has zero state income tax, saving Californians 9.3%-13.3% depending on income bracket. Combined with 40-60% lower home prices, a family earning $200K buying a $600K home could save $150K+ over 5 years compared to staying in California.",
+        text: "Nevada has zero state income tax versus California brackets up to 13.3%. Combined with Anthem Henderson pricing that often stretches CA equity further than coastal metros, relocators commonly keep more cash after buying. Exact buy-power depends on village and floor plan — get a live Anthem budget map.",
       },
     },
     {
       "@type": "Question",
-      name: "What neighborhoods do California relocators prefer in Las Vegas?",
+      name: "Which Anthem villages should California relocators compare first?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "California buyers typically gravitate toward Summerlin (similar to Irvine/coastal communities), Henderson (master-planned suburbs similar to San Diego's), and The Ridges (comparable to Newport Coast luxury). These areas offer the quality and amenities California buyers expect.",
+        text: "Start with Sun City Anthem and Solera for 55+ paths, Anthem Country Club for guard-gated golf estates, and Highlands / Coventry / Madeira Canyon for foothill single-family. Dr. Jan maps square footage, dues, commute times, and live comps before you fly in.",
       },
     },
     {
@@ -46,23 +46,23 @@ const faqSchema = {
       name: "How long does it take to establish Nevada residency?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Nevada residency can be established immediately upon moving. To benefit from no state income tax, you should update your driver's license, register your vehicles, and register to vote in Nevada. Most people complete this within 30 days of their move.",
+        text: "Nevada residency can be established upon moving. To benefit from no state income tax, update your driver's license, register vehicles, and register to vote in Nevada. Most people complete this within 30 days.",
       },
     },
     {
       "@type": "Question",
-      name: "What does my California home equity buy in Las Vegas?",
+      name: "What does my California home equity buy in Anthem?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A typical $1.2M California home translates to $500K-$700K in Las Vegas with similar or better features. Many California sellers can buy a larger Las Vegas home AND pocket significant equity for retirement or investment.",
+        text: "CA sale proceeds often stretch further inside Anthem villages than in coastal California. Exact outcomes depend on Sun City Anthem, Solera, Country Club, or foothill inventory — call for a live equity-to-village map, not a valley median.",
       },
     },
     {
       "@type": "Question",
-      name: "Are there direct flights from Las Vegas to California?",
+      name: "Can I tour Anthem before I move from California?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, Las Vegas has extensive flight options to California. Southwest, United, and other carriers offer dozens of daily flights to LAX, SFO, SAN, and other California airports. Flight times are typically 1-1.5 hours.",
+        text: "Yes. Dr. Jan coordinates remote village matching, video walkthroughs, and private gate showings so you compare Anthem options before you fly in. LAS has frequent short flights to major California airports.",
       },
     },
   ],
@@ -119,15 +119,16 @@ export default function CaliforniaRelocatorPage() {
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-flex items-center bg-amber-100 text-amber-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
               <Sun className="h-4 w-4 mr-2" />
-              37% of Las Vegas Buyers Are From California
+              California → Anthem Henderson
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               Relocating from California?
               <br />
-              <span className="text-blue-600">Welcome Home to Las Vegas</span>
+              <span className="text-blue-600">Land Inside Anthem First</span>
             </h1>
             <p className="text-xl md:text-2xl text-slate-600 mb-8">
-              Zero state income tax. 40-60% lower home prices. Same sunshine.
+              Zero state income tax. Anthem village matching. Remote tours
+              before you fly.
             </p>
             <a
               href="tel:+17025000453"
@@ -181,7 +182,7 @@ export default function CaliforniaRelocatorPage() {
           {/* What Your CA Equity Buys */}
           <section className="mb-16 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              What Your California Equity Buys in Las Vegas
+              What Your California Equity Buys in Anthem
             </h2>
             <div className="grid md:grid-cols-2 gap-8">
               <div className="bg-red-50 border border-red-200 rounded-xl p-6">
@@ -194,7 +195,7 @@ export default function CaliforniaRelocatorPage() {
                 <ul className="space-y-3 text-red-800">
                   <li className="flex items-start">
                     <span className="font-bold mr-2">$1.2M:</span>
-                    <span>3BR/2BA 1,800 sq ft in decent suburb</span>
+                    <span>3BR/2BA ~1,800 sq ft coastal suburb</span>
                   </li>
                   <li className="flex items-start">
                     <span className="font-bold mr-2">$800K:</span>
@@ -202,7 +203,7 @@ export default function CaliforniaRelocatorPage() {
                   </li>
                   <li className="flex items-start">
                     <span className="font-bold mr-2">$600K:</span>
-                    <span>Fixer-upper or long commute</span>
+                    <span>Fixer or long commute</span>
                   </li>
                 </ul>
               </div>
@@ -210,142 +211,143 @@ export default function CaliforniaRelocatorPage() {
                 <div className="flex items-center mb-4">
                   <MapPin className="h-6 w-6 text-green-600 mr-2" />
                   <h3 className="font-bold text-lg text-green-900">
-                    In Las Vegas
+                    In Anthem Henderson
                   </h3>
                 </div>
                 <ul className="space-y-3 text-green-800">
                   <li className="flex items-start">
-                    <span className="font-bold mr-2">$700K:</span>
-                    <span>4BR/3BA 3,000 sq ft in Summerlin + $500K pocket</span>
+                    <span className="font-bold mr-2">Live comps:</span>
+                    <span>Sun City Anthem floor plans + cash left over</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="font-bold mr-2">$550K:</span>
-                    <span>Beautiful 4BR in Henderson + cash left over</span>
+                    <span className="font-bold mr-2">Live comps:</span>
+                    <span>Solera guard-gated 55+ dual-path option</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="font-bold mr-2">$450K:</span>
-                    <span>Brand new construction, turnkey ready</span>
+                    <span className="font-bold mr-2">Live comps:</span>
+                    <span>Country Club / Highlands estate paths</span>
                   </li>
                 </ul>
               </div>
             </div>
+            <p className="text-center text-slate-600 mt-6">
+              Call (702) 500-0453 for a live CA-equity → Anthem village map —
+              not a frozen Summerlin median.
+            </p>
           </section>
 
-          {/* Top Neighborhoods for CA Relocators */}
+          {/* Top Anthem villages for CA Relocators */}
           <section className="mb-16 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Top 3 Neighborhoods for California Relocators
+              Anthem Villages California Relocators Compare First
             </h2>
             <div className="grid md:grid-cols-3 gap-6">
               <div className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                 <div className="bg-blue-600 text-white p-4">
-                  <h3 className="font-bold text-xl">Summerlin</h3>
-                  <p className="text-blue-100 text-sm">Median: $726K</p>
+                  <h3 className="font-bold text-xl">Sun City Anthem</h3>
+                  <p className="text-blue-100 text-sm">55+ resort scale</p>
                 </div>
                 <div className="p-6">
                   <p className="text-slate-600 mb-4">
-                    "The Irvine of Las Vegas" - Master-planned perfection with
-                    nearby public schools, Downtown Summerlin shopping, and Red
-                    Rock Canyon views.
+                    Del Webb 7,000+ homes inside Anthem — clubs, golf adjacency,
+                    and floor-plan comps that decide offers.
                   </p>
                   <div className="text-sm text-slate-500 mb-4">
-                    <strong>Best for:</strong> Families from Orange County,
-                    coastal CA
+                    <strong>Path:</strong> Active adult / 55+ relocators
                   </div>
                   <ul className="text-sm space-y-1 text-slate-700">
                     <li className="flex items-center">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                      Nearby public schools
+                      Dual-path vs Solera
                     </li>
                     <li className="flex items-center">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                      150+ parks & trails
+                      Live floor-plan comps
                     </li>
                     <li className="flex items-center">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                      Upscale dining & shopping
+                      Remote video tours
                     </li>
                   </ul>
                   <Link
-                    href="/neighborhoods/summerlin"
+                    href="/55-plus-communities/sun-city-anthem"
                     className="block mt-4 text-blue-600 font-semibold hover:text-blue-700"
                   >
-                    Explore Summerlin →
+                    Explore Sun City Anthem →
                   </Link>
                 </div>
               </div>
 
               <div className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                 <div className="bg-green-600 text-white p-4">
-                  <h3 className="font-bold text-xl">Henderson / Inspirada</h3>
-                  <p className="text-green-100 text-sm">Median: $530K</p>
+                  <h3 className="font-bold text-xl">Solera at Anthem</h3>
+                  <p className="text-green-100 text-sm">Guard-gated 55+</p>
                 </div>
                 <div className="p-6">
                   <p className="text-slate-600 mb-4">
-                    Henderson = San Diego suburbs meets tech corridor. Google's
-                    data center, named public schools, and an online police
-                    crime map.
+                    Smaller Anthem 55+ alternative with its own dues and
+                    inventory rhythm — compare side by side with Sun City
+                    Anthem.
                   </p>
                   <div className="text-sm text-slate-500 mb-4">
-                    <strong>Popular with:</strong> Tech commuters, San Diego
-                    relocators
+                    <strong>Path:</strong> 55+ relocators who want a tighter
+                    community scale
                   </div>
                   <ul className="text-sm space-y-1 text-slate-700">
                     <li className="flex items-center">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                      Tech job growth
+                      Gate access tours
                     </li>
                     <li className="flex items-center">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                      Public crime maps online
+                      Live dues clarity
                     </li>
                     <li className="flex items-center">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                      New construction options
+                      Dual-path vs SCA
                     </li>
                   </ul>
                   <Link
-                    href="/neighborhoods/henderson"
+                    href="/55-plus-communities/solera-anthem"
                     className="block mt-4 text-blue-600 font-semibold hover:text-blue-700"
                   >
-                    Explore Henderson →
+                    Explore Solera →
                   </Link>
                 </div>
               </div>
 
               <div className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                 <div className="bg-purple-600 text-white p-4">
-                  <h3 className="font-bold text-xl">The Ridges</h3>
-                  <p className="text-purple-100 text-sm">$1.5M - $10M+</p>
+                  <h3 className="font-bold text-xl">Anthem Country Club</h3>
+                  <p className="text-purple-100 text-sm">Guard-gated estates</p>
                 </div>
                 <div className="p-6">
                   <p className="text-slate-600 mb-4">
-                    Newport Coast quality, Vegas prices. Guard-gated luxury with
-                    Strip views, celebrity neighbors, and custom estates.
+                    24/7 guard-gated golf estates inside Anthem — membership
+                    clarity and lot-position comps before you write.
                   </p>
                   <div className="text-sm text-slate-500 mb-4">
-                    <strong>Best for:</strong> Beverly Hills/Newport Beach
-                    luxury buyers
+                    <strong>Path:</strong> CA luxury equity into Anthem estates
                   </div>
                   <ul className="text-sm space-y-1 text-slate-700">
                     <li className="flex items-center">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                      Guard-gated privacy
+                      Private gate showings
                     </li>
                     <li className="flex items-center">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                      Custom home sites
+                      Membership / dues review
                     </li>
                     <li className="flex items-center">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                      Red Rock Canyon access
+                      Foothill lot premiums
                     </li>
                   </ul>
                   <Link
-                    href="/neighborhoods/the-ridges"
+                    href="/luxury-homes"
                     className="block mt-4 text-blue-600 font-semibold hover:text-blue-700"
                   >
-                    Explore The Ridges →
+                    Explore Anthem Luxury →
                   </Link>
                 </div>
               </div>
@@ -421,23 +423,23 @@ export default function CaliforniaRelocatorPage() {
                   How much can I save moving from California to Nevada?
                 </h3>
                 <p className="text-slate-600">
-                  Nevada has zero state income tax, saving Californians
-                  9.3%-13.3% depending on income bracket. Combined with 40-60%
-                  lower home prices, a family earning $200K buying a $600K home
-                  could save $150K+ over 5 years compared to staying in
-                  California.
+                  Nevada has zero state income tax versus California brackets up
+                  to 13.3%. Combined with Anthem pricing that often stretches CA
+                  equity further than coastal metros, relocators commonly keep
+                  more cash after buying. Exact buy-power depends on village —
+                  get a live Anthem budget map.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What neighborhoods do California relocators prefer?
+                  Which Anthem villages should California relocators compare
+                  first?
                 </h3>
                 <p className="text-slate-600">
-                  California buyers typically gravitate toward Summerlin
-                  (similar to Irvine/coastal communities), Henderson
-                  (master-planned suburbs similar to San Diego's), and The
-                  Ridges (comparable to Newport Coast luxury). These areas offer
-                  the quality and amenities California buyers expect.
+                  Start with Sun City Anthem and Solera for 55+ paths, Anthem
+                  Country Club for guard-gated golf estates, and Highlands /
+                  Coventry / Madeira Canyon for foothill single-family. Dr. Jan
+                  maps square footage, dues, commute times, and live comps.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -445,33 +447,32 @@ export default function CaliforniaRelocatorPage() {
                   How long does it take to establish Nevada residency?
                 </h3>
                 <p className="text-slate-600">
-                  Nevada residency can be established immediately upon moving.
-                  To benefit from no state income tax, update your driver's
-                  license, register your vehicles, and register to vote in
-                  Nevada. Most people complete this within 30 days.
+                  Nevada residency can be established upon moving. Update your
+                  driver&apos;s license, register vehicles, and register to vote
+                  in Nevada. Most people complete this within 30 days.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  Are there direct flights from Las Vegas to California?
+                  Can I tour Anthem before I move from California?
                 </h3>
                 <p className="text-slate-600">
-                  Yes! Las Vegas has extensive flight options to California.
-                  Southwest, United, and other carriers offer dozens of daily
-                  flights to LAX, SFO, SAN, and other California airports.
-                  Flight times are typically 1-1.5 hours.
+                  Yes. Dr. Jan coordinates remote village matching, video
+                  walkthroughs, and private gate showings so you compare Anthem
+                  options before you fly in. LAS has frequent short flights to
+                  major California airports.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What about schools compared to California?
+                  What about commute times from Anthem?
                 </h3>
                 <p className="text-slate-600">
-                  Nevada public schools overall rank lower than California's,
-                  but individual schools in Summerlin and Henderson rate highly.
-                  Many California families choose areas with nearby public
-                  schools or consider private options. Dr. Jan provides
-                  school-specific guidance for every neighborhood.
+                  Anthem sits in the Henderson foothills with typical drive
+                  times into the airport corridor and employment centers that
+                  vary by hour. Dr. Jan maps your actual routes from the village
+                  you are considering — square footage and dues first, then
+                  commute.
                 </p>
               </div>
             </div>
@@ -481,13 +482,11 @@ export default function CaliforniaRelocatorPage() {
           <section className="mb-16 max-w-4xl mx-auto">
             <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
               <blockquote className="text-lg text-slate-700 italic mb-4">
-                "I've helped hundreds of California families make the move to
-                Las Vegas. The most common reaction? 'Why didn't we do this
-                sooner?' Between the tax savings, the space, and the lifestyle,
-                most clients can't believe what their California equity buys
-                here. As a REALTOR®, I coordinate with our California offices
-                to make the transition seamless—you don't have to figure this
-                out alone."
+                "California relocators who land inside Anthem first — Sun City
+                Anthem, Solera, or Country Club — make cleaner decisions than
+                shopping the whole valley. We match village and floor plan
+                before you fly, so your first trip is private tours, not
+                guessing."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 — Dr. Jan Duffy, REALTOR®
@@ -498,12 +497,11 @@ export default function CaliforniaRelocatorPage() {
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Ready to Start Your Tax-Free Life?
+              Ready to Map CA Equity into Anthem?
             </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Get a personalized relocation consultation with Dr. Jan Duffy.
-              She'll show you exactly what your California equity buys in Las
-              Vegas and help you find the perfect neighborhood.
+              Get a free Anthem village-matching consult with Dr. Jan Duffy —
+              remote tours, live comps, and a clear path before you fly.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
