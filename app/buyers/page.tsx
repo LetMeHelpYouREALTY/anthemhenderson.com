@@ -20,6 +20,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 import { gbpRealEstateAgentNode } from "@/lib/gbp-nap";
+import { siteConfig } from "@/lib/site-config";
 
 export const metadata = createPageMetadata("/buyers");
 
@@ -120,6 +121,9 @@ export default function BuyersPage() {
             <div className="inline-block bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
               Dr. Jan Duffy, REALTOR®
             </div>
+            <p className="mt-0 mb-4 text-sm font-semibold text-slate-500">
+              {siteConfig.fullName}
+            </p>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               Buy Inside Anthem Henderson With Village-Level Expertise
             </h1>

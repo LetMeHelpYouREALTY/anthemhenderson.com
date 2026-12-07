@@ -14,7 +14,7 @@ import AnthemFaqAccordion from "@/components/sections/AnthemFaqAccordion";
 import OpenChatButton from "@/components/chat/OpenChatButton";
 import { getFaqsForDomain } from "@/lib/faq-config";
 import { createPageMetadata } from "@/lib/page-seo";
-import { officeInfo } from "@/lib/site-config";
+import { officeInfo, siteConfig } from "@/lib/site-config";
 
 export const metadata = createPageMetadata("/");
 
@@ -83,11 +83,46 @@ const anthemServices = [
   },
 ];
 
+const exploreAnthemLinks = [
+  { href: "/listings", label: "Anthem homes for sale (live MLS)" },
+  { href: "/neighborhoods", label: "Anthem neighborhoods guide" },
+  { href: "/55-plus-communities/sun-city-anthem", label: "Sun City Anthem homes for sale" },
+  { href: "/55-plus-communities/solera-anthem", label: "Solera at Anthem homes for sale" },
+  { href: "/luxury-homes", label: "Anthem Country Club & luxury listings" },
+  { href: "/55-plus-communities", label: "All 55+ communities" },
+  { href: "/home-valuation", label: "Free Anthem home valuation" },
+  { href: "/sellers", label: "Sell your Anthem Henderson home" },
+  { href: "/buyers", label: "Buyer representation in Anthem" },
+  { href: "/faq", label: "Anthem FAQ" },
+  { href: "/about", label: "About Dr. Jan Duffy" },
+  { href: "/market-report", label: "Anthem market report" },
+];
+
+const exploreAnthemItemListSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "@id": `${siteConfig.url}#/explore-anthem`,
+  name: "Explore Anthem Henderson",
+  itemListOrder: "https://schema.org/ItemListOrderAscending",
+  itemListElement: exploreAnthemLinks.map((link, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: link.label,
+    url: `${siteConfig.url}${link.href}`,
+  })),
+};
+
 export default function Home() {
   const faqs = getFaqsForDomain("community", "anthemhenderson.com");
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(exploreAnthemItemListSchema),
+        }}
+      />
       <div className="flex min-h-dvh flex-col">
         <Navbar />
         <main className="flex-1">
@@ -123,6 +158,9 @@ export default function Home() {
                 Anthem Henderson Homes — Bought and Sold with Local Village
                 Expertise
               </h1>
+              <p className="motion-fade-up mt-3 text-sm font-semibold text-white/75">
+                Berkshire Hathaway HomeServices Nevada Properties
+              </p>
               <p
                 data-speakable
                 className="motion-fade-up motion-delay-2 mt-4 max-w-2xl text-pretty text-base leading-relaxed text-white/85 sm:text-lg"

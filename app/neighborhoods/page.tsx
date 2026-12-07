@@ -5,6 +5,7 @@ import Navbar from "@/components/layouts/Navbar";
 import Footer from "@/components/layouts/Footer";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import { createPageMetadata } from "@/lib/page-seo";
+import { siteConfig } from "@/lib/site-config";
 
 export const metadata = createPageMetadata("/neighborhoods");
 
@@ -87,9 +88,47 @@ const anthemVillages = [
   },
 ];
 
+const valleyContextLinks = [
+  { href: "/neighborhoods/henderson", label: "Henderson real estate" },
+  { href: "/neighborhoods/summerlin", label: "Summerlin homes" },
+  { href: "/neighborhoods/green-valley", label: "Green Valley homes" },
+  { href: "/neighborhoods/the-ridges", label: "The Ridges luxury homes" },
+  {
+    href: "/neighborhoods/southern-highlands",
+    label: "Southern Highlands homes",
+  },
+  { href: "/neighborhoods/inspirada", label: "Inspirada homes" },
+  { href: "/neighborhoods/mountains-edge", label: "Mountain’s Edge homes" },
+  { href: "/neighborhoods/centennial-hills", label: "Centennial Hills homes" },
+  { href: "/neighborhoods/skye-canyon", label: "Skye Canyon homes" },
+  { href: "/neighborhoods/north-las-vegas", label: "North Las Vegas homes" },
+  { href: "/listings", label: "Live MLS listings" },
+  { href: "/55-plus-communities", label: "55+ communities hub" },
+];
+
+const valleyContextItemListSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "@id": `${siteConfig.url}#/valley-context-around-anthem`,
+  name: "Greater Las Vegas context around Anthem",
+  itemListOrder: "https://schema.org/ItemListOrderAscending",
+  itemListElement: valleyContextLinks.map((link, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: link.label,
+    url: `${siteConfig.url}${link.href}`,
+  })),
+};
+
 export default function NeighborhoodsPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(valleyContextItemListSchema),
+        }}
+      />
       <Navbar />
       <main className="pb-16">
         {/* H1 hero with Anthem photo */}
@@ -115,6 +154,9 @@ export default function NeighborhoodsPage() {
             <h1 className="max-w-3xl text-4xl font-bold tracking-tight text-white md:text-5xl lg:text-6xl">
               Anthem Henderson Neighborhoods
             </h1>
+              <p className="mt-3 text-sm font-semibold text-white/75">
+                Berkshire Hathaway HomeServices Nevada Properties
+              </p>
             <p className="mt-4 max-w-2xl text-lg text-white/90">
               Six villages. One master plan. Dr. Jan Duffy matches you to the
               right Anthem street — Sun City, Solera, Country Club, Highlands,
@@ -192,56 +234,7 @@ export default function NeighborhoodsPage() {
               tour — each link opens a dedicated neighborhood guide.
             </p>
             <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
-              {[
-                {
-                  href: "/neighborhoods/henderson",
-                  label: "Henderson real estate",
-                },
-                {
-                  href: "/neighborhoods/summerlin",
-                  label: "Summerlin homes",
-                },
-                {
-                  href: "/neighborhoods/green-valley",
-                  label: "Green Valley homes",
-                },
-                {
-                  href: "/neighborhoods/the-ridges",
-                  label: "The Ridges luxury homes",
-                },
-                {
-                  href: "/neighborhoods/southern-highlands",
-                  label: "Southern Highlands homes",
-                },
-                {
-                  href: "/neighborhoods/inspirada",
-                  label: "Inspirada homes",
-                },
-                {
-                  href: "/neighborhoods/mountains-edge",
-                  label: "Mountain’s Edge homes",
-                },
-                {
-                  href: "/neighborhoods/centennial-hills",
-                  label: "Centennial Hills homes",
-                },
-                {
-                  href: "/neighborhoods/skye-canyon",
-                  label: "Skye Canyon homes",
-                },
-                {
-                  href: "/neighborhoods/north-las-vegas",
-                  label: "North Las Vegas homes",
-                },
-                {
-                  href: "/listings",
-                  label: "Live MLS listings",
-                },
-                {
-                  href: "/55-plus-communities",
-                  label: "55+ communities hub",
-                },
-              ].map((item) => (
+              {valleyContextLinks.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
