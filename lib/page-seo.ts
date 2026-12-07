@@ -180,7 +180,25 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
         "guard gated Henderson luxury",
       ],
       geoFocus: "Anthem Country Club, Henderson NV",
-      faqs: luxuryFaqs.slice(0, 3),
+      faqs: [
+        {
+          question:
+            "Do I need a golf membership to buy in Anthem Country Club?",
+          answer:
+            "No. Homes sell to golf and non-golf buyers. Membership options and dues should still be mapped into your offer budget before you write — Dr. Jan walks that checklist on every ACC tour plan.",
+        },
+        {
+          question:
+            "How is Anthem Country Club different from The Ridges or Southern Highlands?",
+          answer:
+            "ACC sits inside the Anthem Henderson master plan with its own gate, golf spine, and HOA stack. Compare-set tours only help after you know whether you want Anthem village logistics versus a different Henderson or Summerlin luxury node.",
+        },
+        {
+          question: "What drives pricing inside Anthem Country Club?",
+          answer:
+            "Cul-de-sac premiums, golf adjacency, lot size, renovation level, and membership status. Live comps by street beat published medians.",
+        },
+      ],
     },
   ),
   "/listings": page(

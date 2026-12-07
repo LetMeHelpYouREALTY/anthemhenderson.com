@@ -50,20 +50,7 @@ export default function AnthemHighlandsPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(placeSchema) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: faqs.map((faq) => ({
-              "@type": "Question",
-              name: faq.q,
-              acceptedAnswer: { "@type": "Answer", text: faq.a },
-            })),
-          }),
-        }}
-      />
+      {/* FAQPage JSON-LD comes from RouteJsonLd via PAGE_SEO — keep visible faqs in sync */}
       <Navbar />
       <main className="pt-24 pb-16">
         <div className="container mx-auto px-4">
