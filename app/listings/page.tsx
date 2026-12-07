@@ -25,107 +25,111 @@ export const metadata = createPageMetadata("/listings");
 const listingsSchema = {
   "@context": "https://schema.org",
   "@type": "RealEstateListing",
-  name: "Las Vegas MLS Property Listings",
+  name: "Anthem Henderson MLS Property Listings",
   description:
-    "Live MLS property listings for Las Vegas, Henderson, and Summerlin homes for sale",
+    "Live MLS listings focused on Anthem Henderson villages — Sun City Anthem, Solera, Country Club, Highlands, and more",
   provider: gbpRealEstateAgentNode(),
   areaServed: [
-    { "@type": "City", name: "Las Vegas, NV" },
-    { "@type": "City", name: "Henderson, NV" },
-    { "@type": "City", name: "Summerlin, NV" },
+    { "@type": "Place", name: "Anthem Henderson, NV" },
+    { "@type": "Place", name: "Sun City Anthem, Henderson, NV" },
+    { "@type": "Place", name: "Solera at Anthem, Henderson, NV" },
   ],
 };
 
 const popularSearches = [
   {
-    name: "Summerlin Homes",
-    href: "/neighborhoods/summerlin",
-    count: "1,200+",
+    name: "Sun City Anthem",
+    href: "/55-plus-communities/sun-city-anthem",
+    count: "Live",
   },
   {
-    name: "Henderson Properties",
+    name: "Solera at Anthem",
+    href: "/55-plus-communities/solera-anthem",
+    count: "Live",
+  },
+  {
+    name: "Anthem Country Club",
+    href: "/luxury-homes",
+    count: "Estates",
+  },
+  {
+    name: "Henderson / Anthem",
     href: "/neighborhoods/henderson",
-    count: "980+",
+    count: "Guide",
   },
-  { name: "Green Valley", href: "/neighborhoods/green-valley", count: "450+" },
-  {
-    name: "The Ridges Luxury",
-    href: "/neighborhoods/the-ridges",
-    count: "85+",
-  },
-  { name: "55+ Communities", href: "/55-plus-communities", count: "320+" },
-  { name: "New Construction", href: "/new-construction", count: "600+" },
+  { name: "55+ Communities", href: "/55-plus-communities", count: "Hub" },
+  { name: "New Construction", href: "/new-construction", count: "Near Anthem" },
 ];
 
 const priceRanges = [
   {
-    range: "Under $400K",
-    description: "Starter homes, condos, townhomes",
-    count: "1,500+",
+    range: "Entry Anthem",
+    description: "Select Solera and smaller Anthem floor plans",
+    count: "Live MLS",
   },
   {
-    range: "$400K - $600K",
-    description: "Family homes, older neighborhoods",
-    count: "2,100+",
+    range: "Mid Anthem",
+    description: "Sun City Anthem and foothill single-family",
+    count: "Live MLS",
   },
   {
-    range: "$600K - $1M",
-    description: "Premium locations, larger homes",
-    count: "1,200+",
+    range: "Premium Anthem",
+    description: "View lots, golf adjacency, upgraded floor plans",
+    count: "Live MLS",
   },
   {
-    range: "$1M - $2M",
-    description: "Luxury homes, guard-gated communities",
-    count: "450+",
+    range: "Country Club",
+    description: "Anthem Country Club guard-gated estates",
+    count: "Live MLS",
   },
   {
-    range: "$2M+",
-    description: "Ultra-luxury estates, custom builds",
-    count: "180+",
+    range: "Custom / Estate",
+    description: "Ultra-premium Anthem and foothill custom builds",
+    count: "Live MLS",
   },
 ];
 
 const neighborhoods = [
   {
-    name: "Summerlin",
+    name: "Sun City Anthem",
     description:
-      "Master-planned community with Red Rock views, nearby public schools, and 150+ parks",
-    medianPrice: "$625,000",
-    daysOnMarket: 22,
+      "Del Webb 55+ resort scale inside Anthem — floor-plan comps drive pricing",
+    medianPrice: "Call comps",
+    daysOnMarket: "Live",
   },
   {
-    name: "Henderson",
+    name: "Solera at Anthem",
     description:
-      "Nevada's second-largest city with master-planned communities and public crime data",
-    medianPrice: "$485,000",
-    daysOnMarket: 24,
+      "Smaller guard-gated 55+ alternative with its own dues and inventory rhythm",
+    medianPrice: "Call comps",
+    daysOnMarket: "Live",
   },
   {
-    name: "Green Valley",
+    name: "Anthem Country Club",
     description:
-      "Established Henderson community with mature landscaping and golf courses",
-    medianPrice: "$520,000",
-    daysOnMarket: 26,
+      "24/7 guard-gated golf estates — membership and dues-aware offer strategy",
+    medianPrice: "Luxury",
+    daysOnMarket: "Live",
   },
   {
-    name: "Southern Highlands",
+    name: "Anthem Highlands",
     description:
-      "Guard-gated luxury community with championship golf and mountain views",
-    medianPrice: "$750,000",
-    daysOnMarket: 32,
+      "Foothill single-family where elevation and ridge orientation set premiums",
+    medianPrice: "Call comps",
+    daysOnMarket: "Live",
   },
   {
-    name: "North Las Vegas",
-    description: "Affordable new construction and growing infrastructure",
-    medianPrice: "$385,000",
-    daysOnMarket: 18,
+    name: "Anthem Coventry",
+    description:
+      "Established foothill streets for buyers who want Anthem without 55+ rules",
+    medianPrice: "Call comps",
+    daysOnMarket: "Live",
   },
   {
-    name: "Skye Canyon",
-    description:
-      "Newer master-planned community with modern amenities and mountain access",
-    medianPrice: "$550,000",
-    daysOnMarket: 20,
+    name: "Madeira Canyon",
+    description: "Trail-adjacent gated options inside the Anthem master plan",
+    medianPrice: "Call comps",
+    daysOnMarket: "Live",
   },
 ];
 
@@ -145,12 +149,12 @@ export default function ListingsPage() {
               Dr. Jan Duffy, REALTOR®
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
-              Las Vegas Homes for Sale
+              Anthem Henderson Homes for Sale
             </h1>
             <p className="text-xl text-slate-600 mb-8">
-              Search thousands of Las Vegas, Henderson, and Summerlin properties
-              with live MLS listings updated every 15 minutes. Find your dream
-              home with expert guidance from Dr. Jan Duffy.
+              Search live MLS inventory focused on Anthem villages — Sun City
+              Anthem, Solera, Country Club, Highlands, and more — with guidance
+              from Dr. Jan Duffy on floor plans, dues, and gate logistics.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-slate-500">
               <span className="flex items-center">
@@ -158,12 +162,12 @@ export default function ListingsPage() {
                 Data
               </span>
               <span className="flex items-center">
-                <CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Updated
-                Every 15 Min
+                <CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Anthem
+                Village Filters
               </span>
               <span className="flex items-center">
-                <CheckCircle className="h-4 w-4 text-green-500 mr-1" /> 5,000+
-                Active Listings
+                <CheckCircle className="h-4 w-4 text-green-500 mr-1" />{" "}
+                Floor-Plan Comps
               </span>
             </div>
           </div>
@@ -187,16 +191,13 @@ export default function ListingsPage() {
           {/* Popular Searches Section */}
           <section className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Popular Property Searches in Las Vegas
+              Popular Anthem Property Searches
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Las Vegas offers diverse neighborhoods for every lifestyle and
-              budget. Whether you're seeking luxury estates in guard-gated
-              communities, family homes near nearby public schools, or
-              affordable new construction, our comprehensive search tools help
-              you find exactly what you're looking for. Browse the most popular
-              searches below or use the advanced filters to customize your home
-              search experience.
+              Start with the Anthem villages buyers actually compare — 55+
+              resort living, guard-gated golf estates, and foothill
+              single-family — then refine with live MLS filters and Dr. Jan’s
+              village matching.
             </p>
             <div className="grid md:grid-cols-3 gap-4">
               {popularSearches.map((search) => (
@@ -210,7 +211,7 @@ export default function ListingsPage() {
                       {search.name}
                     </h3>
                     <span className="text-sm text-slate-500">
-                      {search.count} listings
+                      {search.count}
                     </span>
                   </div>
                   <ArrowRight className="h-5 w-5 text-slate-400 group-hover:text-blue-600" />
@@ -222,14 +223,13 @@ export default function ListingsPage() {
           {/* Price Range Guide */}
           <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              Las Vegas Home Price Guide
+              Anthem Home Price Guide
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              The Las Vegas real estate market offers exceptional value compared
-              to California and other western states. With no state income tax
-              and housing prices 40-60% lower than coastal cities, your dollar
-              stretches further in Southern Nevada. Here's what you can expect
-              at different price points in the current January 2026 market.
+              Anthem pricing swings by village, elevation, golf adjacency, and
+              floor plan — not a single valley median. Use the bands below as a
+              map, then call Dr. Jan for live comps on the streets you actually
+              want.
             </p>
             <div className="space-y-4">
               {priceRanges.map((price, index) => (
@@ -249,7 +249,7 @@ export default function ListingsPage() {
                     </div>
                   </div>
                   <span className="text-blue-600 font-semibold">
-                    {price.count} homes
+                    {price.count}
                   </span>
                 </div>
               ))}
@@ -259,16 +259,13 @@ export default function ListingsPage() {
           {/* Neighborhood Overview */}
           <section className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              Las Vegas Neighborhoods & Communities
+              Anthem Villages & Communities
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Each Las Vegas neighborhood offers a unique lifestyle, from the
-              resort-style living of Summerlin to the communities of Henderson.
-              Understanding these differences is crucial to finding a home that
-              fits your needs. As a REALTOR® licensed since 2008 · 35 years in
-              Las Vegas, Dr. Jan Duffy provides expert guidance on which
-              neighborhoods match your priorities—whether that's schools,
-              commute times, amenities, or investment potential.
+              Each Anthem village has its own dues, amenities, and buyer pool.
+              Dr. Jan maps you to the right street before you tour — 55+ resort
+              scale, Country Club estates, or foothill single-family — with live
+              floor-plan comps instead of valley averages.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {neighborhoods.map((neighborhood) => (
@@ -284,7 +281,7 @@ export default function ListingsPage() {
                   </p>
                   <div className="flex justify-between text-sm">
                     <span className="text-slate-500">
-                      Median:{" "}
+                      Pricing:{" "}
                       <strong className="text-slate-900">
                         {neighborhood.medianPrice}
                       </strong>
@@ -292,7 +289,7 @@ export default function ListingsPage() {
                     <span className="text-slate-500">
                       DOM:{" "}
                       <strong className="text-slate-900">
-                        {neighborhood.daysOnMarket} days
+                        {neighborhood.daysOnMarket}
                       </strong>
                     </span>
                   </div>
@@ -313,44 +310,43 @@ export default function ListingsPage() {
           {/* Why Use an Agent Section */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold mb-6 text-center">
-              Why Work With Dr. Jan Duffy
+              Why Search Anthem With Dr. Jan Duffy
             </h2>
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
-              In today's competitive Las Vegas market, having expert
-              representation can mean the difference between winning your dream
-              home and losing out. Dr. Jan Duffy brings deep local market
-              knowledge from a career licensed since 2008 · 35 years in Las
-              Vegas.
+              Anthem inventory moves by village and floor plan. Expert
+              representation means gate access, dues-aware offers, and comps
+              that match the street — not a valley-wide playbook. Licensed since
+              2008.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="bg-blue-600 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-3">
                   <Search className="h-6 w-6" />
                 </div>
-                <h3 className="font-bold mb-2">Off-Market Access</h3>
+                <h3 className="font-bold mb-2">Village Matching</h3>
                 <p className="text-slate-400 text-sm">
-                  See listings before they hit the MLS through our network of
-                  50,000+ agents
+                  Map to Sun City Anthem, Solera, Country Club, or foothill
+                  streets before you tour
                 </p>
               </div>
               <div className="text-center">
                 <div className="bg-blue-600 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-3">
                   <TrendingUp className="h-6 w-6" />
                 </div>
-                <h3 className="font-bold mb-2">Expert Negotiation</h3>
+                <h3 className="font-bold mb-2">Floor-Plan Comps</h3>
                 <p className="text-slate-400 text-sm">
-                  $127M+ in closed transactions means proven negotiation skills
-                  on your behalf
+                  Price and negotiate with Anthem comps — elevation, golf, and
+                  lot position included
                 </p>
               </div>
               <div className="text-center">
                 <div className="bg-blue-600 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-3">
                   <MapPin className="h-6 w-6" />
                 </div>
-                <h3 className="font-bold mb-2">Local Expertise</h3>
+                <h3 className="font-bold mb-2">Gate Logistics</h3>
                 <p className="text-slate-400 text-sm">
-                  Insider knowledge of neighborhoods, schools, and upcoming
-                  developments
+                  Private showings coordinated for Country Club, Solera, and
+                  other gated Anthem access
                 </p>
               </div>
               <div className="text-center">
@@ -359,8 +355,8 @@ export default function ListingsPage() {
                 </div>
                 <h3 className="font-bold mb-2">Free for Buyers</h3>
                 <p className="text-slate-400 text-sm">
-                  The seller pays the commission—you get full representation at
-                  no cost
+                  The seller pays the commission — you get full Anthem
+                  representation at no cost
                 </p>
               </div>
             </div>
@@ -369,37 +365,37 @@ export default function ListingsPage() {
           {/* Market Stats */}
           <section className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              Las Vegas Real Estate Market Statistics
+              Anthem Search Snapshot
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              The Las Vegas housing market remains strong heading into 2026,
-              with steady appreciation and healthy inventory levels.
-              Understanding current market conditions helps buyers make informed
-              decisions about timing, pricing, and negotiation strategies.
-              Here's a snapshot of the current market as of January 2026.
+              Skip valley-wide medians. Anthem decisions need village inventory,
+              floor-plan demand, and live DOM — call for current numbers before
+              you write an offer.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">
-                  $450K
-                </div>
-                <div className="text-sm text-slate-600">Median Home Price</div>
-              </div>
-              <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">28</div>
-                <div className="text-sm text-slate-600">Avg Days on Market</div>
+                <div className="text-3xl font-bold text-blue-600 mb-1">6</div>
+                <div className="text-sm text-slate-600">Anthem Villages</div>
               </div>
               <div className="bg-blue-50 rounded-lg p-6 text-center">
                 <div className="text-3xl font-bold text-blue-600 mb-1">
-                  4,850
+                  7,000+
                 </div>
-                <div className="text-sm text-slate-600">Active Listings</div>
+                <div className="text-sm text-slate-600">
+                  Sun City Anthem Homes
+                </div>
               </div>
               <div className="bg-blue-50 rounded-lg p-6 text-center">
                 <div className="text-3xl font-bold text-blue-600 mb-1">
-                  +4.2%
+                  Live
                 </div>
-                <div className="text-sm text-slate-600">Year-Over-Year</div>
+                <div className="text-sm text-slate-600">MLS Inventory</div>
+              </div>
+              <div className="bg-blue-50 rounded-lg p-6 text-center">
+                <div className="text-3xl font-bold text-blue-600 mb-1">
+                  Gate
+                </div>
+                <div className="text-sm text-slate-600">Private Tours</div>
               </div>
             </div>
           </section>
@@ -407,13 +403,12 @@ export default function ListingsPage() {
           {/* Home Buying Process */}
           <section className="mb-16 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              The Home Buying Process in Las Vegas
+              Buying Inside Anthem Henderson
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Buying a home is one of the most significant financial decisions
-              you'll make. Understanding the process helps reduce stress and
-              ensures you're prepared at each step. Here's what to expect when
-              purchasing a home in Las Vegas with Dr. Jan Duffy.
+              Here is what to expect when you search Anthem with Dr. Jan Duffy —
+              village first, then floor plan, then offer strategy that respects
+              HOA dues and gate logistics.
             </p>
             <div className="space-y-6">
               <div className="flex items-start">
@@ -425,10 +420,10 @@ export default function ListingsPage() {
                     Get Pre-Approved for Financing
                   </h3>
                   <p className="text-slate-600 text-sm">
-                    A pre-approval letter shows sellers you're serious and gives
-                    you a clear budget. Dr. Jan can connect you with trusted
-                    local lenders offering competitive rates. This typically
-                    takes 1-3 days with proper documentation.
+                    Pre-approval clarifies budget before village tours and
+                    strengthens offers inside Country Club and competitive Sun
+                    City Anthem floor plans. Dr. Jan connects you with lenders
+                    who understand Anthem HOA dues.
                   </p>
                 </div>
               </div>
@@ -438,13 +433,13 @@ export default function ListingsPage() {
                 </div>
                 <div>
                   <h3 className="font-bold text-slate-900 mb-1">
-                    Define Your Priorities & Search
+                    Match Village & Search
                   </h3>
                   <p className="text-slate-600 text-sm">
-                    Location, size, features, and budget all factor into your
-                    search. Dr. Jan helps you identify which Las Vegas
-                    neighborhoods match your lifestyle while setting up
-                    automated MLS alerts so you never miss a new listing.
+                    Map to Sun City Anthem, Solera, Country Club, Highlands,
+                    Coventry, or Madeira Canyon first. Then set MLS alerts by
+                    floor plan and lot position so you never miss the Anthem
+                    listing that fits.
                   </p>
                 </div>
               </div>
@@ -454,13 +449,12 @@ export default function ListingsPage() {
                 </div>
                 <div>
                   <h3 className="font-bold text-slate-900 mb-1">
-                    Tour Properties & Make an Offer
+                    Tour & Make an Offer
                   </h3>
                   <p className="text-slate-600 text-sm">
-                    Visit homes that meet your criteria, either in person or
-                    virtually. When you find "the one," Dr. Jan helps you craft
-                    a competitive offer with the right price, contingencies, and
-                    terms to win in today's market.
+                    Private gate showings and video walkthroughs for relocators.
+                    When you are ready, Dr. Jan crafts a dues-aware,
+                    comps-backed offer with the right contingencies for Anthem.
                   </p>
                 </div>
               </div>
@@ -473,10 +467,9 @@ export default function ListingsPage() {
                     Due Diligence & Inspections
                   </h3>
                   <p className="text-slate-600 text-sm">
-                    Once under contract, you'll have time for home inspections,
-                    appraisals, and final financing approval. Dr. Jan
-                    coordinates with all parties and helps you negotiate repairs
-                    or credits if issues arise.
+                    Inspections, appraisals, HOA docs, and financing stay
+                    coordinated. Dr. Jan helps negotiate repairs or credits
+                    without losing Anthem timing.
                   </p>
                 </div>
               </div>
@@ -489,10 +482,9 @@ export default function ListingsPage() {
                     Close & Get Your Keys
                   </h3>
                   <p className="text-slate-600 text-sm">
-                    The closing process typically takes 30-45 days from offer
-                    acceptance. You'll sign final documents, transfer funds, and
-                    receive the keys to your new Las Vegas home. Dr. Jan remains
-                    available for any questions even after closing.
+                    Typical close is 30–45 days. You get the keys to your Anthem
+                    Henderson home with HOA and gate logistics already handled —
+                    and Dr. Jan remains available after closing.
                   </p>
                 </div>
               </div>
@@ -502,56 +494,50 @@ export default function ListingsPage() {
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Frequently Asked Questions About Las Vegas Real Estate
+              Frequently Asked Questions About Anthem Listings
             </h2>
             <div className="space-y-4">
               <div className="bg-slate-50 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  How competitive is the Las Vegas housing market in 2026?
+                  How competitive is Anthem inventory right now?
                 </h3>
                 <p className="text-slate-600">
-                  The Las Vegas market is moderately competitive with 2.1 months
-                  of inventory—a slight seller's market. Well-priced homes in
-                  desirable areas like Summerlin and Henderson often receive
-                  multiple offers within the first week. Having a pre-approval
-                  and experienced agent gives you a significant advantage.
+                  It varies by village and floor plan. Well-priced Sun City
+                  Anthem and Solera listings can move quickly; Country Club
+                  estates often need dues-aware offer strategy. Get live comps
+                  before you write.
                 </p>
               </div>
               <div className="bg-slate-50 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  What's the best time of year to buy a home in Las Vegas?
+                  What’s the best time of year to buy in Anthem?
                 </h3>
                 <p className="text-slate-600">
-                  Las Vegas has a year-round real estate market, but inventory
-                  typically peaks in spring (March-May) while competition is
-                  lowest in winter (November-January). The best time depends on
-                  your priorities: more selection in spring, potentially better
-                  deals in winter.
+                  Anthem trades year-round. Seasonal inventory shifts matter
+                  less than village fit and floor-plan demand — especially for
+                  55+ buyers and relocators comparing Sun City Anthem vs Solera.
                 </p>
               </div>
               <div className="bg-slate-50 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  How much do I need for a down payment in Las Vegas?
+                  How much do I need for a down payment on an Anthem home?
                 </h3>
                 <p className="text-slate-600">
-                  Down payment requirements vary by loan type: FHA loans require
-                  3.5%, conventional loans typically 3-20%, VA loans 0% for
-                  eligible veterans. Nevada also offers down payment assistance
-                  programs for first-time buyers. Dr. Jan can connect you with
-                  lenders who specialize in various loan programs.
+                  Down payments vary by loan type: FHA 3.5%, conventional
+                  typically 3–20%, VA 0% when eligible. Dr. Jan connects you
+                  with lenders who understand Anthem HOA dues and 55+
+                  underwriting.
                 </p>
               </div>
               <div className="bg-slate-50 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  Are Las Vegas HOA fees expensive?
+                  Are Anthem HOA fees expensive?
                 </h3>
                 <p className="text-slate-600">
-                  HOA fees in Las Vegas range from $25/month for basic community
-                  maintenance to $400+/month for guard-gated luxury communities
-                  with extensive amenities. Most standard neighborhoods fall
-                  between $50-$150/month. Dr. Jan always reviews HOA documents
-                  to ensure you understand what's included and any special
-                  assessments.
+                  Dues differ by village — Solera, Sun City Anthem, Country
+                  Club, and foothill neighborhoods are not interchangeable. Dr.
+                  Jan reviews HOA docs so you know what is included before you
+                  offer.
                 </p>
               </div>
             </div>
@@ -560,12 +546,12 @@ export default function ListingsPage() {
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Ready to Find Your Las Vegas Home?
+              Ready to Find Your Anthem Home?
             </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Contact Dr. Jan Duffy for personalized guidance, off-market
-              listings, and expert representation. Free buyer consultations
-              available—the seller pays the commission.
+              Call Dr. Jan Duffy for village matching, live floor-plan comps,
+              and private gate tours. Free buyer consult — the seller pays
+              commission.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a

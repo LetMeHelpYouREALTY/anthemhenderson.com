@@ -26,66 +26,65 @@ const faqCategories = [
     faqs: [
       {
         q: "Why should I choose Dr. Jan Duffy?",
-        a: "Dr. Jan Duffy is a Las Vegas REALTOR® who has been licensed since 2008 · 35 years in Las Vegas, with 500+ transactions and $127M+ in closed volume. When you're making the biggest purchase of your life, that trust matters.",
+        a: "Dr. Jan Duffy is an Anthem Henderson REALTOR® licensed since 2008, with 500+ transactions and $127M+ in closed volume. She specializes in village matching, floor-plan comps, and gate logistics inside Anthem.",
       },
-
       {
         q: "What areas does Dr. Jan Duffy serve?",
-        a: "Dr. Jan Duffy serves all of Las Vegas, Henderson, North Las Vegas, and surrounding areas, with specialized expertise in Summerlin, The Ridges, Skye Canyon, Southern Highlands, Green Valley, Inspirada, and all Henderson communities.",
+        a: "Primary focus is Anthem Henderson — Sun City Anthem, Solera at Anthem, Anthem Country Club, Highlands, Coventry, and Madeira Canyon — with Henderson and greater valley context when buyers need compare sets.",
       },
       {
         q: "Does working with Dr. Jan cost more?",
-        a: "No. Commission rates are negotiable and comparable to other full-service agents. The value you receive—marketing exposure and experienced representation—often helps homes sell faster and for more money.",
+        a: "No. Commission rates are negotiable and comparable to other full-service agents. Anthem-specific marketing and negotiation often protect sale price and net proceeds.",
       },
     ],
   },
   {
-    title: "Buying a Home in Las Vegas",
+    title: "Buying a Home in Anthem",
     faqs: [
       {
-        q: "How long does the home buying process take?",
-        a: "Typically 30-45 days from offer acceptance to closing. Cash purchases can close in as little as 7-14 days. The timeline depends on financing, inspections, and contingencies.",
+        q: "How long does the Anthem buying process take?",
+        a: "Typically 30–45 days from offer acceptance to closing. Cash purchases can close in as little as 7–14 days. Timeline depends on financing, inspections, HOA docs, and contingencies.",
       },
       {
-        q: "Do I need a pre-approval before looking at homes?",
-        a: "Yes, a pre-approval letter is essential. It shows sellers you're serious and gives you a clear budget. Dr. Jan can connect you with trusted local lenders who offer competitive rates.",
+        q: "Do I need a pre-approval before touring Anthem?",
+        a: "Yes. Pre-approval clarifies budget before village tours and strengthens offers inside Country Club and competitive Sun City Anthem floor plans. Dr. Jan connects you with lenders who understand Anthem HOA dues.",
       },
       {
         q: "How much do I need for a down payment?",
-        a: "Down payment requirements vary: FHA loans require 3.5%, conventional loans typically 3-20%, and VA/USDA loans may require 0% down. Dr. Jan can connect you with lenders who specialize in various loan programs.",
+        a: "Down payments vary: FHA 3.5%, conventional typically 3–20%, VA/USDA may require 0% when eligible. Dr. Jan connects you with lenders who specialize in these programs for Anthem purchases.",
       },
       {
-        q: "Is now a good time to buy in Las Vegas?",
-        a: "Yes. With more inventory, returning negotiating power, and stable interest rates, buyers have more options than they've had in years. Well-priced homes still move quickly, but you won't face the bidding wars of 2021-2022.",
+        q: "Is now a good time to buy in Anthem?",
+        a: "It depends on village and floor-plan inventory — not valley headlines. Well-priced Anthem homes still move; Country Club estates need dues-aware strategy. Call for live comps before you write.",
       },
       {
-        q: "Does Dr. Jan help with new construction homes?",
-        a: "Yes! Dr. Jan provides free buyer representation for new construction purchases from builders like Toll Brothers, Lennar, and Century Communities—the builder pays the commission, not you. Having representation protects your interests.",
+        q: "Does Dr. Jan help with new construction near Anthem?",
+        a: "Yes. She represents buyers on new construction so the builder’s agent is not your only advocate — contract review, upgrades, and timing through close.",
       },
     ],
   },
   {
-    title: "Selling Your Home",
+    title: "Selling Your Anthem Home",
     faqs: [
       {
-        q: "What is my home worth in today's market?",
-        a: "Home values depend on location, condition, size, and recent comparable sales. Dr. Jan provides free, comprehensive home valuations using current MLS data and her expertise as a REALTOR® licensed since 2008 · 35 years in Las Vegas.",
+        q: "What is my Anthem home worth today?",
+        a: "Value depends on village, floor plan, elevation, lot position, and recent Anthem comps. Dr. Jan provides a free Anthem CMA from live MLS — not a valley algorithm.",
       },
       {
-        q: "How long will it take to sell my home?",
-        a: "Currently, well-priced homes in Las Vegas are selling in an average of 28 days. Luxury homes may take longer (45+ days). Pricing strategy is crucial—overpriced homes can sit for months.",
+        q: "How long will it take to sell my Anthem home?",
+        a: "Days on market vary by village and floor plan. Correct Anthem comps from day one matter more than valley averages — wrong comps cost weeks.",
       },
       {
-        q: "What do I need to do to prepare my home for sale?",
-        a: "Dr. Jan provides a personalized preparation checklist for every listing. Generally, decluttering, minor repairs, fresh paint, and professional photography are the highest-ROI improvements.",
+        q: "What do I need to do to prepare my Anthem home for sale?",
+        a: "Dr. Jan builds a village-specific prep list. Decluttering, minor repairs, fresh paint, and professional photography are usually the highest-ROI steps for Anthem buyers.",
       },
       {
-        q: "How will Dr. Jan market my home?",
-        a: "Dr. Jan provides world-class marketing including professional photography, virtual tours, MLS syndication to 100+ websites, social media promotion, referral network exposure, and targeted digital advertising.",
+        q: "How will Dr. Jan market my Anthem listing?",
+        a: "Professional photography, virtual tours, MLS syndication, and messaging aimed at buyers already comparing Anthem villages — 55+, golf, and foothill searchers.",
       },
       {
-        q: "Should I wait for prices to go higher?",
-        a: "Current appreciation of 4.2% YoY suggests prices are stable with gradual increases. Timing the market is difficult—most sellers do better by listing when ready rather than waiting. Dr. Jan can provide a personalized market analysis.",
+        q: "Should I wait for Anthem prices to go higher?",
+        a: "Timing the market is hard. Most sellers do better listing when ready with correct village comps. Dr. Jan can run a live Anthem CMA so you decide with current floor-plan data.",
       },
     ],
   },
@@ -93,33 +92,33 @@ const faqCategories = [
     title: "Investment Properties",
     faqs: [
       {
-        q: "Is Las Vegas good for real estate investing?",
-        a: "Yes. Las Vegas offers strong rental yields, appreciation potential, no state income tax, and a growing population. However, not all areas perform equally—Dr. Jan can identify neighborhoods with the best investment potential.",
+        q: "Is Anthem / Henderson good for real estate investing?",
+        a: "Anthem and Henderson can offer rental demand and appreciation potential with no state income tax — but performance varies by village and property type. Dr. Jan analyzes specific Anthem opportunities with live numbers.",
       },
       {
         q: "What kind of returns can I expect?",
-        a: "Returns vary by property type and location. Typical Las Vegas rental properties generate 5-8% cash-on-cash returns. Dr. Jan can analyze specific opportunities and provide realistic projections.",
+        a: "Returns vary by property type and location. Ask for a property-specific analysis rather than a valley average. Dr. Jan provides realistic projections for Anthem and Henderson inventory.",
       },
       {
         q: "Does Dr. Jan help with rental properties?",
-        a: "Yes. Dr. Jan specializes in investment properties and can help identify opportunities, analyze returns, and connect you with property management resources.",
+        a: "Yes. She helps identify opportunities, analyze returns, and connect you with property management resources for Anthem and Henderson rentals.",
       },
     ],
   },
   {
-    title: "Relocating to Las Vegas",
+    title: "Relocating to Anthem Henderson",
     faqs: [
       {
-        q: "Can Dr. Jan help with relocations?",
-        a: "Absolutely! Dr. Jan can coordinate with agents in your current city through her referral network while providing expert guidance on Las Vegas neighborhoods, schools, and communities.",
+        q: "Can Dr. Jan help with relocations into Anthem?",
+        a: "Yes. She coordinates remote village matching, video walkthroughs, and private showings so you compare Sun City Anthem, Solera, and Country Club before you fly in.",
       },
       {
-        q: "What are the best neighborhoods for families?",
-        a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills are top choices for families, offering nearby public schools, parks, and community amenities. Dr. Jan can match you with the right neighborhood based on your priorities.",
+        q: "Which Anthem villages should relocators compare first?",
+        a: "Start with Sun City Anthem and Solera for 55+ paths, Anthem Country Club for guard-gated golf estates, and Highlands / Coventry / Madeira Canyon for foothill single-family. Dr. Jan maps square footage, dues, commute times, and live comps.",
       },
       {
-        q: "How is the cost of living in Las Vegas?",
-        a: "Las Vegas offers lower costs than most major metros, especially California. No state income tax, affordable housing compared to coastal cities, and reasonable utility costs make it attractive for relocators.",
+        q: "How does Anthem cost of living compare for California relocators?",
+        a: "Nevada has no state income tax, and Anthem pricing often stretches CA equity further than coastal metros. Exact buy-power depends on village and floor plan — get a live Anthem budget map.",
       },
     ],
   },
@@ -128,7 +127,7 @@ const faqCategories = [
     faqs: [
       {
         q: "What is Dr. Jan Duffy's experience?",
-        a: "Dr. Jan has been licensed since 2008 · 35 years in Las Vegas, backed by $127M+ in Dr. Duffy Group career sales and 500+ satisfied clients. She specializes in residential, luxury, investment, and relocation services throughout Southern Nevada.",
+        a: "Licensed since 2008, with $127M+ in Dr. Duffy Group career sales and 500+ clients. She specializes in Anthem residential, luxury Country Club, 55+, and relocation services.",
       },
       {
         q: "How do I contact Dr. Jan Duffy?",
@@ -136,7 +135,7 @@ const faqCategories = [
       },
       {
         q: "What areas does Dr. Jan cover?",
-        a: "Dr. Jan serves all of Las Vegas, Henderson, Summerlin, Green Valley, North Las Vegas, Southern Highlands, Skye Canyon, Centennial Hills, The Ridges, and surrounding communities.",
+        a: "Anthem Henderson is the focus — Sun City Anthem, Solera, Country Club, Highlands, Coventry, Madeira Canyon — plus Henderson compare communities when needed.",
       },
     ],
   },
@@ -210,8 +209,8 @@ export default function FAQPage() {
               Still Have Questions?
             </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Dr. Jan Duffy is happy to answer any questions about Las Vegas
-              real estate or working together.
+              Dr. Jan Duffy is happy to answer any questions about Anthem
+              Henderson real estate or working together.
             </p>
             <a
               href="tel:+17025000453"
