@@ -562,13 +562,10 @@ export default function Home() {
                     </div>
                     <div className="mt-4 rounded-lg border border-border bg-card p-4 text-center">
                       <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
-                        Licensed in Nevada
+                        Anthem Henderson concierge
                       </p>
                       <p className="mt-1 text-xs text-muted-foreground">
-                        Licensed since 2008 · Anthem Henderson focus
-                      </p>
-                      <p className="mt-3 text-xs text-muted-foreground">
-                        {officeInfo.address.full}
+                        Village-first guidance, live comps, and private tour planning
                       </p>
                       <div className="mt-3 flex flex-wrap justify-center gap-2">
                         <a
@@ -578,15 +575,7 @@ export default function Home() {
                           Call
                         </a>
                         <a
-                          href="https://www.google.com/maps/dir/?api=1&destination=9406+W+Lake+Mead+Blvd+Suite+100+Las+Vegas+NV+89134"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="rounded-md border border-border px-2.5 py-1 text-xs text-foreground transition-colors hover:border-primary/40"
-                        >
-                          Directions
-                        </a>
-                        <a
-                          href="https://www.google.com/search?q=Dr+Jan+Duffy+Berkshire+Hathaway+reviews"
+                          href="https://www.google.com/search?q=Dr+Jan+Duffy+reviews+Anthem+Henderson"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="rounded-md border border-border px-2.5 py-1 text-xs text-foreground transition-colors hover:border-primary/40"
@@ -673,25 +662,16 @@ export default function Home() {
                 Anthem Henderson | Homes By Dr. Jan Duffy
               </h2>
               <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-                {officeInfo.address.full} · Call{" "}
+                Call{" "}
                 <a
                   href="tel:+17025000453"
                   className="text-primary hover:underline"
                 >
                   (702) 500-0453
                 </a>{" "}
-                · Open 7 days, 8:00 AM-8:00 PM
+                · Open 7 days, 8:00 AM-8:00 PM. Office address is listed in
+                the footer.
               </p>
-              <div className="mt-6 overflow-hidden rounded-lg border border-border">
-                <iframe
-                  title="Map to Dr. Jan Duffy office at 9406 W Lake Mead Blvd"
-                  src="https://www.google.com/maps?q=9406+W+Lake+Mead+Blvd+Suite+100,+Las+Vegas,+NV+89134&output=embed"
-                  className="h-64 w-full border-0"
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  allowFullScreen
-                />
-              </div>
             </div>
           </section>
         </main>

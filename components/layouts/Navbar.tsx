@@ -36,7 +36,7 @@ export default function Navbar() {
               Anthem Henderson
             </span>
             <span className="hidden text-[11px] text-muted-foreground sm:block">
-              Homes By Dr. Jan Duffy
+              Village-level realtor services (Anthem Henderson)
             </span>
           </span>
         </Link>

@@ -38,7 +38,6 @@ const personSchema = {
   hasCredential: {
     "@type": "EducationalOccupationalCredential",
     credentialCategory: "Real Estate License",
-    credentialNumber: "S.0197614.LLC",
   },
   knowsAbout: [
     "Anthem Henderson real estate",
@@ -123,15 +122,6 @@ export default function AboutPage() {
               >
                 Nevada Real Estate Division
               </a>
-              . Affiliated with{" "}
-              <a
-                href="https://www.bhhs.com"
-                className="text-blue-700 underline-offset-2 hover:underline"
-                rel="noopener noreferrer"
-                target="_blank"
-              >
-                Berkshire Hathaway HomeServices
-              </a>
               . Hyper-focused on{" "}
               <a
                 href="https://en.wikipedia.org/wiki/Henderson,_Nevada"
@@ -154,7 +144,7 @@ export default function AboutPage() {
                   Anthem Henderson specialist
                 </h2>
                 <p className="text-lg text-blue-600 mb-6">
-                  Homes By Dr. Jan Duffy · BHHS Nevada Properties
+                  Homes By Dr. Jan Duffy
                 </p>
 
                 <div className="prose prose-lg text-slate-700 mb-8 space-y-4">
@@ -212,11 +202,9 @@ export default function AboutPage() {
                     </a>
                     <div className="flex items-start text-slate-700">
                       <MapPin className="h-5 w-5 mr-3 text-blue-600 mt-0.5" />
-                      <address className="not-italic">
-                        9406 W Lake Mead Blvd suite 100
-                        <br />
-                        Las Vegas, NV 89134
-                      </address>
+                      <span className="text-sm">
+                        Office address is shown in the footer.
+                      </span>
                     </div>
                     <div className="flex items-center text-slate-700">
                       <Clock className="h-5 w-5 mr-3 text-blue-600" />
@@ -243,7 +231,7 @@ export default function AboutPage() {
                 <div className="relative aspect-square overflow-hidden rounded-lg border border-slate-200">
                   <Image
                     src="/images/agent/dr-jan-duffy.jpg"
-                    alt="Dr. Jan Duffy, Anthem Henderson REALTOR® with Berkshire Hathaway HomeServices Nevada Properties"
+                    alt="Dr. Jan Duffy, Anthem Henderson REALTOR®"
                     fill
                     sizes="(max-width: 768px) 100vw, 400px"
                     className="object-cover"
