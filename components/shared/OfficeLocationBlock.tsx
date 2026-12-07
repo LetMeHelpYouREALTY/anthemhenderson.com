@@ -48,9 +48,7 @@ export default function OfficeLocationBlock({
         </div>
       ) : null}
 
-      <div
-        className={`${actionsOnly ? "" : "mt-4 "}flex flex-wrap gap-3`}
-      >
+      <div className={`${actionsOnly ? "" : "mt-4 "}flex flex-wrap gap-3`}>
         <a
           href={`tel:${GBP_PHONE_TEL}`}
           className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"

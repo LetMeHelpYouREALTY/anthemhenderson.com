@@ -202,9 +202,7 @@ export default function AboutPage() {
                     </a>
                     <div className="flex items-start text-slate-700">
                       <MapPin className="h-5 w-5 mr-3 text-blue-600 mt-0.5" />
-                      <span className="text-sm">
-                        {officeInfo.address.full}
-                      </span>
+                      <span className="text-sm">{officeInfo.address.full}</span>
                     </div>
                     <div className="flex items-center text-slate-700">
                       <Clock className="h-5 w-5 mr-3 text-blue-600" />
