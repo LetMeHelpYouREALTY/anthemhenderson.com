@@ -444,8 +444,8 @@ export default function HomeValuationPage() {
               </table>
             </div>
             <p className="text-center text-slate-500 text-sm mt-4">
-              Values represent single-family homes. Your specific home may vary
-              based on features and condition.
+              Call for live floor-plan comps — Anthem pricing moves by village,
+              elevation, and lot position, not a frozen median.
             </p>
           </section>
 

@@ -36,7 +36,7 @@ const faqSchema = {
       name: "What are the age requirements for Anthem 55+ communities?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Per the Housing for Older Persons Act (HOPA), at least 80% of occupied units must have one resident 55 or older. Sun City Anthem and Solera at Anthem follow HOPA rules; spouses can often be younger. Dr. Jan confirms each community's current occupancy policy before you tour.",
+        text: "Sun City Anthem typically requires at least one resident 55+ (HOPA 80% standard). Solera at Anthem is stricter — all residents 55+. Policies can change; Dr. Jan confirms the current occupancy rule for the village before you tour or offer.",
       },
     },
     {
@@ -57,10 +57,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "Are Anthem 55+ homes a good investment?",
+      name: "Can I buy in an Anthem 55+ community if I'm under 55?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Demand for Anthem 55+ inventory is strong, but returns vary by floor plan, elevation, and dues. Use live Sun City Anthem and Solera comps — not valley-wide 55+ averages — before you buy or list.",
+        text: "Usually no for occupancy. Exceptions can include becoming 55 by close of escrow, or investor purchases that will be occupied by 55+ residents — subject to each community's rules. Solera's all-residents-55+ rule is stricter than Sun City Anthem. Dr. Jan confirms eligibility before you write.",
       },
     },
     {
@@ -700,70 +700,43 @@ export default function FiftyFiveCommunitiesPage() {
               55+ Community Buying FAQs
             </h2>
             <div className="space-y-6">
-              <div className="bg-white border border-slate-200 rounded-lg p-6">
-                <h3 className="font-bold text-slate-900 mb-2 flex items-center">
-                  <HelpCircle className="h-5 w-5 text-blue-600 mr-2" />
-                  What are the age requirements for 55+ communities in Las
-                  Vegas?
-                </h3>
-                <p className="text-slate-600">
-                  Per the Housing for Older Persons Act (HOPA), at least 80% of
-                  occupied units must have one resident 55 or older. The
-                  remaining 20% can be younger, but some communities require all
-                  residents to be 55+. Spouses can be younger in most
-                  communities.
-                </p>
-              </div>
-              <div className="bg-white border border-slate-200 rounded-lg p-6">
-                <h3 className="font-bold text-slate-900 mb-2 flex items-center">
-                  <HelpCircle className="h-5 w-5 text-blue-600 mr-2" />
-                  Can I buy in a 55+ community if I'm under 55?
-                </h3>
-                <p className="text-slate-600">
-                  Generally no, but there are exceptions. You may purchase if
-                  you'll be 55 by close of escrow, or as an investor who will
-                  rent to 55+ tenants. Some communities allow residents 45-54 in
-                  limited circumstances. Dr. Jan can explain each community's
-                  specific rules.
-                </p>
-              </div>
-              <div className="bg-white border border-slate-200 rounded-lg p-6">
-                <h3 className="font-bold text-slate-900 mb-2 flex items-center">
-                  <HelpCircle className="h-5 w-5 text-blue-600 mr-2" />
-                  What do HOA fees cover in 55+ communities?
-                </h3>
-                <p className="text-slate-600">
-                  HOA fees typically cover access to clubhouses, pools, fitness
-                  centers, golf courses, organized activities, landscaping, and
-                  exterior maintenance. Fees range from $140-$350/month
-                  depending on amenities. Some communities have separate golf
-                  memberships.
-                </p>
-              </div>
-              <div className="bg-white border border-slate-200 rounded-lg p-6">
-                <h3 className="font-bold text-slate-900 mb-2 flex items-center">
-                  <HelpCircle className="h-5 w-5 text-blue-600 mr-2" />
-                  Why do California retirees choose Anthem 55+?
-                </h3>
-                <p className="text-slate-600">
-                  Nevada has no state income tax, and Anthem 55+ pricing often
-                  stretches California equity further than coastal metros. Many
-                  relocators compare Sun City Anthem and Solera remotely, then
-                  fly in for private dual-path tours with Dr. Jan.
-                </p>
-              </div>
-              <div className="bg-white border border-slate-200 rounded-lg p-6">
-                <h3 className="font-bold text-slate-900 mb-2 flex items-center">
-                  <HelpCircle className="h-5 w-5 text-blue-600 mr-2" />
-                  Can grandchildren visit or stay in 55+ communities?
-                </h3>
-                <p className="text-slate-600">
-                  Yes, most communities allow guests of any age to visit and
-                  stay temporarily (typically 30-90 days per year). However,
-                  children cannot be permanent residents. Each community has
-                  specific guest policies that Dr. Jan Duffy can explain.
-                </p>
-              </div>
+              {[
+                {
+                  q: "What are the age requirements for Anthem 55+ communities?",
+                  a: "Sun City Anthem typically requires at least one resident 55+ (HOPA 80% standard). Solera at Anthem is stricter — all residents 55+. Policies can change; Dr. Jan confirms the current occupancy rule for the village before you tour or offer.",
+                },
+                {
+                  q: "Should I choose Sun City Anthem or Solera at Anthem?",
+                  a: "Sun City Anthem is Del Webb resort scale (7,000+ homes) with more clubs and golf adjacency options. Solera is a smaller guard-gated 55+ alternative with its own dues and inventory rhythm. Dr. Jan runs side-by-side tours so you compare floor plans, dues, and lifestyle before you offer.",
+                },
+                {
+                  q: "What do HOA fees cover in Anthem 55+ communities?",
+                  a: "Anthem 55+ dues typically cover clubhouse access, pools, fitness, activities, landscaping, and exterior maintenance depending on the community. Golf memberships are often separate. Ask for live dues by village — Solera and Sun City Anthem are not interchangeable.",
+                },
+                {
+                  q: "Can I buy in an Anthem 55+ community if I'm under 55?",
+                  a: "Usually no for occupancy. Exceptions can include becoming 55 by close of escrow, or investor purchases occupied by 55+ residents — subject to each community's rules. Solera's all-residents-55+ rule is stricter than Sun City Anthem. Dr. Jan confirms eligibility before you write.",
+                },
+                {
+                  q: "Can grandchildren visit or stay in Anthem 55+ communities?",
+                  a: "Most Anthem 55+ communities allow guests of any age for temporary stays (often 30–90 days per year). Children cannot be permanent residents. Dr. Jan reviews the guest policy for the specific village you are considering.",
+                },
+                {
+                  q: "Why do California retirees move into Anthem 55+?",
+                  a: "Nevada has no state income tax, and Anthem 55+ pricing often stretches California equity further than coastal metros. Many relocators compare Sun City Anthem and Solera remotely first, then fly in for private dual-path tours with Dr. Jan.",
+                },
+              ].map((faq) => (
+                <div
+                  key={faq.q}
+                  className="bg-white border border-slate-200 rounded-lg p-6"
+                >
+                  <h3 className="font-bold text-slate-900 mb-2 flex items-center">
+                    <HelpCircle className="h-5 w-5 text-blue-600 mr-2" />
+                    {faq.q}
+                  </h3>
+                  <p className="text-slate-600">{faq.a}</p>
+                </div>
+              ))}
             </div>
           </section>
 
