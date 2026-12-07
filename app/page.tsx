@@ -202,9 +202,7 @@ export default function Home() {
                   className="mt-0.5 h-3 w-3 shrink-0 text-primary"
                   aria-hidden="true"
                 />
-                <span>
-                  Anthem, Henderson NV · Office {GBP_ADDRESS_FULL}
-                </span>
+                <span>Anthem, Henderson NV · Office {GBP_ADDRESS_FULL}</span>
               </p>
             </div>
           </section>

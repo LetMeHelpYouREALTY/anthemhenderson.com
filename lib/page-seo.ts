@@ -103,8 +103,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
             "Your consultation is a no-pressure conversation about your real estate goals. We'll discuss your timeline, budget, preferences, and answer any questions you have about the Anthem Henderson market. Whether you're buying, selling, or exploring options, I'll provide honest guidance tailored to your situation.",
         },
         {
-          question:
-            "Do I need to be pre-approved before scheduling a showing?",
+          question: "Do I need to be pre-approved before scheduling a showing?",
           answer:
             "For buyers, having a pre-approval letter strengthens your position, but it's not required for an initial consultation. I can connect you with trusted local lenders during our first meeting if you haven't started the financing process yet.",
         },

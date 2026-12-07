@@ -5,7 +5,11 @@ import Navbar from "@/components/layouts/Navbar";
 import Footer from "@/components/layouts/Footer";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import { createPageMetadata } from "@/lib/page-seo";
-import { GBP_ADDRESS_FULL, GBP_PHONE_DISPLAY, GBP_PHONE_TEL } from "@/lib/gbp-nap";
+import {
+  GBP_ADDRESS_FULL,
+  GBP_PHONE_DISPLAY,
+  GBP_PHONE_TEL,
+} from "@/lib/gbp-nap";
 import { officeInfo } from "@/lib/site-config";
 
 export const metadata = createPageMetadata("/neighborhoods/anthem-highlands");
@@ -150,7 +154,10 @@ export default function AnthemHighlandsPage() {
                 </Link>
               </div>
               <p className="mt-4 flex items-start gap-2 text-sm text-slate-500">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
+                <MapPin
+                  className="mt-0.5 h-4 w-4 shrink-0"
+                  aria-hidden="true"
+                />
                 {GBP_ADDRESS_FULL} · Open {officeInfo.hours.display}, 7 days
               </p>
             </div>
