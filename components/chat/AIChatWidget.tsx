@@ -99,7 +99,7 @@ export default function AIChatWidget({
           type="button"
           onClick={() => setIsOpen(true)}
           className="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 rounded-full border border-primary/40 bg-card/95 px-4 py-3 text-sm font-semibold text-foreground shadow-[0_12px_40px_rgba(0,0,0,0.45)] backdrop-blur-md transition hover:border-primary hover:bg-card"
-          aria-label="Open luxury chat"
+          aria-label="Ask Dr. Jan"
         >
           <span className="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-primary-foreground">
             <MessageCircle className="h-4 w-4" aria-hidden="true" />

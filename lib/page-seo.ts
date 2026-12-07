@@ -13,6 +13,7 @@ import {
   type BreadcrumbItem,
   type FAQItem,
 } from "@/lib/schema";
+import { generateRelatedLinksItemListSchema } from "@/lib/link-strategy";
 import { FAQ_DOMAIN_OVERRIDES, FAQ_BY_PAGE_TYPE } from "@/lib/faq-config";
 
 const BASE_URL = siteConfig.url;
@@ -607,6 +608,9 @@ export function buildPageSchemas(pathname: string): Record<string, unknown> {
   if (seo.faqs && seo.faqs.length > 0) {
     schemas.push(generateFAQSchema(seo.faqs));
   }
+
+  // Visible related-link cluster → ItemList for AEO/GEO entity crawl paths
+  schemas.push(generateRelatedLinksItemListSchema(seo.path, BASE_URL));
 
   return combineSchemas(...schemas);
 }

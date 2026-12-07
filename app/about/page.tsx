@@ -114,9 +114,35 @@ export default function AboutPage() {
               Meet Dr. Jan Duffy — Anthem Henderson REALTOR®
             </h1>
             <p className="text-xl text-slate-600">
-              Licensed since 2008. Hyper-focused on Anthem Henderson: village
-              matching, live floor-plan comps, 55+ dual-path tours, and Country
-              Club access — not generic valley brokerage.
+              Licensed since 2008 with the{" "}
+              <a
+                href="https://red.nv.gov/"
+                className="text-blue-700 underline-offset-2 hover:underline"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                Nevada Real Estate Division
+              </a>
+              . Affiliated with{" "}
+              <a
+                href="https://www.bhhs.com"
+                className="text-blue-700 underline-offset-2 hover:underline"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                Berkshire Hathaway HomeServices
+              </a>
+              . Hyper-focused on{" "}
+              <a
+                href="https://en.wikipedia.org/wiki/Henderson,_Nevada"
+                className="text-blue-700 underline-offset-2 hover:underline"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                Henderson, Nevada
+              </a>{" "}
+              Anthem villages: matching, live floor-plan comps, 55+ dual-path
+              tours, and Country Club access — not generic valley brokerage.
             </p>
           </div>
 
@@ -144,7 +170,7 @@ export default function AboutPage() {
                     Country Club, Highlands, Coventry, and Madeira Canyon — with
                     private showings and live comps on your timeline. My Anthem
                     work includes 55+ Del Webb paths, foothill single-family,
-                    and relocations—particularly for California families seeking
+                    and relocations—particularly for California buyers seeking
                     Nevada's tax advantages.
                   </p>
                   <p>

@@ -103,7 +103,7 @@ export default function Home() {
                 fill
                 priority
                 sizes="100vw"
-                className="object-cover object-center motion-fade-in"
+                className="object-cover object-center"
               />
               <div
                 aria-hidden="true"
@@ -367,9 +367,25 @@ export default function Home() {
                     Explore Anthem
                   </h3>
                   <ul
-                    className="mt-4 flex flex-col gap-2 text-sm text-muted-foreground"
+                    className="mt-4 grid gap-2 text-sm text-muted-foreground sm:grid-cols-2"
                     role="list"
                   >
+                    <li>
+                      <Link
+                        href="/listings"
+                        className="text-primary hover:underline"
+                      >
+                        Anthem homes for sale (live MLS)
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        href="/neighborhoods"
+                        className="text-primary hover:underline"
+                      >
+                        Anthem neighborhoods guide
+                      </Link>
+                    </li>
                     <li>
                       <Link
                         href="/55-plus-communities/sun-city-anthem"
@@ -396,6 +412,14 @@ export default function Home() {
                     </li>
                     <li>
                       <Link
+                        href="/55-plus-communities"
+                        className="text-primary hover:underline"
+                      >
+                        All 55+ communities
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
                         href="/home-valuation"
                         className="text-primary hover:underline"
                       >
@@ -408,6 +432,38 @@ export default function Home() {
                         className="text-primary hover:underline"
                       >
                         Sell your Anthem Henderson home
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        href="/buyers"
+                        className="text-primary hover:underline"
+                      >
+                        Buyer representation in Anthem
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        href="/faq"
+                        className="text-primary hover:underline"
+                      >
+                        Anthem FAQ
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        href="/about"
+                        className="text-primary hover:underline"
+                      >
+                        About Dr. Jan Duffy
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        href="/market-report"
+                        className="text-primary hover:underline"
+                      >
+                        Anthem market report
                       </Link>
                     </li>
                   </ul>

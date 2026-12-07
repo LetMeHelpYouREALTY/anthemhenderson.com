@@ -283,6 +283,12 @@ export function generateLocalBusinessSchema() {
       "https://www.facebook.com/drjanduffy",
       "https://www.instagram.com/drjanduffy",
       "https://www.linkedin.com/in/drjanduffy",
+      "https://www.youtube.com/@drjanduffy",
+      "https://en.wikipedia.org/wiki/Henderson,_Nevada",
+      "https://en.wikipedia.org/wiki/Las_Vegas",
+      "https://www.cityofhenderson.com/",
+      "https://red.nv.gov/",
+      "https://www.bhhs.com",
     ],
   };
 }

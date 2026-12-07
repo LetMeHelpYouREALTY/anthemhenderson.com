@@ -161,6 +161,7 @@ export function generateRealEstateAgentSchema() {
       recognizedBy: {
         "@type": "Organization",
         name: "Nevada Real Estate Division",
+        url: "https://red.nv.gov/",
       },
       validIn: {
         "@type": "State",
@@ -168,7 +169,14 @@ export function generateRealEstateAgentSchema() {
       },
       identifier: agentInfo.license,
     },
-    sameAs: Object.values(socialProfiles),
+    sameAs: [
+      ...Object.values(socialProfiles),
+      "https://en.wikipedia.org/wiki/Henderson,_Nevada",
+      "https://en.wikipedia.org/wiki/Las_Vegas",
+      "https://www.cityofhenderson.com/",
+      "https://red.nv.gov/",
+      "https://www.bhhs.com",
+    ],
     parentOrganization: {
       "@type": "Organization",
       "@id": `${BASE_URL}#parent-organization`,

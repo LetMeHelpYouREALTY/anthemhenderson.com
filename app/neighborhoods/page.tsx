@@ -177,6 +177,83 @@ export default function NeighborhoodsPage() {
             </div>
           </section>
 
+          <section
+            aria-labelledby="valley-context-heading"
+            className="mb-16 max-w-5xl mx-auto"
+          >
+            <h2
+              id="valley-context-heading"
+              className="text-2xl font-bold text-slate-900 mb-3 text-center"
+            >
+              Greater Las Vegas context around Anthem
+            </h2>
+            <p className="text-center text-slate-600 mb-8 max-w-2xl mx-auto">
+              Compare Anthem Henderson villages with nearby markets buyers also
+              tour — each link opens a dedicated neighborhood guide.
+            </p>
+            <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {[
+                {
+                  href: "/neighborhoods/henderson",
+                  label: "Henderson real estate",
+                },
+                {
+                  href: "/neighborhoods/summerlin",
+                  label: "Summerlin homes",
+                },
+                {
+                  href: "/neighborhoods/green-valley",
+                  label: "Green Valley homes",
+                },
+                {
+                  href: "/neighborhoods/the-ridges",
+                  label: "The Ridges luxury homes",
+                },
+                {
+                  href: "/neighborhoods/southern-highlands",
+                  label: "Southern Highlands homes",
+                },
+                {
+                  href: "/neighborhoods/inspirada",
+                  label: "Inspirada homes",
+                },
+                {
+                  href: "/neighborhoods/mountains-edge",
+                  label: "Mountain’s Edge homes",
+                },
+                {
+                  href: "/neighborhoods/centennial-hills",
+                  label: "Centennial Hills homes",
+                },
+                {
+                  href: "/neighborhoods/skye-canyon",
+                  label: "Skye Canyon homes",
+                },
+                {
+                  href: "/neighborhoods/north-las-vegas",
+                  label: "North Las Vegas homes",
+                },
+                {
+                  href: "/listings",
+                  label: "Live MLS listings",
+                },
+                {
+                  href: "/55-plus-communities",
+                  label: "55+ communities hub",
+                },
+              ].map((item) => (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    className="block rounded-lg border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-blue-700 hover:border-blue-300 hover:bg-blue-50 transition-colors"
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+
           <section className="mb-16 max-w-4xl mx-auto">
             <div className="bg-slate-50 rounded-lg p-8">
               <blockquote className="text-lg text-slate-700 italic mb-4">
