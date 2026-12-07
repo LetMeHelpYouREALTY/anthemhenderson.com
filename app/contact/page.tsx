@@ -14,9 +14,10 @@ import {
   Shield,
 } from "lucide-react";
 import CalendlyWidget from "@/components/calendly/CalendlyWidget";
+import OfficeLocationBlock from "@/components/shared/OfficeLocationBlock";
 import Link from "next/link";
 import { officeInfo } from "@/lib/site-config";
-import { gbpRealEstateAgentNode } from "@/lib/gbp-nap";
+import { GBP_ADDRESS_FULL, gbpRealEstateAgentNode } from "@/lib/gbp-nap";
 
 export const metadata = createPageMetadata("/contact");
 
@@ -106,8 +107,11 @@ export default function ContactPage() {
                     <h3 className="font-semibold text-slate-900 mb-1">
                       Office address
                     </h3>
-                    <p className="text-sm text-slate-600">
-                      See the footer for the full office address.
+                    <p className="text-slate-700 font-medium">
+                      {GBP_ADDRESS_FULL}
+                    </p>
+                    <p className="text-sm text-slate-500 mt-1">
+                      Matches verified Google Business Profile
                     </p>
                   </div>
                 </div>
@@ -127,6 +131,11 @@ export default function ContactPage() {
                   </div>
                 </div>
               </div>
+
+              <OfficeLocationBlock
+                actionsOnly
+                className="mb-8 rounded-xl border border-slate-200 bg-white p-4"
+              />
 
               {/* Credentials */}
               <div className="p-4 bg-blue-50 rounded-lg">
