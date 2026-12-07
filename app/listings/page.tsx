@@ -92,6 +92,7 @@ const priceRanges = [
 const neighborhoods = [
   {
     name: "Sun City Anthem",
+    href: "/55-plus-communities/sun-city-anthem",
     description:
       "Del Webb 55+ resort scale inside Anthem — floor-plan comps drive pricing",
     medianPrice: "Call comps",
@@ -99,6 +100,7 @@ const neighborhoods = [
   },
   {
     name: "Solera at Anthem",
+    href: "/55-plus-communities/solera-anthem",
     description:
       "Smaller guard-gated 55+ alternative with its own dues and inventory rhythm",
     medianPrice: "Call comps",
@@ -106,6 +108,7 @@ const neighborhoods = [
   },
   {
     name: "Anthem Country Club",
+    href: "/neighborhoods/anthem-country-club",
     description:
       "24/7 guard-gated golf estates — membership and dues-aware offer strategy",
     medianPrice: "Luxury",
@@ -113,6 +116,7 @@ const neighborhoods = [
   },
   {
     name: "Anthem Highlands",
+    href: "/neighborhoods/anthem-highlands",
     description:
       "Foothill single-family where elevation and ridge orientation set premiums",
     medianPrice: "Call comps",
@@ -120,6 +124,7 @@ const neighborhoods = [
   },
   {
     name: "Anthem Coventry",
+    href: "/neighborhoods/anthem-highlands",
     description:
       "Established foothill streets for buyers who want Anthem without 55+ rules",
     medianPrice: "Call comps",
@@ -127,6 +132,7 @@ const neighborhoods = [
   },
   {
     name: "Madeira Canyon",
+    href: "/neighborhoods/anthem-highlands",
     description: "Trail-adjacent gated options inside the Anthem master plan",
     medianPrice: "Call comps",
     daysOnMarket: "Live",
@@ -274,9 +280,10 @@ export default function ListingsPage() {
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {neighborhoods.map((neighborhood) => (
-                <div
+                <Link
                   key={neighborhood.name}
-                  className="bg-white border border-slate-200 rounded-lg p-6 hover:shadow-lg transition-shadow"
+                  href={neighborhood.href}
+                  className="bg-white border border-slate-200 rounded-lg p-6 hover:shadow-lg transition-shadow block"
                 >
                   <h3 className="font-bold text-lg text-slate-900 mb-2">
                     {neighborhood.name}
@@ -298,7 +305,7 @@ export default function ListingsPage() {
                       </strong>
                     </span>
                   </div>
-                </div>
+                </Link>
               ))}
             </div>
             <div className="text-center mt-8">

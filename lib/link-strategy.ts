@@ -54,7 +54,14 @@ export const FOOTER_LINK_COLUMNS: LinkCluster[] = [
       { href: "/listings", label: "Anthem homes for sale" },
       { href: "/neighborhoods", label: "Anthem neighborhoods" },
       { href: "/neighborhoods/henderson", label: "Henderson real estate" },
-      { href: "/luxury-homes", label: "Anthem Country Club homes" },
+      {
+        href: "/neighborhoods/anthem-country-club",
+        label: "Anthem Country Club homes",
+      },
+      {
+        href: "/neighborhoods/anthem-highlands",
+        label: "Anthem Highlands homes",
+      },
       {
         href: "/55-plus-communities/sun-city-anthem",
         label: "Sun City Anthem",
@@ -117,6 +124,14 @@ export const FOOTER_LINK_COLUMNS: LinkCluster[] = [
 ];
 
 const NEIGHBORHOOD_LINKS: SiteLink[] = [
+  {
+    href: "/neighborhoods/anthem-highlands",
+    label: "Anthem Highlands homes",
+  },
+  {
+    href: "/neighborhoods/anthem-country-club",
+    label: "Anthem Country Club homes",
+  },
   { href: "/neighborhoods/henderson", label: "Henderson neighborhoods" },
   { href: "/neighborhoods/summerlin", label: "Summerlin homes" },
   { href: "/neighborhoods/green-valley", label: "Green Valley homes" },
@@ -207,8 +222,14 @@ const ANTHEM_CORE: SiteLink[] = [
     href: "/55-plus-communities/solera-anthem",
     label: "Solera at Anthem homes",
   },
-  { href: "/luxury-homes", label: "Anthem Country Club" },
-  { href: "/neighborhoods/henderson", label: "Henderson Anthem guide" },
+  {
+    href: "/neighborhoods/anthem-country-club",
+    label: "Anthem Country Club",
+  },
+  {
+    href: "/neighborhoods/anthem-highlands",
+    label: "Anthem Highlands",
+  },
   { href: "/home-valuation", label: "Anthem home valuation" },
   { href: "/faq", label: "Anthem FAQs" },
   { href: "/contact", label: "Contact Dr. Jan" },

@@ -165,9 +165,9 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
         "Dr. Jan specializes in relocation buyers. She conducts live video tours, sends detailed neighborhood comparisons, and can represent you through the entire process remotely if needed. Most relocation clients close without ever physically visiting until moving day.",
     },
     {
-      question: "Is Las Vegas a good place to raise a family?",
+      question: "What lifestyle amenities do Henderson and Summerlin offer?",
       answer:
-        "Absolutely — especially in master-planned communities. Summerlin, Henderson, and North Las Vegas have excellent parks, rec centers, and nearby public schools. The cost of living advantage means families can afford more space and better neighborhoods than they could in California or the Pacific Northwest.",
+        "Master-planned communities across Henderson and Summerlin include parks, recreation centers, trail networks, and golf. Compared with many California metros, buyers often stretch equity further into square footage and lot size — Dr. Jan maps exact Anthem village tradeoffs against your budget.",
     },
     {
       question: "What hidden costs should I know about moving to Nevada?",
