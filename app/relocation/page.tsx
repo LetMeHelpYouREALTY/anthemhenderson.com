@@ -245,11 +245,10 @@ export default function RelocationPage() {
             </div>
             <div className="text-center mt-8">
               <Link
-                href="/neighborhoods/henderson"
+                href="/neighborhoods"
                 className="text-blue-600 hover:text-blue-700 font-semibold inline-flex items-center"
               >
-                Explore Henderson / Anthem Guide{" "}
-                <ArrowRight className="h-4 w-4 ml-2" />
+                Explore Anthem villages <ArrowRight className="h-4 w-4 ml-2" />
               </Link>
             </div>
           </section>

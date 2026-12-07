@@ -36,6 +36,7 @@ const luxurySchema = {
 const luxuryNeighborhoods = [
   {
     name: "Anthem Country Club",
+    href: "/neighborhoods/anthem-country-club",
     location: "Anthem Henderson",
     priceRange: "Call for live comps",
     description:
@@ -49,6 +50,7 @@ const luxuryNeighborhoods = [
   },
   {
     name: "Anthem Highlands Estates",
+    href: "/neighborhoods/anthem-highlands",
     location: "Anthem Henderson",
     priceRange: "Call for live comps",
     description:
@@ -57,6 +59,7 @@ const luxuryNeighborhoods = [
   },
   {
     name: "Madeira Canyon",
+    href: "/neighborhoods/madeira-canyon",
     location: "Anthem Henderson",
     priceRange: "Call for live comps",
     description:
@@ -96,6 +99,7 @@ const luxuryNeighborhoods = [
   },
   {
     name: "Solera Premium Lots",
+    href: "/55-plus-communities/solera-anthem",
     location: "Anthem Henderson",
     priceRange: "Call for live comps",
     description:
@@ -286,7 +290,16 @@ export default function LuxuryHomesPage() {
                   <div className="flex justify-between items-start mb-3">
                     <div>
                       <h3 className="font-bold text-lg text-slate-900">
-                        {neighborhood.name}
+                        {"href" in neighborhood && neighborhood.href ? (
+                          <Link
+                            href={neighborhood.href}
+                            className="hover:text-blue-700"
+                          >
+                            {neighborhood.name}
+                          </Link>
+                        ) : (
+                          neighborhood.name
+                        )}
                       </h3>
                       <p className="text-sm text-slate-500">
                         {neighborhood.location}

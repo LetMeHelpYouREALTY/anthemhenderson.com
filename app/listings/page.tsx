@@ -124,7 +124,7 @@ const neighborhoods = [
   },
   {
     name: "Anthem Coventry",
-    href: "/neighborhoods/anthem-highlands",
+    href: "/neighborhoods/anthem-coventry",
     description:
       "Established foothill streets for buyers who want Anthem without 55+ rules",
     medianPrice: "Call comps",
@@ -132,7 +132,7 @@ const neighborhoods = [
   },
   {
     name: "Madeira Canyon",
-    href: "/neighborhoods/anthem-highlands",
+    href: "/neighborhoods/madeira-canyon",
     description: "Trail-adjacent gated options inside the Anthem master plan",
     medianPrice: "Call comps",
     daysOnMarket: "Live",

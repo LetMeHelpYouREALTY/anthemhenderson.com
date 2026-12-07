@@ -171,24 +171,31 @@ export default function AnthemHighlandsPage() {
             <p className="text-slate-600">
               Also compare{" "}
               <Link
+                href="/neighborhoods/anthem-coventry"
+                className="font-semibold text-blue-600 hover:underline"
+              >
+                Anthem Coventry
+              </Link>
+              ,{" "}
+              <Link
+                href="/neighborhoods/madeira-canyon"
+                className="font-semibold text-blue-600 hover:underline"
+              >
+                Madeira Canyon
+              </Link>
+              ,{" "}
+              <Link
                 href="/neighborhoods/anthem-country-club"
                 className="font-semibold text-blue-600 hover:underline"
               >
                 Anthem Country Club
               </Link>
-              ,{" "}
+              , and{" "}
               <Link
                 href="/55-plus-communities/sun-city-anthem"
                 className="font-semibold text-blue-600 hover:underline"
               >
                 Sun City Anthem
-              </Link>
-              , and{" "}
-              <Link
-                href="/55-plus-communities/solera-anthem"
-                className="font-semibold text-blue-600 hover:underline"
-              >
-                Solera at Anthem
               </Link>
               .
             </p>

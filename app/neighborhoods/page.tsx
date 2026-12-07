@@ -72,22 +72,38 @@ const anthemVillages = [
     imageAlt: "Anthem Highlands foothill homes overlooking Henderson",
   },
   {
-    name: "Coventry & Madeira Canyon",
-    href: "/neighborhoods/anthem-highlands",
+    name: "Anthem Coventry",
+    href: "/neighborhoods/anthem-coventry",
     medianPrice: "Live comps",
     description:
-      "Anthem move-up villages — trail access, cul-de-sac inventory, and comps by lot position inside the master plan.",
+      "Established Anthem move-up streets — foothill and valley views with comps by lot position inside the master plan.",
     highlights: [
-      "Move-up villages",
-      "Trail access",
+      "Move-up streets",
+      "Foothill views",
       "Cul-de-sac inventory",
       "Anthem HOA map",
     ],
     image: "/images/neighborhoods/anthem-listings-h2.jpg",
-    imageAlt: "Anthem Henderson residential street with mountain backdrop",
+    imageAlt: "Anthem Coventry residential street with mountain backdrop",
+  },
+  {
+    name: "Madeira Canyon",
+    href: "/neighborhoods/madeira-canyon",
+    medianPrice: "Live comps",
+    description:
+      "Trail-adjacent Anthem options with gated and open-street sections — gate status mapped before every tour.",
+    highlights: [
+      "Trail adjacency",
+      "Gated options",
+      "Foothill setting",
+      "Village matching",
+    ],
+    image: "/images/neighborhoods/anthem-listings-h2.jpg",
+    imageAlt: "Madeira Canyon Anthem foothill homes near desert trails",
   },
 ];
 
+/** Closest compare set only — distant valley pages stay live but off primary crawl hubs. */
 const valleyContextLinks = [
   { href: "/neighborhoods/henderson", label: "Henderson real estate" },
   { href: "/neighborhoods/summerlin", label: "Summerlin homes" },
@@ -98,10 +114,6 @@ const valleyContextLinks = [
     label: "Southern Highlands homes",
   },
   { href: "/neighborhoods/inspirada", label: "Inspirada homes" },
-  { href: "/neighborhoods/mountains-edge", label: "Mountain’s Edge homes" },
-  { href: "/neighborhoods/centennial-hills", label: "Centennial Hills homes" },
-  { href: "/neighborhoods/skye-canyon", label: "Skye Canyon homes" },
-  { href: "/neighborhoods/north-las-vegas", label: "North Las Vegas homes" },
   { href: "/listings", label: "Live MLS listings" },
   { href: "/55-plus-communities", label: "55+ communities hub" },
 ];
