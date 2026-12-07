@@ -154,9 +154,6 @@ export default function NeighborhoodsPage() {
             <h1 className="max-w-3xl text-4xl font-bold tracking-tight text-white md:text-5xl lg:text-6xl">
               Anthem Henderson Neighborhoods
             </h1>
-              <p className="mt-3 text-sm font-semibold text-white/75">
-                Berkshire Hathaway HomeServices Nevada Properties
-              </p>
             <p className="mt-4 max-w-2xl text-lg text-white/90">
               Six villages. One master plan. Dr. Jan Duffy matches you to the
               right Anthem street — Sun City, Solera, Country Club, Highlands,

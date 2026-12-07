@@ -158,9 +158,6 @@ export default function Home() {
                 Anthem Henderson Homes — Bought and Sold with Local Village
                 Expertise
               </h1>
-              <p className="motion-fade-up mt-3 text-sm font-semibold text-white/75">
-                Berkshire Hathaway HomeServices Nevada Properties
-              </p>
               <p
                 data-speakable
                 className="motion-fade-up motion-delay-2 mt-4 max-w-2xl text-pretty text-base leading-relaxed text-white/85 sm:text-lg"
