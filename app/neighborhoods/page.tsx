@@ -43,7 +43,7 @@ const anthemVillages = [
   },
   {
     name: "Anthem Country Club",
-    href: "/luxury-homes",
+    href: "/neighborhoods/anthem-country-club",
     medianPrice: "Estate comps",
     description:
       "Guard-gated golf estates — membership options, cul-de-sac premiums, and offer strategy that matches ACC dues reality.",
@@ -58,10 +58,10 @@ const anthemVillages = [
   },
   {
     name: "Anthem Highlands",
-    href: "/neighborhoods/henderson",
+    href: "/neighborhoods/anthem-highlands",
     medianPrice: "Live comps",
     description:
-      "Foothill family homes with McCullough views — lot position and elevation swing pricing more than valley averages.",
+      "Foothill single-family homes with McCullough views — lot position and elevation swing pricing more than valley averages.",
     highlights: [
       "Foothill lots",
       "View premiums",
@@ -73,12 +73,12 @@ const anthemVillages = [
   },
   {
     name: "Coventry & Madeira Canyon",
-    href: "/neighborhoods/henderson",
+    href: "/neighborhoods/anthem-highlands",
     medianPrice: "Live comps",
     description:
-      "Anthem family villages for move-up buyers — trail access, cul-de-sac inventory, and comps by lot position.",
+      "Anthem move-up villages — trail access, cul-de-sac inventory, and comps by lot position inside the master plan.",
     highlights: [
-      "Family villages",
+      "Move-up villages",
       "Trail access",
       "Cul-de-sac inventory",
       "Anthem HOA map",

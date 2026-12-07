@@ -196,39 +196,45 @@ export default function ContactPage() {
             </div>
           </div>
 
-          {/* Service Areas Section */}
+          {/* Anthem villages */}
           <section className="max-w-5xl mx-auto mt-16">
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Areas We Serve
+              Anthem Henderson Villages
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Dr. Jan Duffy provides expert real estate services throughout the
-              Las Vegas Valley. Whether you're buying, selling, or investing in
-              any of these communities, contact us for personalized guidance.
+              Start inside Anthem — then compare nearby Henderson nodes only if
+              the floor plan or budget needs a wider set.
             </p>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
               {[
-                "Las Vegas",
-                "Henderson",
-                "Summerlin",
-                "Green Valley",
-                "North Las Vegas",
-                "Southern Highlands",
-                "Skye Canyon",
-                "Centennial Hills",
-                "The Ridges",
-                "Inspirada",
-                "Mountains Edge",
-                "Spring Valley",
+                {
+                  label: "Sun City Anthem",
+                  href: "/55-plus-communities/sun-city-anthem",
+                },
+                {
+                  label: "Solera at Anthem",
+                  href: "/55-plus-communities/solera-anthem",
+                },
+                {
+                  label: "Anthem Country Club",
+                  href: "/neighborhoods/anthem-country-club",
+                },
+                {
+                  label: "Anthem Highlands",
+                  href: "/neighborhoods/anthem-highlands",
+                },
+                { label: "Anthem listings", href: "/listings" },
+                { label: "All neighborhoods", href: "/neighborhoods" },
               ].map((area) => (
-                <div
-                  key={area}
+                <Link
+                  key={area.href + area.label}
+                  href={area.href}
                   className="bg-slate-50 rounded-lg p-3 text-center hover:bg-blue-50 transition-colors"
                 >
                   <span className="text-slate-700 font-medium text-sm">
-                    {area}
+                    {area.label}
                   </span>
-                </div>
+                </Link>
               ))}
             </div>
           </section>
@@ -271,7 +277,7 @@ export default function ContactPage() {
               {[
                 {
                   q: "What should I expect during my first consultation?",
-                  a: "Your consultation is a no-pressure conversation about your real estate goals. We'll discuss your timeline, budget, preferences, and answer any questions you have about the Las Vegas market. Whether you're buying, selling, or exploring options, I'll provide honest guidance tailored to your situation.",
+                  a: "Your consultation is a no-pressure conversation about your real estate goals. We'll discuss your timeline, budget, preferences, and answer any questions you have about the Anthem Henderson market. Whether you're buying, selling, or exploring options, I'll provide honest guidance tailored to your situation.",
                 },
                 {
                   q: "Do I need to be pre-approved before scheduling a showing?",
@@ -279,7 +285,7 @@ export default function ContactPage() {
                 },
                 {
                   q: "How quickly can you respond to inquiries?",
-                  a: "I typically respond to calls, texts, and emails within 2 hours during business hours (8am-8pm daily). For urgent matters, calling or texting (702) 500-0453 is the fastest way to reach me.",
+                  a: "I typically respond to calls, texts, and emails within 2 hours during business hours (8:00 AM-8:00 PM daily). For urgent matters, calling or texting (702) 500-0453 is the fastest way to reach me. Office: 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134.",
                 },
                 {
                   q: "Do you charge for consultations?",

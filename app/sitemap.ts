@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     if (
       path.startsWith("/55-plus-communities/sun-city-anthem") ||
       path.startsWith("/55-plus-communities/solera-anthem") ||
+      path.startsWith("/neighborhoods/anthem-") ||
       path === "/listings" ||
       path === "/contact" ||
       path === "/buyers" ||
@@ -41,10 +42,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return "monthly";
   };
 
+  // Content refresh stamp for this Anthem enhance pass (America/Los_Angeles)
+  const lastModified = new Date("2026-12-07T13:00:00-08:00");
+
   return getAllSeoPaths()
     .filter((path) => path !== "/security-policy")
     .map((path) => ({
       url: path === "/" ? baseUrl : `${baseUrl}${path}`,
+      lastModified,
       changeFrequency: changeFor(path),
       priority: priorityFor(path),
     }));

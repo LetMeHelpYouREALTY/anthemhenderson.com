@@ -95,12 +95,28 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Call or text ${PHONE} to buy or sell in Anthem Henderson. Office: ${officeInfo.address.full}.`,
     crumbs({ name: "Contact", url: "/contact" }),
     {
+      // Must match visible FAQs on app/contact/page.tsx
       faqs: [
         {
-          question: "How do I reach Dr. Jan Duffy?",
-          answer: `Call or text ${PHONE}. She answers her own phone. Office visits at ${officeInfo.address.full}, open 7 days a week 8am–8pm.`,
+          question: "What should I expect during my first consultation?",
+          answer:
+            "Your consultation is a no-pressure conversation about your real estate goals. We'll discuss your timeline, budget, preferences, and answer any questions you have about the Anthem Henderson market. Whether you're buying, selling, or exploring options, I'll provide honest guidance tailored to your situation.",
         },
-        ...anthemFaqs.slice(0, 2),
+        {
+          question:
+            "Do I need to be pre-approved before scheduling a showing?",
+          answer:
+            "For buyers, having a pre-approval letter strengthens your position, but it's not required for an initial consultation. I can connect you with trusted local lenders during our first meeting if you haven't started the financing process yet.",
+        },
+        {
+          question: "How quickly can you respond to inquiries?",
+          answer: `I typically respond to calls, texts, and emails within 2 hours during business hours (${officeInfo.hours.display} daily). For urgent matters, calling or texting ${PHONE} is the fastest way to reach me. Office: ${officeInfo.address.full}.`,
+        },
+        {
+          question: "Do you charge for consultations?",
+          answer:
+            "No. Initial consultations are always free and without obligation. Whether you're ready to move forward or just exploring your options, there's never any pressure.",
+        },
       ],
     },
   ),
@@ -109,7 +125,64 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     "Anthem Henderson Real Estate FAQ",
     `Answers about buying and selling in Anthem Henderson — HOAs, Sun City Anthem vs Solera, pricing, and working with Dr. Jan Duffy.`,
     crumbs({ name: "FAQ", url: "/faq" }),
-    { faqs: anthemFaqs },
+    // Page emits full FAQPage JSON-LD from visible categories — avoid duplicate schema
+    { faqs: [] },
+  ),
+  "/neighborhoods/anthem-highlands": page(
+    "/neighborhoods/anthem-highlands",
+    "Anthem Highlands Homes for Sale | Henderson Foothills",
+    `Anthem Highlands realtor guide — foothill single-family comps, ridge views, and village matching inside Anthem Henderson. Call ${PHONE}.`,
+    crumbs(
+      { name: "Neighborhoods", url: "/neighborhoods" },
+      { name: "Anthem Highlands", url: "/neighborhoods/anthem-highlands" },
+    ),
+    {
+      keywords: [
+        "Anthem Highlands homes",
+        "Anthem Henderson foothills",
+        "Henderson single family homes",
+      ],
+      geoFocus: "Anthem Highlands, Henderson NV",
+      faqs: [
+        {
+          question: "Where is Anthem Highlands in Henderson?",
+          answer:
+            "Anthem Highlands sits inside the Anthem master plan on the McCullough Range foothills in Henderson, NV — south of the Las Vegas Strip and east of the Anthem Country Club golf spine.",
+        },
+        {
+          question: "How do Highlands homes price versus Sun City Anthem?",
+          answer:
+            "Highlands is non-55+ single-family inventory. Pricing turns on elevation, ridge orientation, lot size, and updates — not Del Webb floor-plan tables. Dr. Jan pulls live street-level comps before you offer.",
+        },
+        {
+          question:
+            "Should I compare Highlands with Coventry or Madeira Canyon?",
+          answer:
+            "Yes. Coventry and Madeira Canyon sit in the same Anthem footprint with different HOA maps, trail access, and gated options. Village matching first saves wasted tours.",
+        },
+      ],
+    },
+  ),
+  "/neighborhoods/anthem-country-club": page(
+    "/neighborhoods/anthem-country-club",
+    "Anthem Country Club Homes | Guard-Gated Golf Estates",
+    `Anthem Country Club homes — guard-gated golf estates, membership-aware offers, and private showings with ${BRAND}. Call ${PHONE}.`,
+    crumbs(
+      { name: "Neighborhoods", url: "/neighborhoods" },
+      {
+        name: "Anthem Country Club",
+        url: "/neighborhoods/anthem-country-club",
+      },
+    ),
+    {
+      keywords: [
+        "Anthem Country Club homes",
+        "Anthem golf estates",
+        "guard gated Henderson luxury",
+      ],
+      geoFocus: "Anthem Country Club, Henderson NV",
+      faqs: luxuryFaqs.slice(0, 3),
+    },
   ),
   "/listings": page(
     "/listings",

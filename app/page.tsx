@@ -180,7 +180,6 @@ export default function Home() {
                 >
                   View Anthem Listings
                 </a>
-                <OpenChatButton className="inline-flex h-10 items-center justify-center rounded-lg border border-white/40 bg-black/20 px-4 text-sm font-medium text-white backdrop-blur-sm transition-colors hover:bg-white/10" />
                 <a
                   href="tel:+17025000453"
                   className="inline-flex h-10 items-center justify-center gap-2 rounded-lg border border-white/40 bg-black/20 px-4 text-sm font-medium text-white backdrop-blur-sm transition-colors hover:bg-white/10"
@@ -188,10 +187,24 @@ export default function Home() {
                   <Phone className="h-4 w-4" aria-hidden="true" />
                   Call (702) 500-0453
                 </a>
+                <Link
+                  href="/contact"
+                  className="inline-flex h-10 items-center justify-center rounded-lg border border-white/40 bg-black/20 px-4 text-sm font-medium text-white backdrop-blur-sm transition-colors hover:bg-white/10"
+                >
+                  Book a consult
+                </Link>
               </div>
-              <p className="mt-5 inline-flex items-center gap-2 text-xs text-white/70">
-                <MapPin className="h-3 w-3 text-primary" aria-hidden="true" />
-                Anthem, Henderson NV — McCullough Range foothills
+              <p className="mt-4">
+                <OpenChatButton className="inline-flex h-9 items-center justify-center rounded-lg px-3 text-xs font-medium text-white/80 underline-offset-2 hover:text-white hover:underline" />
+              </p>
+              <p className="mt-5 inline-flex items-start gap-2 text-xs text-white/70">
+                <MapPin
+                  className="mt-0.5 h-3 w-3 shrink-0 text-primary"
+                  aria-hidden="true"
+                />
+                <span>
+                  Anthem, Henderson NV · Office {GBP_ADDRESS_FULL}
+                </span>
               </p>
             </div>
           </section>
@@ -314,7 +327,10 @@ export default function Home() {
                     Anthem sub-community map
                   </h3>
                   <div className="mt-4 grid gap-4 sm:grid-cols-2">
-                    <div className="relative overflow-hidden rounded-xl border border-border">
+                    <Link
+                      href="/55-plus-communities/sun-city-anthem"
+                      className="relative overflow-hidden rounded-xl border border-border transition-colors hover:border-primary"
+                    >
                       <div className="relative aspect-[16/10]">
                         <Image
                           src="/images/neighborhoods/anthem-55plus-h3.jpg"
@@ -333,8 +349,11 @@ export default function Home() {
                           recreation centers, golf, pickleball, and clubs.
                         </p>
                       </div>
-                    </div>
-                    <div className="relative overflow-hidden rounded-xl border border-border">
+                    </Link>
+                    <Link
+                      href="/neighborhoods/anthem-highlands"
+                      className="relative overflow-hidden rounded-xl border border-border transition-colors hover:border-primary"
+                    >
                       <div className="relative aspect-[16/10]">
                         <Image
                           src="/images/neighborhoods/anthem-highlands-h3.jpg"
@@ -346,25 +365,30 @@ export default function Home() {
                       </div>
                       <div className="p-4">
                         <p className="text-sm font-semibold text-foreground">
-                          Highlands, Coventry &amp; Madeira
+                          Anthem Highlands
                         </p>
                         <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                           Foothill single-family streets with valley and ridge
-                          views; Madeira Canyon adds trail-adjacent gated
-                          options.
+                          views; compare Coventry and Madeira Canyon next.
                         </p>
                       </div>
-                    </div>
+                    </Link>
                   </div>
                   <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-                    <strong className="text-foreground">
+                    <Link
+                      href="/55-plus-communities/solera-anthem"
+                      className="font-semibold text-foreground underline-offset-2 hover:underline"
+                    >
                       Solera at Anthem
-                    </strong>{" "}
+                    </Link>{" "}
                     — smaller guard-gated 55+ alternative with a more intimate
                     clubhouse set.{" "}
-                    <strong className="text-foreground">
+                    <Link
+                      href="/neighborhoods/anthem-country-club"
+                      className="font-semibold text-foreground underline-offset-2 hover:underline"
+                    >
                       Anthem Country Club
-                    </strong>{" "}
+                    </Link>{" "}
                     — 24/7 guard-gated luxury golf with custom and semi-custom
                     estates.
                   </p>
