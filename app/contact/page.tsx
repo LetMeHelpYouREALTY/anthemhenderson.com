@@ -223,6 +223,14 @@ export default function ContactPage() {
                   label: "Anthem Highlands",
                   href: "/neighborhoods/anthem-highlands",
                 },
+                {
+                  label: "Anthem Coventry",
+                  href: "/neighborhoods/anthem-coventry",
+                },
+                {
+                  label: "Madeira Canyon",
+                  href: "/neighborhoods/madeira-canyon",
+                },
                 { label: "Anthem listings", href: "/listings" },
                 { label: "All neighborhoods", href: "/neighborhoods" },
               ].map((area) => (

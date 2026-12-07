@@ -170,6 +170,30 @@ export const anthemCommunities = [
       "Henderson location",
     ],
   },
+  {
+    name: "Anthem Coventry",
+    slug: "anthem-coventry",
+    description:
+      "Move-up foothill single-family streets with valley and ridge view premiums",
+    highlights: [
+      "Non-55+ Anthem SFR",
+      "Foothill views",
+      "Lot-position comps",
+      "Village matching",
+    ],
+  },
+  {
+    name: "Madeira Canyon",
+    slug: "madeira-canyon",
+    description:
+      "Trail-adjacent gated and open-street options inside the Anthem master plan",
+    highlights: [
+      "Trail adjacency",
+      "Gated options",
+      "Anthem HOA map",
+      "Private showings",
+    ],
+  },
 ];
 
 // Neighborhoods served

@@ -180,10 +180,17 @@ export default function AnthemCountryClubPage() {
               </Link>
               ,{" "}
               <Link
-                href="/luxury-homes"
+                href="/neighborhoods/anthem-coventry"
                 className="font-semibold text-blue-600 hover:underline"
               >
-                luxury Anthem homes
+                Anthem Coventry
+              </Link>
+              ,{" "}
+              <Link
+                href="/neighborhoods/madeira-canyon"
+                className="font-semibold text-blue-600 hover:underline"
+              >
+                Madeira Canyon
               </Link>
               , and{" "}
               <Link

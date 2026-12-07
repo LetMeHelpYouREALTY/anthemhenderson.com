@@ -63,6 +63,14 @@ export const FOOTER_LINK_COLUMNS: LinkCluster[] = [
         label: "Anthem Highlands homes",
       },
       {
+        href: "/neighborhoods/anthem-coventry",
+        label: "Anthem Coventry homes",
+      },
+      {
+        href: "/neighborhoods/madeira-canyon",
+        label: "Madeira Canyon homes",
+      },
+      {
         href: "/55-plus-communities/sun-city-anthem",
         label: "Sun City Anthem",
       },
@@ -123,10 +131,19 @@ export const FOOTER_LINK_COLUMNS: LinkCluster[] = [
   },
 ];
 
+/** Anthem-first neighborhood graph — distant valley pages kept live but off primary crawl paths. */
 const NEIGHBORHOOD_LINKS: SiteLink[] = [
   {
     href: "/neighborhoods/anthem-highlands",
     label: "Anthem Highlands homes",
+  },
+  {
+    href: "/neighborhoods/anthem-coventry",
+    label: "Anthem Coventry homes",
+  },
+  {
+    href: "/neighborhoods/madeira-canyon",
+    label: "Madeira Canyon homes",
   },
   {
     href: "/neighborhoods/anthem-country-club",
@@ -141,13 +158,6 @@ const NEIGHBORHOOD_LINKS: SiteLink[] = [
     label: "Southern Highlands homes",
   },
   { href: "/neighborhoods/inspirada", label: "Inspirada homes" },
-  { href: "/neighborhoods/mountains-edge", label: "Mountain’s Edge homes" },
-  { href: "/neighborhoods/centennial-hills", label: "Centennial Hills homes" },
-  { href: "/neighborhoods/skye-canyon", label: "Skye Canyon homes" },
-  {
-    href: "/neighborhoods/north-las-vegas",
-    label: "North Las Vegas homes",
-  },
 ];
 
 const PLUS_55_LINKS: SiteLink[] = [
@@ -229,6 +239,14 @@ const ANTHEM_CORE: SiteLink[] = [
   {
     href: "/neighborhoods/anthem-highlands",
     label: "Anthem Highlands",
+  },
+  {
+    href: "/neighborhoods/anthem-coventry",
+    label: "Anthem Coventry",
+  },
+  {
+    href: "/neighborhoods/madeira-canyon",
+    label: "Madeira Canyon",
   },
   { href: "/home-valuation", label: "Anthem home valuation" },
   { href: "/faq", label: "Anthem FAQs" },

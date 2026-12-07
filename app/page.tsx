@@ -53,7 +53,7 @@ const anthemServices = [
   {
     title: "Anthem village matching",
     body: "Map your lifestyle to the right village first — Sun City Anthem, Solera, Country Club, Highlands, Coventry, or Madeira Canyon — before you tour a single address.",
-    href: "/neighborhoods/henderson",
+    href: "/neighborhoods",
     image: "/images/neighborhoods/anthem-highlands-h3.jpg",
     imageAlt:
       "Anthem Highlands foothill homes overlooking the Henderson valley",
@@ -367,12 +367,34 @@ export default function Home() {
                         </p>
                         <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                           Foothill single-family streets with valley and ridge
-                          views; compare Coventry and Madeira Canyon next.
+                          views; compare{" "}
+                          <span className="font-medium text-foreground">
+                            Coventry
+                          </span>{" "}
+                          and{" "}
+                          <span className="font-medium text-foreground">
+                            Madeira Canyon
+                          </span>{" "}
+                          next.
                         </p>
                       </div>
                     </Link>
                   </div>
                   <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+                    <Link
+                      href="/neighborhoods/anthem-coventry"
+                      className="font-semibold text-foreground underline-offset-2 hover:underline"
+                    >
+                      Anthem Coventry
+                    </Link>{" "}
+                    and{" "}
+                    <Link
+                      href="/neighborhoods/madeira-canyon"
+                      className="font-semibold text-foreground underline-offset-2 hover:underline"
+                    >
+                      Madeira Canyon
+                    </Link>{" "}
+                    — foothill move-up streets and trail-adjacent options.{" "}
                     <Link
                       href="/55-plus-communities/solera-anthem"
                       className="font-semibold text-foreground underline-offset-2 hover:underline"
