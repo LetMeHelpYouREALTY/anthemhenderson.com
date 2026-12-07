@@ -69,31 +69,37 @@ const buyingSteps = [
 const neighborhoods = [
   {
     name: "Sun City Anthem",
+    href: "/55-plus-communities/sun-city-anthem",
     price: "Call comps",
     description: "Del Webb 55+ resort scale — 7,000+ homes",
   },
   {
     name: "Solera at Anthem",
+    href: "/55-plus-communities/solera-anthem",
     price: "Call comps",
     description: "Smaller guard-gated 55+ alternative",
   },
   {
     name: "Anthem Country Club",
+    href: "/luxury-homes",
     price: "Luxury",
     description: "24/7 guard-gated golf estates",
   },
   {
     name: "Anthem Highlands",
+    href: "/neighborhoods/henderson",
     price: "Call comps",
     description: "Foothill single-family with ridge views",
   },
   {
     name: "Anthem Coventry",
+    href: "/neighborhoods/henderson",
     price: "Call comps",
     description: "Established foothill neighborhood streets",
   },
   {
     name: "Madeira Canyon",
+    href: "/neighborhoods/henderson",
     price: "Call comps",
     description: "Trail-adjacent gated Anthem options",
   },
@@ -232,18 +238,16 @@ export default function BuyersPage() {
               Las Vegas Neighborhoods for Home Buyers
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Las Vegas offers diverse neighborhoods for every lifestyle and
-              budget. Whether you're seeking luxury estates in guard-gated
-              communities, family homes near nearby public schools, or
-              affordable new construction, Dr. Jan helps you find the perfect
-              neighborhood. Here's a quick guide to median prices and what each
-              area offers.
+              Start inside Anthem Henderson villages, then compare nearby
+              markets by square footage, amenities, commute times, and live
+              comps. Dr. Jan maps village fit before the first tour.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
               {neighborhoods.map((neighborhood) => (
-                <div
+                <Link
                   key={neighborhood.name}
-                  className="bg-white rounded-lg p-4 border border-slate-200"
+                  href={neighborhood.href}
+                  className="bg-white rounded-lg p-4 border border-slate-200 transition-colors hover:border-blue-300 hover:bg-blue-50/40"
                 >
                   <div className="flex justify-between items-center mb-2">
                     <h3 className="font-bold text-slate-900">
@@ -256,7 +260,7 @@ export default function BuyersPage() {
                   <p className="text-slate-600 text-sm">
                     {neighborhood.description}
                   </p>
-                </div>
+                </Link>
               ))}
             </div>
             <div className="text-center mt-6">
@@ -480,8 +484,8 @@ export default function BuyersPage() {
                   a: "The Las Vegas market is moderately competitive with 2.1 months of inventory—a slight seller's market. Well-priced homes in desirable areas like Summerlin and Henderson often receive multiple offers within the first week. Having a pre-approval and experienced agent gives you a significant advantage.",
                 },
                 {
-                  q: "What are the best neighborhoods for families in Las Vegas?",
-                  a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills are top choices for families, offering nearby public schools, parks, and community amenities. Dr. Jan can match you with the right neighborhood based on your priorities—schools, commute, budget, and lifestyle.",
+                  q: "Which Anthem villages should buyers compare first?",
+                  a: "Start with Sun City Anthem and Solera for 55+ paths, Anthem Country Club for guard-gated golf estates, and Highlands / Coventry / Madeira Canyon for foothill single-family. Dr. Jan maps square footage, dues, commute times, and live comps before you tour.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">

@@ -132,7 +132,7 @@ const faqCategories = [
       },
       {
         q: "How do I contact Dr. Jan Duffy?",
-        a: "Call or text (702) 500-0453 or email homes@heyberkshire.com. Office located at 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134.",
+        a: "Call or text (702) 500-0453 or email homes@heyberkshire.com. Office address is shown in the footer.",
       },
       {
         q: "What areas does Dr. Jan cover?",
@@ -154,9 +154,9 @@ const allFaqs = faqCategories.flatMap((category) =>
 const pageSchemas = combineSchemas(
   generateBreadcrumbSchema(breadcrumbs),
   generateWebPageSchema({
-    name: "Frequently Asked Questions | Berkshire Hathaway HomeServices Las Vegas",
+    name: "Frequently Asked Questions | Anthem Henderson",
     description:
-      "Comprehensive FAQ about Las Vegas real estate, buying, selling, investing, and working with Dr. Jan Duffy.",
+      "Comprehensive FAQ about Anthem Henderson real estate, buying, selling, investing, and working with Dr. Jan Duffy.",
     url: "/faq",
     dateModified: "2026-01-25",
   }),
@@ -181,7 +181,7 @@ export default function FAQPage() {
             </h1>
             <p className="text-xl text-slate-600">
               Everything you need to know about working with Dr. Jan Duffy in
-              Las Vegas
+              Anthem Henderson
             </p>
           </div>
 

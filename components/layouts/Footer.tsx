@@ -1,14 +1,25 @@
 import Image from "next/image";
 import Link from "next/link";
+import { headers } from "next/headers";
 import { Phone } from "lucide-react";
+import RelatedLinks from "@/components/seo/RelatedLinks";
 import { officeInfo, siteConfig } from "@/lib/site-config";
 import { GBP_PHONE_DISPLAY, GBP_WEBSITE } from "@/lib/gbp-nap";
+import { normalizePath } from "@/lib/page-seo";
+import {
+  ENTITY_OUTBOUND_LINKS,
+  FOOTER_LINK_COLUMNS,
+  SOCIAL_OUTBOUND_LINKS,
+} from "@/lib/link-strategy";
 
-export default function Footer() {
+export default async function Footer() {
   const currentYear = new Date().getFullYear();
+  const pathname = normalizePath((await headers()).get("x-pathname") || "/");
 
   return (
     <footer role="contentinfo">
+      <RelatedLinks pathname={pathname} />
+
       <div className="w-full border-y border-border bg-card/40">
         <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
           <div className="flex flex-col items-center gap-6 text-center sm:flex-row sm:justify-between sm:text-left">
@@ -16,7 +27,7 @@ export default function Footer() {
               <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-full border-[3px] border-primary">
                 <Image
                   src="/realty/dr-jan-duffy.jpg"
-                  alt="Dr. Jan Duffy, REALTOR®"
+                  alt="Dr. Jan Duffy, REALTOR® serving Anthem Henderson"
                   fill
                   sizes="80px"
                   className="object-cover"
@@ -56,9 +67,33 @@ export default function Footer() {
       </div>
 
       <div className="w-full bg-background">
-        <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6">
-          <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:justify-between sm:text-left">
-            <div className="flex flex-col gap-1">
+        <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+          <nav aria-label="Site sections" className="mb-10">
+            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              {FOOTER_LINK_COLUMNS.map((column) => (
+                <div key={column.id}>
+                  <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
+                    {column.title}
+                  </p>
+                  <ul className="mt-3 space-y-2">
+                    {column.links.map((link) => (
+                      <li key={`${column.id}-${link.href}`}>
+                        <Link
+                          href={link.href}
+                          className="text-sm text-foreground/90 transition-colors hover:text-primary"
+                        >
+                          {link.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </nav>
+
+          <div className="grid gap-6 border-t border-border pt-8 lg:grid-cols-[1.4fr_1fr]">
+            <div className="flex flex-col gap-2">
               <p className="text-sm font-semibold text-foreground">
                 Anthem Henderson | Homes By Dr. Jan Duffy
               </p>
@@ -76,27 +111,94 @@ export default function Footer() {
                   www.anthemhenderson.com
                 </a>
               </p>
+              <p className="mt-2 text-xs text-muted-foreground">
+                Brokerage:{" "}
+                <a
+                  href="https://www.bhhs.com"
+                  className="text-primary underline-offset-2 hover:underline"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Berkshire Hathaway HomeServices
+                </a>
+                {" · "}
+                Licensed by the{" "}
+                <a
+                  href="https://red.nv.gov/"
+                  className="text-primary underline-offset-2 hover:underline"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Nevada Real Estate Division
+                </a>
+              </p>
             </div>
-            <div className="flex items-center gap-2 text-xs text-muted-foreground">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 24 24"
-                className="h-8 w-8 shrink-0"
-                aria-hidden="true"
-                fill="currentColor"
-              >
-                <path d="M12 3L2 12h3v9h6v-5h2v5h6v-9h3L12 3zm0 2.5l7 6.3V20h-4v-5H9v5H5v-8.2l7-6.3z" />
-                <rect x="8" y="13" width="8" height="1.5" />
-                <rect x="8" y="15.5" width="8" height="1.5" />
-              </svg>
-              <span className="max-w-[220px] text-left leading-snug">
-                Equal Housing Opportunity. We are pledged to the letter and
-                spirit of U.S. policy for the achievement of equal housing
-                opportunity.
-              </span>
+
+            <div className="flex flex-col gap-4">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
+                  Follow & verify
+                </p>
+                <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-2">
+                  {SOCIAL_OUTBOUND_LINKS.map((link) => (
+                    <li key={link.href}>
+                      <a
+                        href={link.href}
+                        className="text-sm text-primary underline-offset-2 hover:underline"
+                        rel="noopener noreferrer"
+                        target="_blank"
+                      >
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
+                  Local entities
+                </p>
+                <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-2">
+                  {ENTITY_OUTBOUND_LINKS.filter(
+                    (link) =>
+                      !link.href.includes("bhhs.com") &&
+                      !link.href.includes("red.nv.gov"),
+                  ).map((link) => (
+                    <li key={link.href}>
+                      <a
+                        href={link.href}
+                        className="text-sm text-primary underline-offset-2 hover:underline"
+                        rel="noopener noreferrer"
+                        target="_blank"
+                      >
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="flex items-start gap-2 text-xs text-muted-foreground">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  className="mt-0.5 h-8 w-8 shrink-0"
+                  aria-hidden="true"
+                  fill="currentColor"
+                >
+                  <path d="M12 3L2 12h3v9h6v-5h2v5h6v-9h3L12 3zm0 2.5l7 6.3V20h-4v-5H9v5H5v-8.2l7-6.3z" />
+                  <rect x="8" y="13" width="8" height="1.5" />
+                  <rect x="8" y="15.5" width="8" height="1.5" />
+                </svg>
+                <span className="max-w-[280px] text-left leading-snug">
+                  Equal Housing Opportunity. We are pledged to the letter and
+                  spirit of U.S. policy for the achievement of equal housing
+                  opportunity.
+                </span>
+              </div>
             </div>
           </div>
-          <div className="my-4 h-px w-full bg-border" />
+
+          <div className="my-6 h-px w-full bg-border" />
           <p className="text-center text-xs leading-relaxed text-muted-foreground">
             Market statistics on this page are aggregate figures and structural
             community facts believed accurate as of their stated date, but are

@@ -5,10 +5,11 @@ import Link from "next/link";
 import { Home, Menu, Phone, X } from "lucide-react";
 
 const navLinks = [
-  { href: "/#listings", label: "Homes for Sale" },
+  { href: "/listings", label: "Homes for Sale" },
   { href: "/55-plus-communities/sun-city-anthem", label: "Sun City Anthem" },
   { href: "/55-plus-communities/solera-anthem", label: "Solera" },
   { href: "/luxury-homes", label: "Country Club" },
+  { href: "/neighborhoods", label: "Neighborhoods" },
   { href: "/buyers", label: "Buyers" },
   { href: "/sellers", label: "Sellers" },
 ];
@@ -35,7 +36,7 @@ export default function Navbar() {
               Anthem Henderson
             </span>
             <span className="hidden text-[11px] text-muted-foreground sm:block">
-              Homes By Dr. Jan Duffy
+              Village-level realtor services (Anthem Henderson)
             </span>
           </span>
         </Link>

@@ -5,7 +5,7 @@ import { headers } from "next/headers";
 import { Analytics } from "@vercel/analytics/react";
 import RouteJsonLd from "@/components/seo/RouteJsonLd";
 import RealScoutScript from "@/components/realscout/RealScoutScript";
-import AIChatWidget from "@/components/chat/AIChatWidget";
+import AIChatWidgetLazy from "@/components/chat/AIChatWidgetLazy";
 import { createPageMetadata, normalizePath } from "@/lib/page-seo";
 import { siteConfig } from "@/lib/site-config";
 
@@ -46,12 +46,18 @@ export default function RootLayout({
         <link rel="preconnect" href="https://em.realscout.com" />
         <link rel="dns-prefetch" href="https://em.realscout.com" />
         <link rel="dns-prefetch" href="https://d1buiexcd5gara.cloudfront.net" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
       </head>
       <body className="antialiased">
         <RouteJsonLd />
         <RealScoutScript />
         {children}
-        <AIChatWidget />
+        <AIChatWidgetLazy />
         <Analytics />
       </body>
     </html>

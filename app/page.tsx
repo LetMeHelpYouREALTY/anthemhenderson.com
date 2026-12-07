@@ -14,7 +14,7 @@ import AnthemFaqAccordion from "@/components/sections/AnthemFaqAccordion";
 import OpenChatButton from "@/components/chat/OpenChatButton";
 import { getFaqsForDomain } from "@/lib/faq-config";
 import { createPageMetadata } from "@/lib/page-seo";
-import { officeInfo } from "@/lib/site-config";
+import { siteConfig } from "@/lib/site-config";
 
 export const metadata = createPageMetadata("/");
 
@@ -83,11 +83,52 @@ const anthemServices = [
   },
 ];
 
+const exploreAnthemLinks = [
+  { href: "/listings", label: "Anthem homes for sale (live MLS)" },
+  { href: "/neighborhoods", label: "Anthem neighborhoods guide" },
+  {
+    href: "/55-plus-communities/sun-city-anthem",
+    label: "Sun City Anthem homes for sale",
+  },
+  {
+    href: "/55-plus-communities/solera-anthem",
+    label: "Solera at Anthem homes for sale",
+  },
+  { href: "/luxury-homes", label: "Anthem Country Club & luxury listings" },
+  { href: "/55-plus-communities", label: "All 55+ communities" },
+  { href: "/home-valuation", label: "Free Anthem home valuation" },
+  { href: "/sellers", label: "Sell your Anthem Henderson home" },
+  { href: "/buyers", label: "Buyer representation in Anthem" },
+  { href: "/faq", label: "Anthem FAQ" },
+  { href: "/about", label: "About Dr. Jan Duffy" },
+  { href: "/market-report", label: "Anthem market report" },
+];
+
+const exploreAnthemItemListSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "@id": `${siteConfig.url}#/explore-anthem`,
+  name: "Explore Anthem Henderson",
+  itemListOrder: "https://schema.org/ItemListOrderAscending",
+  itemListElement: exploreAnthemLinks.map((link, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: link.label,
+    url: `${siteConfig.url}${link.href}`,
+  })),
+};
+
 export default function Home() {
   const faqs = getFaqsForDomain("community", "anthemhenderson.com");
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(exploreAnthemItemListSchema),
+        }}
+      />
       <div className="flex min-h-dvh flex-col">
         <Navbar />
         <main className="flex-1">
@@ -103,7 +144,7 @@ export default function Home() {
                 fill
                 priority
                 sizes="100vw"
-                className="object-cover object-center motion-fade-in"
+                className="object-cover object-center"
               />
               <div
                 aria-hidden="true"
@@ -127,9 +168,9 @@ export default function Home() {
                 data-speakable
                 className="motion-fade-up motion-delay-2 mt-4 max-w-2xl text-pretty text-base leading-relaxed text-white/85 sm:text-lg"
               >
-                Anthem focus: Sun City Anthem, Solera, Country Club,
-                Highlands, Coventry, and Madeira Canyon. Live floor-plan comps,
-                gate access, and private showings — not generic valley listings.
+                Anthem focus: Sun City Anthem, Solera, Country Club, Highlands,
+                Coventry, and Madeira Canyon. Live floor-plan comps, gate
+                access, and private showings — not generic valley listings.
               </p>
               <div className="motion-fade-up motion-delay-2 mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <a
@@ -367,9 +408,25 @@ export default function Home() {
                     Explore Anthem
                   </h3>
                   <ul
-                    className="mt-4 flex flex-col gap-2 text-sm text-muted-foreground"
+                    className="mt-4 grid gap-2 text-sm text-muted-foreground sm:grid-cols-2"
                     role="list"
                   >
+                    <li>
+                      <Link
+                        href="/listings"
+                        className="text-primary hover:underline"
+                      >
+                        Anthem homes for sale (live MLS)
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        href="/neighborhoods"
+                        className="text-primary hover:underline"
+                      >
+                        Anthem neighborhoods guide
+                      </Link>
+                    </li>
                     <li>
                       <Link
                         href="/55-plus-communities/sun-city-anthem"
@@ -396,6 +453,14 @@ export default function Home() {
                     </li>
                     <li>
                       <Link
+                        href="/55-plus-communities"
+                        className="text-primary hover:underline"
+                      >
+                        All 55+ communities
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
                         href="/home-valuation"
                         className="text-primary hover:underline"
                       >
@@ -408,6 +473,38 @@ export default function Home() {
                         className="text-primary hover:underline"
                       >
                         Sell your Anthem Henderson home
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        href="/buyers"
+                        className="text-primary hover:underline"
+                      >
+                        Buyer representation in Anthem
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        href="/faq"
+                        className="text-primary hover:underline"
+                      >
+                        Anthem FAQ
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        href="/about"
+                        className="text-primary hover:underline"
+                      >
+                        About Dr. Jan Duffy
+                      </Link>
+                    </li>
+                    <li>
+                      <Link
+                        href="/market-report"
+                        className="text-primary hover:underline"
+                      >
+                        Anthem market report
                       </Link>
                     </li>
                   </ul>
@@ -471,13 +568,11 @@ export default function Home() {
                     </div>
                     <div className="mt-4 rounded-lg border border-border bg-card p-4 text-center">
                       <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
-                        Licensed in Nevada
+                        Anthem Henderson concierge
                       </p>
                       <p className="mt-1 text-xs text-muted-foreground">
-                        Licensed since 2008 · Anthem Henderson focus
-                      </p>
-                      <p className="mt-3 text-xs text-muted-foreground">
-                        {officeInfo.address.full}
+                        Village-first guidance, live comps, and private tour
+                        planning
                       </p>
                       <div className="mt-3 flex flex-wrap justify-center gap-2">
                         <a
@@ -487,15 +582,7 @@ export default function Home() {
                           Call
                         </a>
                         <a
-                          href="https://www.google.com/maps/dir/?api=1&destination=9406+W+Lake+Mead+Blvd+Suite+100+Las+Vegas+NV+89134"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="rounded-md border border-border px-2.5 py-1 text-xs text-foreground transition-colors hover:border-primary/40"
-                        >
-                          Directions
-                        </a>
-                        <a
-                          href="https://www.google.com/search?q=Dr+Jan+Duffy+Berkshire+Hathaway+reviews"
+                          href="https://www.google.com/search?q=Dr+Jan+Duffy+reviews+Anthem+Henderson"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="rounded-md border border-border px-2.5 py-1 text-xs text-foreground transition-colors hover:border-primary/40"
@@ -582,25 +669,16 @@ export default function Home() {
                 Anthem Henderson | Homes By Dr. Jan Duffy
               </h2>
               <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-                {officeInfo.address.full} · Call{" "}
+                Call{" "}
                 <a
                   href="tel:+17025000453"
                   className="text-primary hover:underline"
                 >
                   (702) 500-0453
                 </a>{" "}
-                · Open 7 days, 8:00 AM-8:00 PM
+                · Open 7 days, 8:00 AM-8:00 PM. Office address is listed in the
+                footer.
               </p>
-              <div className="mt-6 overflow-hidden rounded-lg border border-border">
-                <iframe
-                  title="Map to Dr. Jan Duffy office at 9406 W Lake Mead Blvd"
-                  src="https://www.google.com/maps?q=9406+W+Lake+Mead+Blvd+Suite+100,+Las+Vegas,+NV+89134&output=embed"
-                  className="h-64 w-full border-0"
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  allowFullScreen
-                />
-              </div>
             </div>
           </section>
         </main>
