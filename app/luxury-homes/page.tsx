@@ -60,11 +60,16 @@ const luxuryNeighborhoods = [
   {
     name: "Madeira Canyon",
     href: "/neighborhoods/madeira-canyon",
-    location: "Next to Anthem, Henderson",
+    location: "Next to Anthem Henderson",
     priceRange: "Call for live comps",
     description:
-      "Trail-adjacent gated options next to the Anthem master plan, with its own HOA, for buyers who want privacy close to Anthem.",
-    features: ["Gated", "Trail access", "Next to Anthem", "Private showings"],
+      "Trail-adjacent gated options in a separate HOA next to Anthem — compared with Highlands and Coventry when buyers want foothill privacy near the master plan.",
+    features: [
+      "Gated options",
+      "Trail access",
+      "Next to Anthem",
+      "Private showings",
+    ],
   },
   {
     name: "MacDonald Highlands",

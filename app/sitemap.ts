@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     if (
       path.startsWith("/55-plus-communities/sun-city-anthem") ||
       path.startsWith("/55-plus-communities/solera-anthem") ||
+      path.startsWith("/55-plus-communities/terra-bella") ||
       path.startsWith("/neighborhoods/anthem-") ||
       path === "/neighborhoods/madeira-canyon" ||
       path === "/listings" ||

@@ -44,7 +44,7 @@ const faqSchema = {
       name: "Should I choose Sun City Anthem or Solera at Anthem?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Sun City Anthem is Del Webb resort scale (7,000+ homes) with more clubs and golf adjacency options. Solera is a smaller guard-gated 55+ alternative with its own dues and inventory rhythm. Dr. Jan runs side-by-side tours so you compare floor plans, dues, and lifestyle before you offer.",
+        text: "Sun City Anthem is Del Webb resort scale (7,000+ homes) with more clubs and golf adjacency options. Solera is a smaller guard-gated 55+ alternative with its own dues and inventory rhythm. Terra Bella is Anthem's 55+ condominium option with elevator-served buildings. Dr. Jan runs side-by-side tours so you compare floor plans, dues, and lifestyle before you offer.",
       },
     },
     {
@@ -91,12 +91,14 @@ const localBusinessSchema = {
     areaServed: [
       { "@type": "Place", name: "Sun City Anthem" },
       { "@type": "Place", name: "Solera at Anthem" },
+      { "@type": "Place", name: "Terra Bella at Anthem" },
       { "@type": "Place", name: "Anthem Henderson, NV" },
     ],
     knowsAbout: [
       "55+ Communities",
       "Sun City Anthem",
       "Solera at Anthem",
+      "Terra Bella",
       "Active Adult Living",
       "Anthem Henderson",
     ],
@@ -140,6 +142,25 @@ const communities = [
     ],
     description:
       "Smaller guard-gated 55+ alternative inside Anthem — compare dues, amenities, and floor plans against Sun City Anthem.",
+    color: "teal",
+  },
+  {
+    name: "Terra Bella",
+    slug: "terra-bella",
+    location: "Anthem Henderson",
+    ageRequirement: "55+",
+    hoaFees: "Call for live dues",
+    priceRange: "Call for live comps",
+    homes: "Condo buildings",
+    amenities: ["Elevators", "Clubhouse", "Pool", "Fitness"],
+    highlights: [
+      "Anthem Community Council member",
+      "Elevator-served condominiums",
+      "Lock-and-leave living",
+      "Compare with SCA & Solera",
+    ],
+    description:
+      "55+ elevator-served condominiums inside Anthem — the lock-and-leave path when buyers want less exterior maintenance than a house.",
     color: "teal",
   },
   {

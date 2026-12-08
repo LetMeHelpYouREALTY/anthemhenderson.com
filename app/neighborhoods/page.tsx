@@ -87,19 +87,20 @@ const anthemVillages = [
     imageAlt: "Anthem Coventry residential street with mountain backdrop",
   },
   {
-    name: "Madeira Canyon",
-    href: "/neighborhoods/madeira-canyon",
+    name: "Terra Bella",
+    href: "/55-plus-communities/terra-bella",
     medianPrice: "Live comps",
     description:
-      "Trail-adjacent options next to Anthem, with gated and open-street sections — gate status mapped before every tour.",
+      "55+ elevator-served condominiums inside Anthem — lock-and-leave living compared with Sun City Anthem and Solera before you tour.",
     highlights: [
-      "Trail adjacency",
-      "Gated options",
-      "Foothill setting",
-      "Village matching",
+      "55+ condominiums",
+      "Elevator access",
+      "Lock-and-leave",
+      "Anthem Council member",
     ],
-    image: "/images/neighborhoods/anthem-listings-h2.jpg",
-    imageAlt: "Madeira Canyon foothill homes next to Anthem near desert trails",
+    image: "/images/neighborhoods/anthem-55plus-h3.jpg",
+    imageAlt:
+      "Terra Bella at Anthem 55+ condominium living in Henderson Nevada",
   },
 ];
 

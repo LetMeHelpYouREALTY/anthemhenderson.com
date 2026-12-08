@@ -85,7 +85,7 @@ export default function MadeiraCanyonPage() {
             <div className="relative aspect-[21/9]">
               <Image
                 src="/images/neighborhoods/anthem-listings-h2.jpg"
-                alt="Madeira Canyon Anthem Henderson foothill homes near desert trails"
+                alt="Madeira Canyon foothill homes next to Anthem Henderson near desert trails"
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 960px"

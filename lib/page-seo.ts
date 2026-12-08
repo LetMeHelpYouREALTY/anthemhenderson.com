@@ -578,6 +578,46 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     ),
     { faqs: anthemFaqs, geoFocus: "Solera at Anthem, Henderson NV" },
   ),
+  "/55-plus-communities/terra-bella": page(
+    "/55-plus-communities/terra-bella",
+    "Terra Bella at Anthem — 55+ Condos | Henderson",
+    `Terra Bella at Anthem 55+ condominiums — elevator-served lock-and-leave living inside Anthem Henderson. Call ${PHONE}.`,
+    crumbs(
+      { name: "55+ Communities", url: "/55-plus-communities" },
+      {
+        name: "Terra Bella",
+        url: "/55-plus-communities/terra-bella",
+      },
+    ),
+    {
+      keywords: [
+        "Terra Bella Anthem",
+        "Terra Bella Henderson",
+        "55+ condos Anthem",
+      ],
+      geoFocus: "Terra Bella at Anthem, Henderson NV",
+      faqs: [
+        {
+          question: "Is Terra Bella part of Anthem Henderson?",
+          answer:
+            "Yes. Terra Bella is one of the six Anthem Community Council members — Sun City Anthem, Solera at Anthem, Anthem Country Club, Anthem Highlands, Coventry, and Terra Bella.",
+        },
+        {
+          question:
+            "How does Terra Bella differ from Sun City Anthem or Solera?",
+          answer:
+            "Terra Bella is Anthem's 55+ condominium option with elevator-served buildings and attached garages. Sun City Anthem and Solera are primarily single-family 55+ communities. Dr. Jan compares dues, floor plans, and lock-and-leave fit before you tour.",
+        },
+        {
+          question: "Who is Terra Bella a fit for?",
+          answer:
+            "Buyers who want Anthem's 89052 corridor with less exterior maintenance — snowbirds, seasonal residents, and anyone downshifting from a house. Eligibility and guest rules are confirmed before you write.",
+        },
+      ],
+      directAnswer:
+        "Terra Bella at Anthem is a 55+ elevator-served condominium community and one of six Anthem Community Council members in Henderson, NV. Call 702-500-0453 for live comps.",
+    },
+  ),
   "/55-plus-communities/sun-city-summerlin": page(
     "/55-plus-communities/sun-city-summerlin",
     "Sun City Summerlin Homes for Sale",

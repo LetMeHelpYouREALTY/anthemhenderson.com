@@ -131,9 +131,10 @@ const neighborhoods = [
     daysOnMarket: "Live",
   },
   {
-    name: "Madeira Canyon",
-    href: "/neighborhoods/madeira-canyon",
-    description: "Trail-adjacent gated options inside the Anthem master plan",
+    name: "Terra Bella",
+    href: "/55-plus-communities/terra-bella",
+    description:
+      "55+ elevator-served condominiums — lock-and-leave Anthem option vs SCA and Solera",
     medianPrice: "Call comps",
     daysOnMarket: "Live",
   },

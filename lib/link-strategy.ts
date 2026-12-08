@@ -67,6 +67,10 @@ export const FOOTER_LINK_COLUMNS: LinkCluster[] = [
         label: "Anthem Coventry homes",
       },
       {
+        href: "/55-plus-communities/terra-bella",
+        label: "Terra Bella at Anthem",
+      },
+      {
         href: "/neighborhoods/madeira-canyon",
         label: "Madeira Canyon homes",
       },
@@ -101,6 +105,10 @@ export const FOOTER_LINK_COLUMNS: LinkCluster[] = [
       {
         href: "/55-plus-communities/solera-anthem",
         label: "Solera Anthem homes",
+      },
+      {
+        href: "/55-plus-communities/terra-bella",
+        label: "Terra Bella at Anthem",
       },
       {
         href: "/55-plus-communities/sun-city-summerlin",

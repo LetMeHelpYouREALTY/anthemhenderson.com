@@ -98,10 +98,10 @@ const neighborhoods = [
     description: "Established foothill neighborhood streets",
   },
   {
-    name: "Madeira Canyon",
-    href: "/neighborhoods/madeira-canyon",
+    name: "Terra Bella",
+    href: "/55-plus-communities/terra-bella",
     price: "Call comps",
-    description: "Trail-adjacent gated Anthem options",
+    description: "55+ elevator-served Anthem condominiums",
   },
 ];
 
