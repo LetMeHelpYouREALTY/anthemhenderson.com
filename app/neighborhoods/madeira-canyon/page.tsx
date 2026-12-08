@@ -19,7 +19,7 @@ const placeSchema = {
   "@type": "Place",
   name: "Madeira Canyon",
   description:
-    "Trail-adjacent gated and non-gated options inside the Anthem Henderson master plan with foothill setting and lot-position comps.",
+    "Trail-adjacent gated and non-gated options next to the Anthem Henderson master plan, with foothill setting and lot-position comps.",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Henderson",
@@ -31,7 +31,7 @@ const placeSchema = {
 const faqs = [
   {
     q: "Is Madeira Canyon part of Anthem Henderson?",
-    a: "Yes. Madeira Canyon sits inside the Anthem master-plan footprint in Henderson, NV, with trail access and gated options that differ from Highlands and Coventry street maps.",
+    a: "No. Madeira Canyon is a separate HOA next to Anthem's southern edge in Henderson, NV. It is not one of the six Anthem Community Council members, but buyers often compare it with Anthem Highlands and Coventry.",
   },
   {
     q: "Are Madeira Canyon homes gated?",

@@ -91,7 +91,7 @@ const anthemVillages = [
     href: "/neighborhoods/madeira-canyon",
     medianPrice: "Live comps",
     description:
-      "Trail-adjacent Anthem options with gated and open-street sections — gate status mapped before every tour.",
+      "Trail-adjacent options next to Anthem, with gated and open-street sections — gate status mapped before every tour.",
     highlights: [
       "Trail adjacency",
       "Gated options",
@@ -99,7 +99,7 @@ const anthemVillages = [
       "Village matching",
     ],
     image: "/images/neighborhoods/anthem-listings-h2.jpg",
-    imageAlt: "Madeira Canyon Anthem foothill homes near desert trails",
+    imageAlt: "Madeira Canyon foothill homes next to Anthem near desert trails",
   },
 ];
 
@@ -169,7 +169,7 @@ export default function NeighborhoodsPage() {
             <p className="mt-4 max-w-2xl text-lg text-white/90">
               Six villages. One master plan. Dr. Jan Duffy matches you to the
               right Anthem street — Sun City, Solera, Country Club, Highlands,
-              Coventry, or Madeira Canyon — before the first tour.
+              Coventry, or Terra Bella — before the first tour.
             </p>
           </div>
         </section>

@@ -30,7 +30,7 @@ const faqCategories = [
       },
       {
         q: "What areas does Dr. Jan Duffy serve?",
-        a: "Primary focus is Anthem Henderson — Sun City Anthem, Solera at Anthem, Anthem Country Club, Highlands, Coventry, and Madeira Canyon — with Henderson and greater valley context when buyers need compare sets.",
+        a: "Primary focus is Anthem Henderson — Sun City Anthem, Solera at Anthem, Anthem Country Club, Highlands, Coventry, and Terra Bella — with Henderson and greater valley context when buyers need compare sets.",
       },
       {
         q: "Does working with Dr. Jan cost more?",
@@ -114,7 +114,7 @@ const faqCategories = [
       },
       {
         q: "Which Anthem villages should relocators compare first?",
-        a: "Start with Sun City Anthem and Solera for 55+ paths, Anthem Country Club for guard-gated golf estates, and Highlands / Coventry / Madeira Canyon for foothill single-family. Dr. Jan maps square footage, dues, commute times, and live comps.",
+        a: "Start with Sun City Anthem and Solera for 55+ paths, Anthem Country Club for guard-gated golf estates, and Highlands and Coventry for foothill single-family. Dr. Jan maps square footage, dues, commute times, and live comps.",
       },
       {
         q: "How does Anthem cost of living compare for California relocators?",
@@ -135,7 +135,7 @@ const faqCategories = [
       },
       {
         q: "What areas does Dr. Jan cover?",
-        a: "Anthem Henderson is the focus — Sun City Anthem, Solera, Country Club, Highlands, Coventry, Madeira Canyon — plus Henderson compare communities when needed.",
+        a: "Anthem Henderson is the focus — Sun City Anthem, Solera, Country Club, Highlands, Coventry, Terra Bella — plus Henderson compare communities when needed.",
       },
     ],
   },

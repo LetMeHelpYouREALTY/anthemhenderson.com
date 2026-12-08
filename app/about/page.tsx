@@ -54,7 +54,7 @@ const specializations = [
   {
     title: "Anthem village matching",
     description:
-      "Match buyers to Sun City Anthem, Solera, Country Club, Highlands, Coventry, or Madeira Canyon before the first tour",
+      "Match buyers to Sun City Anthem, Solera, Country Club, Highlands, Coventry, or Terra Bella before the first tour",
   },
   {
     title: "Floor-plan & lot-position comps",
@@ -89,7 +89,7 @@ const areasServed = [
   "Anthem Country Club",
   "Anthem Highlands",
   "Anthem Coventry",
-  "Madeira Canyon",
+  "Terra Bella",
   "Anthem Henderson",
   "Henderson foothills",
 ];
@@ -157,7 +157,7 @@ export default function AboutPage() {
                   <p>
                     The Dr. Duffy Group has closed $127M+ in career sales. On
                     this site the focus is exclusive — Sun City Anthem, Solera,
-                    Country Club, Highlands, Coventry, and Madeira Canyon — with
+                    Country Club, Highlands, Coventry, and Terra Bella — with
                     private showings and live comps on your timeline. My Anthem
                     work includes 55+ Del Webb paths, foothill single-family,
                     and relocations—particularly for California buyers seeking
@@ -345,7 +345,7 @@ export default function AboutPage() {
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               This site is exclusive to Anthem Henderson. Dr. Jan matches buyers
               and sellers across Sun City Anthem, Solera, Country Club,
-              Highlands, Coventry, and Madeira Canyon — with comps by floor plan
+              Highlands, Coventry, and Terra Bella — with comps by floor plan
               and lot position, not valley-wide averages.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">

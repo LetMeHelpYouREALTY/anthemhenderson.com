@@ -42,7 +42,7 @@ export const SOCIAL_OUTBOUND_LINKS: SiteLink[] = [
   { href: "https://www.facebook.com/drjanduffy", label: "Facebook" },
   { href: "https://www.instagram.com/drjanduffy", label: "Instagram" },
   { href: "https://www.linkedin.com/in/drjanduffy", label: "LinkedIn" },
-  { href: "https://www.youtube.com/@drjanduffy", label: "YouTube" },
+  { href: "https://www.youtube.com/@DrDuffy", label: "YouTube" },
 ];
 
 /** Footer columns — every page that uses Footer gains these crawlable links. */

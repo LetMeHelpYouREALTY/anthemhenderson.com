@@ -75,7 +75,7 @@ export const socialProfiles = {
   facebook: "https://www.facebook.com/drjanduffy",
   instagram: "https://www.instagram.com/drjanduffy",
   linkedin: "https://www.linkedin.com/in/drjanduffy",
-  youtube: "https://www.youtube.com/@drjanduffy",
+  youtube: "https://www.youtube.com/@DrDuffy",
 };
 
 /** Visible client testimonials used for Review rich-result markup */

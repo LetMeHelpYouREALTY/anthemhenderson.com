@@ -186,7 +186,7 @@ export const anthemCommunities = [
     name: "Madeira Canyon",
     slug: "madeira-canyon",
     description:
-      "Trail-adjacent gated and open-street options inside the Anthem master plan",
+      "Trail-adjacent gated and open-street options next to the Anthem master plan",
     highlights: [
       "Trail adjacency",
       "Gated options",

@@ -38,7 +38,7 @@ const faqSchema = {
       name: "Which Anthem villages should California relocators compare first?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Start with Sun City Anthem and Solera for 55+ paths, Anthem Country Club for guard-gated golf estates, and Highlands / Coventry / Madeira Canyon for foothill single-family. Dr. Jan maps square footage, dues, commute times, and live comps before you fly in.",
+        text: "Start with Sun City Anthem and Solera for 55+ paths, Anthem Country Club for guard-gated golf estates, and Highlands and Coventry for foothill single-family. Dr. Jan maps square footage, dues, commute times, and live comps before you fly in.",
       },
     },
     {
@@ -437,8 +437,8 @@ export default function CaliforniaRelocatorPage() {
                 </h3>
                 <p className="text-slate-600">
                   Start with Sun City Anthem and Solera for 55+ paths, Anthem
-                  Country Club for guard-gated golf estates, and Highlands /
-                  Coventry / Madeira Canyon for foothill single-family. Dr. Jan
+                  Country Club for guard-gated golf estates, and Highlands and
+                  Coventry for foothill single-family. Dr. Jan
                   maps square footage, dues, commute times, and live comps.
                 </p>
               </div>

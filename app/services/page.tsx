@@ -37,7 +37,7 @@ const coreServices = [
     title: "Anthem Village Matching",
     slug: "buyers",
     description:
-      "Map lifestyle to the right Anthem village first — Sun City Anthem, Solera, Country Club, Highlands, Coventry, or Madeira Canyon — before you tour a single address.",
+      "Map lifestyle to the right Anthem village first — Sun City Anthem, Solera, Country Club, Highlands, Coventry, or Terra Bella — before you tour a single address.",
     highlights: [
       "Six-village map",
       "Lifestyle fit",

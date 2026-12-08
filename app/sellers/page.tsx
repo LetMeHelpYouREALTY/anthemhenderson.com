@@ -43,7 +43,7 @@ const sellingBenefits = [
     icon: Users,
     title: "Village-Matched Buyers",
     description:
-      "Reach relocators and local move-up buyers comparing Sun City Anthem, Solera, Country Club, Highlands, Coventry, and Madeira Canyon — not generic valley traffic.",
+      "Reach relocators and local move-up buyers comparing Sun City Anthem, Solera, Country Club, Highlands, Coventry, and Terra Bella — not generic valley traffic.",
   },
   {
     icon: BarChart,

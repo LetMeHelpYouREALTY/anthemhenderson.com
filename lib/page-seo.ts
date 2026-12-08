@@ -157,7 +157,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
           question:
             "Should I compare Highlands with Coventry or Madeira Canyon?",
           answer:
-            "Yes. Coventry and Madeira Canyon sit in the same Anthem footprint with different HOA maps, trail access, and gated options. Village matching first saves wasted tours.",
+            "Yes. Coventry sits inside Anthem; Madeira Canyon is a separate HOA next door. Each has different HOA maps, trail access, and gated options. Village matching first saves wasted tours.",
         },
       ],
     },
@@ -238,7 +238,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   "/neighborhoods/madeira-canyon": page(
     "/neighborhoods/madeira-canyon",
     "Madeira Canyon Homes for Sale | Anthem Henderson",
-    `Madeira Canyon realtor guide — trail-adjacent gated options, HOA maps, and live comps inside Anthem Henderson. Call ${PHONE}.`,
+    `Madeira Canyon realtor guide — trail-adjacent gated options, HOA maps, and live comps next to Anthem Henderson. Call ${PHONE}.`,
     crumbs(
       { name: "Neighborhoods", url: "/neighborhoods" },
       { name: "Madeira Canyon", url: "/neighborhoods/madeira-canyon" },
@@ -254,7 +254,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
         {
           question: "Is Madeira Canyon part of Anthem Henderson?",
           answer:
-            "Yes. Madeira Canyon sits inside the Anthem master-plan footprint in Henderson, NV, with trail access and gated options that differ from Highlands and Coventry street maps.",
+            "No. Madeira Canyon is a separate HOA next to Anthem's southern edge in Henderson, NV. It is not one of the six Anthem Community Council members, but buyers often compare it with Anthem Highlands and Coventry.",
         },
         {
           question: "Are Madeira Canyon homes gated?",
@@ -446,7 +446,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   "/neighborhoods": page(
     "/neighborhoods",
     "Anthem Henderson Neighborhoods — Six Villages",
-    `Anthem Henderson villages: Sun City Anthem, Solera, Country Club, Highlands, Coventry, Madeira Canyon. Call ${PHONE}.`,
+    `Anthem Henderson villages: Sun City Anthem, Solera, Country Club, Highlands, Coventry, Terra Bella. Call ${PHONE}.`,
     crumbs({ name: "Neighborhoods", url: "/neighborhoods" }),
   ),
   "/neighborhoods/henderson": page(
