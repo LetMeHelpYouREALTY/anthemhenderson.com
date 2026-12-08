@@ -60,14 +60,14 @@ const luxuryNeighborhoods = [
   {
     name: "Madeira Canyon",
     href: "/neighborhoods/madeira-canyon",
-    location: "Anthem Henderson",
+    location: "Next to Anthem Henderson",
     priceRange: "Call for live comps",
     description:
-      "Trail-adjacent gated options inside the Anthem master plan for buyers who want privacy without leaving Anthem amenities.",
+      "Trail-adjacent gated options in a separate HOA next to Anthem — compared with Highlands and Coventry when buyers want foothill privacy near the master plan.",
     features: [
-      "Gated",
+      "Gated options",
       "Trail access",
-      "Anthem master plan",
+      "Next to Anthem",
       "Private showings",
     ],
   },
@@ -276,10 +276,9 @@ export default function LuxuryHomesPage() {
               Premier Anthem Luxury Communities
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Start with Anthem Country Club, Highlands estates, Madeira Canyon,
-              and premium Solera lots. Nearby Henderson alternatives are listed
-              only as compare sets — never as a substitute for Anthem village
-              expertise.
+              Start with Anthem Country Club, Highlands estates, and premium
+              Solera lots. Nearby Henderson alternatives are listed only as
+              compare sets — never as a substitute for Anthem village expertise.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {luxuryNeighborhoods.map((neighborhood) => (

@@ -223,7 +223,7 @@ export const FAQ_DOMAIN_OVERRIDES: Record<string, FAQ[]> = {
     {
       question: "What neighborhoods make up Anthem Henderson?",
       answer:
-        "Anthem is Henderson's largest master plan — about 4,775 acres with 14,000+ homes across Sun City Anthem (55+), Solera at Anthem (55+ guard-gated), Anthem Country Club (guard-gated golf luxury), Anthem Highlands, Anthem Coventry, and Madeira Canyon. Call 702-500-0453 and Dr. Jan will map which sub-community fits your lifestyle and budget.",
+        "Anthem is Henderson's largest master plan — about 4,775 acres with 14,000+ homes across Sun City Anthem (55+), Solera at Anthem (55+ guard-gated), Anthem Country Club (guard-gated golf luxury), Anthem Highlands, Anthem Coventry, and Terra Bella. Call 702-500-0453 and Dr. Jan will map which sub-community fits your lifestyle and budget.",
     },
     {
       question:

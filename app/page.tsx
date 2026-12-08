@@ -52,7 +52,7 @@ const snapshot = [
 const anthemServices = [
   {
     title: "Anthem village matching",
-    body: "Map your lifestyle to the right village first — Sun City Anthem, Solera, Country Club, Highlands, Coventry, or Madeira Canyon — before you tour a single address.",
+    body: "Map your lifestyle to the right village first — Sun City Anthem, Solera, Country Club, Highlands, Coventry, or Terra Bella — before you tour a single address.",
     href: "/neighborhoods",
     image: "/images/neighborhoods/anthem-highlands-h3.jpg",
     imageAlt:
@@ -170,8 +170,8 @@ export default function Home() {
                 className="motion-fade-up motion-delay-2 mt-4 max-w-2xl text-pretty text-base leading-relaxed text-white/85 sm:text-lg"
               >
                 Anthem focus: Sun City Anthem, Solera, Country Club, Highlands,
-                Coventry, and Madeira Canyon. Live floor-plan comps, gate
-                access, and private showings — not generic valley listings.
+                Coventry, and Terra Bella. Live floor-plan comps, gate access,
+                and private showings — not generic valley listings.
               </p>
               <div className="motion-fade-up motion-delay-2 mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <a
@@ -394,7 +394,8 @@ export default function Home() {
                     >
                       Madeira Canyon
                     </Link>{" "}
-                    — foothill move-up streets and trail-adjacent options.{" "}
+                    — foothill move-up streets in Anthem, and trail-adjacent
+                    options right next door.{" "}
                     <Link
                       href="/55-plus-communities/solera-anthem"
                       className="font-semibold text-foreground underline-offset-2 hover:underline"

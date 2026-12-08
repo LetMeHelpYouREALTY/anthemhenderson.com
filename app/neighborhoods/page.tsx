@@ -87,19 +87,20 @@ const anthemVillages = [
     imageAlt: "Anthem Coventry residential street with mountain backdrop",
   },
   {
-    name: "Madeira Canyon",
-    href: "/neighborhoods/madeira-canyon",
+    name: "Terra Bella",
+    href: "/55-plus-communities/terra-bella",
     medianPrice: "Live comps",
     description:
-      "Trail-adjacent Anthem options with gated and open-street sections — gate status mapped before every tour.",
+      "55+ elevator-served condominiums inside Anthem — lock-and-leave living compared with Sun City Anthem and Solera before you tour.",
     highlights: [
-      "Trail adjacency",
-      "Gated options",
-      "Foothill setting",
-      "Village matching",
+      "55+ condominiums",
+      "Elevator access",
+      "Lock-and-leave",
+      "Anthem Council member",
     ],
-    image: "/images/neighborhoods/anthem-listings-h2.jpg",
-    imageAlt: "Madeira Canyon Anthem foothill homes near desert trails",
+    image: "/images/neighborhoods/anthem-55plus-h3.jpg",
+    imageAlt:
+      "Terra Bella at Anthem 55+ condominium living in Henderson Nevada",
   },
 ];
 
@@ -167,9 +168,10 @@ export default function NeighborhoodsPage() {
               Anthem Henderson Neighborhoods
             </h1>
             <p className="mt-4 max-w-2xl text-lg text-white/90">
-              Six villages. One master plan. Dr. Jan Duffy matches you to the
-              right Anthem street — Sun City, Solera, Country Club, Highlands,
-              Coventry, or Madeira Canyon — before the first tour.
+              Six Anthem communities, plus Madeira Canyon next door. Dr. Jan
+              Duffy matches you to the right street — Sun City, Solera, Country
+              Club, Highlands, Coventry, or Terra Bella inside Anthem, or
+              Madeira Canyon just outside — before the first tour.
             </p>
           </div>
         </section>

@@ -131,9 +131,10 @@ const neighborhoods = [
     daysOnMarket: "Live",
   },
   {
-    name: "Madeira Canyon",
-    href: "/neighborhoods/madeira-canyon",
-    description: "Trail-adjacent gated options inside the Anthem master plan",
+    name: "Terra Bella",
+    href: "/55-plus-communities/terra-bella",
+    description:
+      "55+ elevator-served condominiums — lock-and-leave Anthem option vs SCA and Solera",
     medianPrice: "Call comps",
     daysOnMarket: "Live",
   },
@@ -449,9 +450,9 @@ export default function ListingsPage() {
                   </h3>
                   <p className="text-slate-600 text-sm">
                     Map to Sun City Anthem, Solera, Country Club, Highlands,
-                    Coventry, or Madeira Canyon first. Then set MLS alerts by
-                    floor plan and lot position so you never miss the Anthem
-                    listing that fits.
+                    Coventry, or Terra Bella first. Then set MLS alerts by floor
+                    plan and lot position so you never miss the Anthem listing
+                    that fits.
                   </p>
                 </div>
               </div>

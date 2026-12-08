@@ -306,8 +306,8 @@ export default function HomeValuationPage() {
                 </h3>
                 <p className="text-slate-600 text-sm">
                   Sun City Anthem, Solera, Country Club, Highlands, Coventry,
-                  and Madeira Canyon price differently — village first, then
-                  street and elevation.
+                  and Terra Bella price differently — village first, then street
+                  and elevation.
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 shadow-sm">

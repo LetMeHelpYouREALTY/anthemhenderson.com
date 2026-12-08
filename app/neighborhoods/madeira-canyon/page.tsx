@@ -19,7 +19,7 @@ const placeSchema = {
   "@type": "Place",
   name: "Madeira Canyon",
   description:
-    "Trail-adjacent gated and non-gated options inside the Anthem Henderson master plan with foothill setting and lot-position comps.",
+    "Trail-adjacent gated and non-gated options next to the Anthem Henderson master plan, with foothill setting and lot-position comps.",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Henderson",
@@ -31,7 +31,7 @@ const placeSchema = {
 const faqs = [
   {
     q: "Is Madeira Canyon part of Anthem Henderson?",
-    a: "Yes. Madeira Canyon sits inside the Anthem master-plan footprint in Henderson, NV, with trail access and gated options that differ from Highlands and Coventry street maps.",
+    a: "No. Madeira Canyon is a separate HOA next to Anthem's southern edge in Henderson, NV. It is not one of the six Anthem Community Council members, but buyers often compare it with Anthem Highlands and Coventry.",
   },
   {
     q: "Are Madeira Canyon homes gated?",
@@ -39,7 +39,7 @@ const faqs = [
   },
   {
     q: "How should I compare Madeira Canyon with Coventry or Highlands?",
-    a: "Start with gate preference, trail access, lot size, and view orientation. Then pull live comps by street. Village matching first saves tours on the wrong Anthem parcel.",
+    a: "Start with gate preference, trail access, lot size, and view orientation. Then pull live comps by street. Village matching first saves tours on the wrong parcel.",
   },
 ];
 
@@ -69,14 +69,15 @@ export default function MadeiraCanyonPage() {
           <section className="mx-auto mb-12 max-w-4xl text-center">
             <p className="mb-4 inline-flex items-center rounded-full bg-sky-100 px-4 py-2 text-sm font-semibold text-sky-900">
               <Mountain className="mr-2 h-4 w-4" aria-hidden="true" />
-              Anthem Henderson · Trail-adjacent options
+              Next to Anthem Henderson · Trail-adjacent options
             </p>
             <h1 className="mb-4 text-4xl font-bold text-slate-900 md:text-5xl">
               Madeira Canyon Homes
             </h1>
             <p className="mx-auto max-w-2xl text-lg text-slate-600">
-              Trail-adjacent Anthem living with gated and open-street options —
-              matched by HOA map, lot position, and live comps before you tour.
+              Trail-adjacent living next to Anthem with gated and open-street
+              options — matched by HOA map, lot position, and live comps before
+              you tour.
             </p>
           </section>
 
@@ -84,7 +85,7 @@ export default function MadeiraCanyonPage() {
             <div className="relative aspect-[21/9]">
               <Image
                 src="/images/neighborhoods/anthem-listings-h2.jpg"
-                alt="Madeira Canyon Anthem Henderson foothill homes near desert trails"
+                alt="Madeira Canyon foothill homes next to Anthem Henderson near desert trails"
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 960px"

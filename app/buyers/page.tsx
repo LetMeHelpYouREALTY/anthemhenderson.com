@@ -98,10 +98,10 @@ const neighborhoods = [
     description: "Established foothill neighborhood streets",
   },
   {
-    name: "Madeira Canyon",
-    href: "/neighborhoods/madeira-canyon",
+    name: "Terra Bella",
+    href: "/55-plus-communities/terra-bella",
     price: "Call comps",
-    description: "Trail-adjacent gated Anthem options",
+    description: "55+ elevator-served Anthem condominiums",
   },
 ];
 
@@ -200,7 +200,7 @@ export default function BuyersPage() {
               Anthem deals turn on village fit, HOA tier, and floor-plan comps —
               not valley averages. Here is what to expect when you buy with Dr.
               Jan Duffy inside Sun City Anthem, Solera, Country Club, Highlands,
-              Coventry, or Madeira Canyon.
+              Coventry, or Terra Bella.
             </p>
             <div className="space-y-6">
               {buyingSteps.map((step, index) => {
@@ -361,7 +361,7 @@ export default function BuyersPage() {
                 </h3>{" "}
                 <p className="text-slate-600 text-sm">
                   {" "}
-                  SCA, Solera, Country Club, Highlands, Coventry, Madeira{" "}
+                  SCA, Solera, Country Club, Highlands, Coventry, Terra Bella{" "}
                 </p>
               </div>
               <div className="text-center">
@@ -479,7 +479,7 @@ export default function BuyersPage() {
                 },
                 {
                   q: "Which Anthem villages should buyers compare first?",
-                  a: "Start with Sun City Anthem and Solera for 55+ paths, Anthem Country Club for guard-gated golf estates, and Highlands / Coventry / Madeira Canyon for foothill single-family. Dr. Jan maps square footage, dues, commute times, and live comps before you tour.",
+                  a: "Start with Sun City Anthem and Solera for 55+ paths, Anthem Country Club for guard-gated golf estates, and Highlands and Coventry for foothill single-family. Dr. Jan maps square footage, dues, commute times, and live comps before you tour.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">

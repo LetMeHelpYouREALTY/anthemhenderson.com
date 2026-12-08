@@ -153,7 +153,7 @@ export const businessInfo = {
     "https://www.facebook.com/drjanduffy",
     "https://www.instagram.com/drjanduffy",
     "https://www.linkedin.com/in/drjanduffy",
-    "https://www.youtube.com/@drjanduffy",
+    "https://www.youtube.com/@DrDuffy",
     "https://twitter.com/drjanduffy",
   ],
 
@@ -182,7 +182,7 @@ Specialized services include: buyer and seller representation, luxury home sales
 Dr. Jan's approach is simple: treat every client like family, know the market inside and out, and never stop working until the deal closes successfully.`,
 
   // Section 3: Where - Areas served (~250 words)
-  whereWeServe: `This site focuses on Anthem Henderson real estate across the six Anthem villages — Sun City Anthem, Solera at Anthem, Anthem Country Club, Anthem Highlands, Coventry, and Madeira Canyon — with village matching, floor-plan comps, and lot-position pricing.
+  whereWeServe: `This site focuses on Anthem Henderson real estate across the six Anthem communities — Sun City Anthem, Solera at Anthem, Anthem Country Club, Anthem Highlands, Coventry, and Terra Bella — with village matching, floor-plan comps, and lot-position pricing.
 
 55+ dual-path expertise compares resort-scale Sun City Anthem with smaller guard-gated Solera. Luxury work centers on Anthem Country Club estates, membership paths, and private showings. Greater Henderson context is used only to position Anthem comps — not to dilute Anthem focus.
 
@@ -194,7 +194,7 @@ export const gbpFAQs = [
   {
     question: "What areas does Dr. Jan Duffy serve?",
     answer:
-      "This site focuses on Anthem Henderson — Sun City Anthem, Solera at Anthem, Anthem Country Club, Anthem Highlands, Coventry, and Madeira Canyon. Call (702) 500-0453 for Anthem village matching.",
+      "This site focuses on Anthem Henderson — Sun City Anthem, Solera at Anthem, Anthem Country Club, Anthem Highlands, Coventry, and Terra Bella. Call (702) 500-0453 for Anthem village matching.",
   },
   {
     question: "Does Dr. Jan help buyers relocating from California?",
@@ -283,7 +283,7 @@ export function generateLocalBusinessSchema() {
       "https://www.facebook.com/drjanduffy",
       "https://www.instagram.com/drjanduffy",
       "https://www.linkedin.com/in/drjanduffy",
-      "https://www.youtube.com/@drjanduffy",
+      "https://www.youtube.com/@DrDuffy",
       "https://en.wikipedia.org/wiki/Henderson,_Nevada",
       "https://en.wikipedia.org/wiki/Las_Vegas",
       "https://www.cityofhenderson.com/",

@@ -183,15 +183,15 @@ export const anthemCommunities = [
     ],
   },
   {
-    name: "Madeira Canyon",
-    slug: "madeira-canyon",
+    name: "Terra Bella",
+    slug: "terra-bella",
     description:
-      "Trail-adjacent gated and open-street options inside the Anthem master plan",
+      "55+ elevator-served condominiums inside the Anthem master plan — lock-and-leave compare with Sun City Anthem and Solera",
     highlights: [
-      "Trail adjacency",
-      "Gated options",
-      "Anthem HOA map",
-      "Private showings",
+      "55+ condominiums",
+      "Elevator-served buildings",
+      "Anthem Community Council member",
+      "Compare with SCA & Solera",
     ],
   },
 ];

@@ -65,9 +65,10 @@ const popularRelocationAreas = [
     from: "Live comps",
   },
   {
-    name: "Madeira Canyon",
-    best: "Trail-adjacent gated",
-    highlights: "Gated Anthem options with trail access and private tours",
+    name: "Terra Bella",
+    best: "55+ condominiums",
+    highlights:
+      "Elevator-served Anthem lock-and-leave — compare with SCA and Solera",
     from: "Live comps",
   },
 ];
@@ -442,7 +443,7 @@ export default function RelocationPage() {
                 },
                 {
                   q: "Which Anthem villages should relocators compare first?",
-                  a: "Start with Sun City Anthem and Solera for 55+ paths, Anthem Country Club for guard-gated golf estates, and Highlands / Coventry / Madeira Canyon for foothill single-family. Dr. Jan maps square footage, dues, commute times, and live comps.",
+                  a: "Start with Sun City Anthem and Solera for 55+ paths, Anthem Country Club for guard-gated golf estates, and Highlands and Coventry for foothill single-family. Dr. Jan maps square footage, dues, commute times, and live comps.",
                 },
                 {
                   q: "How does Anthem cost of living compare to California?",

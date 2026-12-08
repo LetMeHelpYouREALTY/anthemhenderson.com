@@ -39,7 +39,7 @@ const faqs = [
   },
   {
     q: "Should I compare Highlands with Coventry or Madeira Canyon?",
-    a: "Yes. Coventry and Madeira Canyon sit in the same Anthem footprint with different HOA maps, trail access, and gated options. Village matching first saves wasted tours.",
+    a: "Yes. Coventry sits inside Anthem; Madeira Canyon is a separate HOA next door. Each has different HOA maps, trail access, and gated options. Village matching first saves wasted tours.",
   },
 ];
 
