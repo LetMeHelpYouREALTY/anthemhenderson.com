@@ -438,8 +438,8 @@ export default function CaliforniaRelocatorPage() {
                 <p className="text-slate-600">
                   Start with Sun City Anthem and Solera for 55+ paths, Anthem
                   Country Club for guard-gated golf estates, and Highlands and
-                  Coventry for foothill single-family. Dr. Jan
-                  maps square footage, dues, commute times, and live comps.
+                  Coventry for foothill single-family. Dr. Jan maps square
+                  footage, dues, commute times, and live comps.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

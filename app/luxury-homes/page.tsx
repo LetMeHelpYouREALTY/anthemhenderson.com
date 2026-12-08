@@ -276,10 +276,9 @@ export default function LuxuryHomesPage() {
               Premier Anthem Luxury Communities
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Start with Anthem Country Club, Highlands estates,
-              and premium Solera lots. Nearby Henderson alternatives are listed
-              only as compare sets — never as a substitute for Anthem village
-              expertise.
+              Start with Anthem Country Club, Highlands estates, and premium
+              Solera lots. Nearby Henderson alternatives are listed only as
+              compare sets — never as a substitute for Anthem village expertise.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {luxuryNeighborhoods.map((neighborhood) => (

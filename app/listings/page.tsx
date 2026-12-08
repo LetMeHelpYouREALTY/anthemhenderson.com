@@ -449,9 +449,9 @@ export default function ListingsPage() {
                   </h3>
                   <p className="text-slate-600 text-sm">
                     Map to Sun City Anthem, Solera, Country Club, Highlands,
-                    Coventry, or Terra Bella first. Then set MLS alerts by
-                    floor plan and lot position so you never miss the Anthem
-                    listing that fits.
+                    Coventry, or Terra Bella first. Then set MLS alerts by floor
+                    plan and lot position so you never miss the Anthem listing
+                    that fits.
                   </p>
                 </div>
               </div>
