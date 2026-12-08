@@ -167,9 +167,10 @@ export default function NeighborhoodsPage() {
               Anthem Henderson Neighborhoods
             </h1>
             <p className="mt-4 max-w-2xl text-lg text-white/90">
-              Six villages. One master plan. Dr. Jan Duffy matches you to the
-              right Anthem street — Sun City, Solera, Country Club, Highlands,
-              Coventry, or Terra Bella — before the first tour.
+              Six Anthem communities, plus Madeira Canyon next door. Dr. Jan
+              Duffy matches you to the right street — Sun City, Solera, Country
+              Club, Highlands, Coventry, or Terra Bella inside Anthem, or
+              Madeira Canyon just outside — before the first tour.
             </p>
           </div>
         </section>

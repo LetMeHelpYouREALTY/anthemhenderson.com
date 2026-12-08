@@ -230,7 +230,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
         {
           question: "Should Coventry buyers also see Madeira Canyon?",
           answer:
-            "Yes when you want gated or trail-adjacent options in the same Anthem footprint. Village matching first keeps weekend tours on streets that match your gate, dues, and view priorities.",
+            "Yes when you want gated or trail-adjacent options right next to Anthem; Madeira Canyon is a separate HOA outside the master plan. Village matching first keeps weekend tours on streets that match your gate, dues, and view priorities.",
         },
       ],
     },
@@ -265,7 +265,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
           question:
             "How should I compare Madeira Canyon with Coventry or Highlands?",
           answer:
-            "Start with gate preference, trail access, lot size, and view orientation. Then pull live comps by street. Village matching first saves tours on the wrong Anthem parcel.",
+            "Start with gate preference, trail access, lot size, and view orientation. Then pull live comps by street. Village matching first saves tours on the wrong parcel.",
         },
       ],
     },

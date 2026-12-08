@@ -39,7 +39,7 @@ const faqs = [
   },
   {
     q: "Should Coventry buyers also see Madeira Canyon?",
-    a: "Yes when you want gated or trail-adjacent options in the same Anthem footprint. Village matching first keeps weekend tours on streets that match your gate, dues, and view priorities.",
+    a: "Yes when you want gated or trail-adjacent options right next to Anthem; Madeira Canyon is a separate HOA outside the master plan. Village matching first keeps weekend tours on streets that match your gate, dues, and view priorities.",
   },
 ];
 

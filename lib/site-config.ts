@@ -190,7 +190,7 @@ export const anthemCommunities = [
     highlights: [
       "Trail adjacency",
       "Gated options",
-      "Anthem HOA map",
+      "Separate HOA map",
       "Private showings",
     ],
   },
