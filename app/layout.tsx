@@ -3,6 +3,7 @@ import { GeistSans } from "geist/font/sans";
 import "./globals.css";
 import { headers } from "next/headers";
 import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import RouteJsonLd from "@/components/seo/RouteJsonLd";
 import RealScoutScript from "@/components/realscout/RealScoutScript";
 import AIChatWidgetLazy from "@/components/chat/AIChatWidgetLazy";
@@ -59,6 +60,7 @@ export default function RootLayout({
         {children}
         <AIChatWidgetLazy />
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
