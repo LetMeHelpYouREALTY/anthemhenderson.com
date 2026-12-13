@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { GeistSans } from "geist/font/sans";
 import "./globals.css";
 import { headers } from "next/headers";
-import { Analytics } from "@vercel/analytics/react";
+import { Analytics } from "@vercel/analytics/next";
 import RouteJsonLd from "@/components/seo/RouteJsonLd";
 import RealScoutScript from "@/components/realscout/RealScoutScript";
 import AIChatWidgetLazy from "@/components/chat/AIChatWidgetLazy";
