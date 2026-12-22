@@ -4,7 +4,6 @@
  *
  * GBP (locations/17522619292212217730) — Verified 2026-12-07:
  * - Name: Anthem Henderson | Homes By Dr. Jan Duffy
- * - Address: 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134
  * - Hours: 8:00 AM–8:00 PM, seven days
  * - Phone: (702) 500-0453
  * - Website: https://www.anthemhenderson.com/
@@ -21,25 +20,20 @@ export const GBP_PROFILE_ID = "17522619292212217730";
 export const GBP_STORE_CODE = "18061263362372783358";
 export const GBP_PLACE_ID = "ChIJ7XLw8ta5yIARjTZPjgHJWVQ";
 export const GBP_PROFILE_URL = `https://business.google.com/n/${GBP_PROFILE_ID}/searchprofile`;
-export const GBP_ADDRESS_FULL = officeInfo.address.full;
-export const GBP_ADDRESS_LINE = `${officeInfo.address.street}, ${officeInfo.address.city}, ${officeInfo.address.state} ${officeInfo.address.zip}`;
+/** Brokerage + license line (shown where an office address used to be) */
+export const GBP_ADDRESS_FULL = officeInfo.brokerLicenseLine;
 
-const mapsQuery = encodeURIComponent(GBP_ADDRESS_FULL);
-
-/** Google Maps embed for the verified GBP office pin */
-export const GBP_MAPS_EMBED_URL = `https://maps.google.com/maps?q=${mapsQuery}&z=16&output=embed`;
-/** Directions deep link to the verified GBP address */
-export const GBP_DIRECTIONS_URL = `https://www.google.com/maps/dir/?api=1&destination=${mapsQuery}`;
+/** Book a 15-minute call */
+export const BOOK_CALL_URL =
+  "https://calendly.com/drjanduffy/15min?utm_source=anthemhenderson-com&utm_medium=website&utm_campaign=book-a-call";
 /** Google reviews for this place ID */
 export const GBP_REVIEWS_URL = `https://search.google.com/local/reviews?placeid=${GBP_PLACE_ID}`;
 
 export function gbpPostalAddress() {
   return {
     "@type": "PostalAddress" as const,
-    streetAddress: officeInfo.address.street,
     addressLocality: officeInfo.address.city,
     addressRegion: officeInfo.address.state,
-    postalCode: officeInfo.address.zip,
     addressCountry: "US" as const,
   };
 }

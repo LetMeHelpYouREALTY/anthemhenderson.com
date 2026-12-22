@@ -6,7 +6,7 @@
  * @see https://developers.google.com/search/docs/appearance/structured-data
  */
 
-import { siteConfig, agentInfo, officeInfo, agentStats } from "./site-config";
+import { siteConfig, agentInfo, agentStats } from "./site-config";
 import {
   GBP_HOST,
   GBP_PHONE_TEL,
@@ -130,11 +130,6 @@ export function generateRealEstateAgentSchema() {
     email: agentInfo.email,
     priceRange: "$$",
     address: gbpPostalAddress(),
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: officeInfo.coordinates.lat,
-      longitude: officeInfo.coordinates.lng,
-    },
     areaServed: [
       { "@type": "Place", name: "Anthem, Henderson, NV" },
       { "@type": "Place", name: "Sun City Anthem" },

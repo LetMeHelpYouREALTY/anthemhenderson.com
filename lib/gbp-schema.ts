@@ -12,10 +12,8 @@ export const businessInfo = {
   // NAP - Must match GBP exactly
   name: "Anthem Henderson | Homes By Dr. Jan Duffy",
   address: {
-    streetAddress: officeInfo.address.street,
     addressLocality: officeInfo.address.city,
     addressRegion: officeInfo.address.state,
-    postalCode: officeInfo.address.zip,
     addressCountry: "US",
   },
   phone: {
@@ -38,12 +36,6 @@ export const businessInfo = {
     friday: `${officeInfo.hours.opens}-${officeInfo.hours.closes}`,
     saturday: `${officeInfo.hours.opens}-${officeInfo.hours.closes}`,
     sunday: `${officeInfo.hours.opens}-${officeInfo.hours.closes}`,
-  },
-
-  // Geo coordinates — aligned with officeInfo in site-config
-  geo: {
-    latitude: officeInfo.coordinates.lat,
-    longitude: officeInfo.coordinates.lng,
   },
 
   // Service areas — Anthem-first GEO
@@ -186,7 +178,7 @@ Dr. Jan's approach is simple: treat every client like family, know the market in
 
 55+ dual-path expertise compares resort-scale Sun City Anthem with smaller guard-gated Solera. Luxury work centers on Anthem Country Club estates, membership paths, and private showings. Greater Henderson context is used only to position Anthem comps — not to dilute Anthem focus.
 
-Office located at 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134. Open 7 days, 8:00 AM-8:00 PM. Call (702) 500-0453 for Anthem Henderson homes today.`,
+Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC. Open 7 days, 8:00 AM-8:00 PM. Call (702) 500-0453 for Anthem Henderson homes today.`,
 };
 
 // FAQ Schema for GBP Q&A section
@@ -235,7 +227,7 @@ export const gbpFAQs = [
   {
     question: "How do I schedule a consultation with Dr. Jan Duffy?",
     answer:
-      "Call or text (702) 500-0453 for immediate assistance, or email homes@heyberkshire.com. Office visits available at 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134. Open 7 days, 8:00 AM-8:00 PM.",
+      "Call or text (702) 500-0453 for immediate assistance, or email homes@heyberkshire.com. Open 7 days, 8:00 AM-8:00 PM.",
   },
   {
     question: "Does Dr. Jan help with investment properties in Las Vegas?",
@@ -257,11 +249,6 @@ export function generateLocalBusinessSchema() {
     email: businessInfo.email,
     priceRange: businessInfo.priceRange,
     address: gbpPostalAddress(),
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: businessInfo.geo.latitude,
-      longitude: businessInfo.geo.longitude,
-    },
     openingHoursSpecification: gbpOpeningHoursSpecification(),
     areaServed: businessInfo.serviceAreas.map((area) => ({
       "@type": "City",

@@ -102,7 +102,7 @@ export default async function Footer() {
                 HomeServices Nevada Properties · License S.0197614.LLC
               </p>
               <p className="text-xs text-muted-foreground">
-                {officeInfo.address.full} · {GBP_PHONE_DISPLAY} · Open{" "}
+                {GBP_PHONE_DISPLAY} · Open{" "}
                 {officeInfo.hours.display}, 7 days ·{" "}
                 <a
                   href={GBP_WEBSITE}

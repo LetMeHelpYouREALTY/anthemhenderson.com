@@ -1,16 +1,15 @@
-import { Phone, MapPin, Navigation, Star } from "lucide-react";
+import { Phone, MapPin, Calendar, Star } from "lucide-react";
 import { officeInfo, siteConfig } from "@/lib/site-config";
 import {
+  BOOK_CALL_URL,
   GBP_ADDRESS_FULL,
-  GBP_DIRECTIONS_URL,
-  GBP_MAPS_EMBED_URL,
   GBP_PHONE_DISPLAY,
   GBP_PHONE_TEL,
   GBP_REVIEWS_URL,
 } from "@/lib/gbp-nap";
 
 type OfficeLocationBlockProps = {
-  /** Show the Google Map embed under the NAP block */
+  /** Deprecated: no office map is shown */
   showMap?: boolean;
   /** When true, skip name/address/hours (page already shows NAP) */
   actionsOnly?: boolean;
@@ -18,11 +17,9 @@ type OfficeLocationBlockProps = {
 };
 
 /**
- * Verified GBP office NAP + Call / Directions / Reviews actions.
- * Address must match Google Business Profile exactly.
+ * Brokerage + license line with Call / Book a call / Reviews actions.
  */
 export default function OfficeLocationBlock({
-  showMap = true,
   actionsOnly = false,
   className = "",
 }: OfficeLocationBlockProps) {
@@ -57,13 +54,13 @@ export default function OfficeLocationBlock({
           Call {GBP_PHONE_DISPLAY}
         </a>
         <a
-          href={GBP_DIRECTIONS_URL}
+          href={BOOK_CALL_URL}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 rounded-lg border border-border bg-background px-4 py-2 text-sm font-semibold text-foreground transition-colors hover:bg-muted"
         >
-          <Navigation className="h-4 w-4" aria-hidden="true" />
-          Directions
+          <Calendar className="h-4 w-4" aria-hidden="true" />
+          Book a call
         </a>
         <a
           href={GBP_REVIEWS_URL}
@@ -75,19 +72,6 @@ export default function OfficeLocationBlock({
           View Google Reviews
         </a>
       </div>
-
-      {showMap ? (
-        <div className="mt-4 overflow-hidden rounded-xl border border-border">
-          <iframe
-            title={`Map to ${siteConfig.name} at ${GBP_ADDRESS_FULL}`}
-            src={GBP_MAPS_EMBED_URL}
-            className="h-64 w-full"
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            allowFullScreen
-          />
-        </div>
-      ) : null}
     </div>
   );
 }

@@ -33,19 +33,14 @@ export const agentInfo = {
 
 export const officeInfo = {
   name: "Berkshire Hathaway HomeServices Nevada Properties",
-  // NAP must match Google Business Profile exactly (incl. "suite" casing)
+  // No street address shown on this site (city/state only)
   address: {
-    street: "9406 W Lake Mead Blvd suite 100",
     city: "Las Vegas",
     state: "NV",
-    zip: "89134",
-    full: "9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134",
   },
-  coordinates: {
-    // 9406 W Lake Mead Blvd, Las Vegas, NV 89134 (verified GBP pin)
-    lat: 36.20735,
-    lng: -115.3008,
-  },
+  /** Shown where an office address used to be */
+  brokerLicenseLine:
+    "Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC",
   phone: "(702) 500-0453",
   phoneTel: "tel:+17025000453",
   /** Match GBP regularHours: 8:00 AM–8:00 PM, seven days */

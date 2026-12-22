@@ -92,7 +92,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   "/contact": page(
     "/contact",
     "Contact Dr. Jan Duffy — Anthem Henderson Real Estate",
-    `Call or text ${PHONE} to buy or sell in Anthem Henderson. Office: ${officeInfo.address.full}.`,
+    `Call or text ${PHONE} to buy or sell in Anthem Henderson. ${officeInfo.brokerLicenseLine}.`,
     crumbs({ name: "Contact", url: "/contact" }),
     {
       // Must match visible FAQs on app/contact/page.tsx
@@ -109,7 +109,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
         },
         {
           question: "How quickly can you respond to inquiries?",
-          answer: `I typically respond to calls, texts, and emails within 2 hours during business hours (${officeInfo.hours.display} daily). For urgent matters, calling or texting ${PHONE} is the fastest way to reach me. Office: ${officeInfo.address.full}.`,
+          answer: `I typically respond to calls, texts, and emails within 2 hours during business hours (${officeInfo.hours.display} daily). For urgent matters, calling or texting ${PHONE} is the fastest way to reach me.`,
         },
         {
           question: "Do you charge for consultations?",
@@ -775,14 +775,10 @@ export function createPageMetadata(pathname: string): Metadata {
     other: {
       "geo.region": "US-NV",
       "geo.placename": seo.geoFocus ?? "Anthem Henderson, NV",
-      "geo.position": `${officeInfo.coordinates.lat};${officeInfo.coordinates.lng}`,
-      ICBM: `${officeInfo.coordinates.lat}, ${officeInfo.coordinates.lng}`,
       "llms-txt": `${BASE_URL}/llms.txt`,
       // GBP NAP mirror for crawlers / local SEO tools
-      "business:contact_data:street_address": officeInfo.address.street,
       "business:contact_data:locality": officeInfo.address.city,
       "business:contact_data:region": officeInfo.address.state,
-      "business:contact_data:postal_code": officeInfo.address.zip,
       "business:contact_data:country_name": "United States",
       "business:contact_data:phone_number": officeInfo.phone,
       "business:contact_data:website": siteConfig.websiteUri,

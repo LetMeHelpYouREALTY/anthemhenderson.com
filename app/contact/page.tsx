@@ -105,13 +105,10 @@ export default function ContactPage() {
                   <MapPin className="h-6 w-6 text-blue-600 mr-4 flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-slate-900 mb-1">
-                      Office address
+                      Brokerage
                     </h3>
                     <p className="text-slate-700 font-medium">
                       {GBP_ADDRESS_FULL}
-                    </p>
-                    <p className="text-sm text-slate-500 mt-1">
-                      Matches verified Google Business Profile
                     </p>
                   </div>
                 </div>
@@ -293,7 +290,7 @@ export default function ContactPage() {
                 },
                 {
                   q: "How quickly can you respond to inquiries?",
-                  a: "I typically respond to calls, texts, and emails within 2 hours during business hours (8:00 AM-8:00 PM daily). For urgent matters, calling or texting (702) 500-0453 is the fastest way to reach me. Office: 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134.",
+                  a: "I typically respond to calls, texts, and emails within 2 hours during business hours (8:00 AM-8:00 PM daily). For urgent matters, calling or texting (702) 500-0453 is the fastest way to reach me.",
                 },
                 {
                   q: "Do you charge for consultations?",
