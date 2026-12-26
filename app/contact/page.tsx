@@ -153,7 +153,7 @@ export default function ContactPage() {
                   </h2>
                   <p className="text-blue-100">
                     Book a time that works for you—phone consultation, property
-                    showing, or in-person meeting at our office.
+                    showing, or an in-person meeting.
                   </p>
                 </div>
                 <CalendlyWidget height="600px" />

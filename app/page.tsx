@@ -702,14 +702,14 @@ export default function Home() {
             </div>
           </section>
 
-          {/* NAP + map */}
+          {/* NAP */}
           <section
-            aria-label="Office location"
+            aria-label="Contact"
             className="w-full border-b border-border bg-background"
           >
             <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
               <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-muted-foreground">
-                Visit / Contact
+                Contact
               </p>
               <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
                 Anthem Henderson | Homes By Dr. Jan Duffy
