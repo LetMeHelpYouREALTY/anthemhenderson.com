@@ -322,7 +322,7 @@ export default function MarketInsightsPage() {
                   </span>
                 </div>
                 <p className="text-slate-600 text-sm mb-3">
-                  Tech corridor growth, safety rankings, and quality of life
+                  Tech corridor growth and parks and trails
                   driving consistent demand. Expect continued 4-6% appreciation.
                 </p>
                 <div className="text-sm text-slate-500">
@@ -444,24 +444,6 @@ export default function MarketInsightsPage() {
                   </li>
                 </ul>
               </div>
-            </div>
-          </section>
-
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-900 text-white rounded-xl p-8">
-              <blockquote className="text-lg italic mb-4">
-                "Understanding market forces—not just current prices—separates
-                informed decisions from reactive ones. Las Vegas is no longer
-                just a gaming and tourism economy. Tech investment, California
-                migration, and economic diversification are reshaping which
-                neighborhoods will outperform. As a REALTOR®, I help clients
-                position themselves for where the market is going, not just
-                where it's been."
-              </blockquote>
-              <cite className="text-slate-300 font-semibold">
-                — Dr. Jan Duffy, REALTOR®
-              </cite>
             </div>
           </section>
 

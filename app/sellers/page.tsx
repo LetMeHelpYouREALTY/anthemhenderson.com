@@ -325,26 +325,6 @@ export default function SellersPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Expert Selling Advice
-            </h2>
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Pricing an Anthem home correctly from day one is the single
-                most important factor in getting top dollar. Wrong village comps
-                — Solera against Sun City Anthem, or Highlands against Country
-                Club — burn days on market. I price by floor plan, elevation,
-                and lot position so Anthem buyers compete instead of waiting for
-                a cut."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, REALTOR® | Licensed Since 2008
-              </cite>
-            </div>
-          </section>
-
           {/* What's Included */}
           <section className="mb-16 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">

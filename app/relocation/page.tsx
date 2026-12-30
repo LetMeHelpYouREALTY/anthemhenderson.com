@@ -60,7 +60,7 @@ const popularRelocationAreas = [
   },
   {
     name: "Anthem Coventry",
-    best: "Established foothill streets",
+    best: "Foothill streets with mature landscaping",
     highlights: "Anthem SFR without 55+ rules — village matching first",
     from: "Live comps",
   },
@@ -459,7 +459,7 @@ export default function RelocationPage() {
                 },
                 {
                   q: "Where can I find public crime data for Henderson?",
-                  a: "Henderson Police and LVMPD publish crime data online. Dr. Jan can point you to those public sources for any Anthem or Henderson street you are considering.",
+                  a: "Crime data is public. See the police department's crime map (Henderson Police or LVMPD).",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">

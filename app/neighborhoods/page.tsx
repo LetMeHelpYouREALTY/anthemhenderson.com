@@ -76,7 +76,7 @@ const anthemVillages = [
     href: "/neighborhoods/anthem-coventry",
     medianPrice: "Live comps",
     description:
-      "Established Anthem move-up streets — foothill and valley views with comps by lot position inside the master plan.",
+      "Anthem move-up streets with mature landscaping — foothill and valley views with comps by lot position inside the master plan.",
     highlights: [
       "Move-up streets",
       "Foothill views",
@@ -256,20 +256,6 @@ export default function NeighborhoodsPage() {
                 </li>
               ))}
             </ul>
-          </section>
-
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                &ldquo;Anthem is not one neighborhood — it is six villages with
-                different dues, elevations, and buyer pools. I start with
-                village fit, then floor-plan comps, then the offer. That is how
-                Anthem deals stick.&rdquo;
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, REALTOR® · Anthem Henderson
-              </cite>
-            </div>
           </section>
 
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">

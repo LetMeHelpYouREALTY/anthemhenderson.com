@@ -95,7 +95,7 @@ const neighborhoods = [
     name: "Anthem Coventry",
     href: "/neighborhoods/anthem-coventry",
     price: "Call comps",
-    description: "Established foothill neighborhood streets",
+    description: "Foothill neighborhood streets with mature landscaping",
   },
   {
     name: "Terra Bella",

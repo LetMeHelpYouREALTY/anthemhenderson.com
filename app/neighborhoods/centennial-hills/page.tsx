@@ -128,18 +128,14 @@ export default function CentennialHillsPage() {
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="prose prose-lg max-w-none text-slate-700">
               <h2 className="text-3xl font-bold text-slate-900 mb-6">
-                Centennial Hills: Northwest Las Vegas's Established Family
-                Community
+                Centennial Hills: Northwest Las Vegas Homes with Mature
+                Landscaping
               </h2>
               <p>
-                <strong>Centennial Hills</strong> represents the best of
-                established northwest Las Vegas living. While newer communities
-                like Skye Canyon attract attention, Centennial Hills offers
-                something they can't: older neighborhoods with proven schools,
-                established landscaping, and a genuine sense of community built
-                over nearly two decades. Dr. Jan Duffy helps families discover
-                why Centennial Hills remains one of the valley's most desirable
-                addresses.
+                <strong>Centennial Hills</strong> in northwest Las Vegas has
+                neighborhoods built over nearly two decades, with mature
+                landscaping, parks, and trails. Dr. Jan Duffy helps buyers
+                compare floor plans, lots, and HOAs across Centennial Hills.
               </p>
               <p>
                 The community's appeal starts with location. Positioned at the
@@ -151,8 +147,8 @@ export default function CentennialHillsPage() {
                 suggest.
               </p>
               <p>
-                Dr. Jan Duffy knows which streets offer the best mountain views,
-                which school zones are most sought-after, and which HOAs
+                Dr. Jan Duffy knows which streets offer the best mountain views
+                and which HOAs
                 maintain their communities to the highest standards. This deep
                 local knowledge, combined with a commitment to client service,
                 ensures Centennial Hills buyers and sellers receive exceptional
@@ -168,13 +164,11 @@ export default function CentennialHillsPage() {
                   <div className="flex items-center mb-4">
                     <Users className="h-8 w-8 text-blue-600 mr-3" />
                     <h4 className="font-bold text-slate-900 text-lg">
-                      Established Family Community
+                      Parks and Mature Landscaping
                     </h4>
                   </div>
                   <p className="text-slate-600">
-                    Centennial Hills has matured into a true community where
-                    neighbors know each other and families put down roots. The
-                    area features multiple established parks including the
+                    The area features multiple established parks including the
                     popular Centennial Hills Park, community events throughout
                     the year, and the kind of neighborhood stability that
                     creates lifelong friendships and strong property values.
@@ -204,8 +198,7 @@ export default function CentennialHillsPage() {
               </h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Centennial Hills is served by established, well-regarded
-                  schools with proven track records:
+                  Centennial Hills is served by these public schools (check zoning for any address with CCSD):
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -419,27 +412,10 @@ export default function CentennialHillsPage() {
                 can identify properties that represent genuine value. Dr. Jan
                 Duffy helps buyers look beyond surface features to evaluate
                 factors that matter long-term: construction quality, lot
-                positioning, HOA health, and school quality. That expertise
+                positioning, and HOA health. That expertise
                 translates into better purchase decisions and stronger long-term
                 investments.
               </p>
-            </div>
-          </section>
-
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Centennial Hills offers something newer communities are still
-                building: a genuine sense of community. The schools have track
-                records, the neighbors have history, and the landscaping is
-                mature. As a REALTOR®, I help families see beyond the shiny new
-                construction to communities that have proven their value over
-                time."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, REALTOR®
-              </cite>
             </div>
           </section>
 
@@ -503,7 +479,7 @@ export default function CentennialHillsPage() {
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Contact Dr. Jan Duffy, your Centennial Hills expert, for guidance
-              in this established family community.
+              in Centennial Hills.
             </p>
             <a
               href="tel:+17025000453"
