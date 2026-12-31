@@ -23,6 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       path === "/neighborhoods/madeira-canyon" ||
       path === "/listings" ||
       path === "/contact" ||
+      path === "/office-map" ||
       path === "/buyers" ||
       path === "/sellers"
     ) {

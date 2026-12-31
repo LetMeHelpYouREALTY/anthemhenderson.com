@@ -8,7 +8,6 @@ import {
   MapPin,
   Clock,
   Calendar,
-  CheckCircle,
   Star,
   Users,
   Shield,
@@ -18,6 +17,7 @@ import OfficeLocationBlock from "@/components/shared/OfficeLocationBlock";
 import Link from "next/link";
 import { officeInfo } from "@/lib/site-config";
 import { GBP_ADDRESS_FULL, gbpRealEstateAgentNode } from "@/lib/gbp-nap";
+import GbpSpecialHours from "@/components/shared/GbpSpecialHours";
 
 export const metadata = createPageMetadata("/contact");
 
@@ -80,7 +80,7 @@ export default function ContactPage() {
                       (702) 500-0453
                     </a>
                     <p className="text-sm text-slate-500 mt-1">
-                      Available 7 days a week, 8am-8pm
+                      Sunday–Saturday, {officeInfo.hours.display}
                     </p>
                   </div>
                 </div>
@@ -105,10 +105,13 @@ export default function ContactPage() {
                   <MapPin className="h-6 w-6 text-blue-600 mr-4 flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-slate-900 mb-1">
-                      Brokerage
+                      Office Address
                     </h3>
                     <p className="text-slate-700 font-medium">
                       {GBP_ADDRESS_FULL}
+                    </p>
+                    <p className="text-sm text-slate-500 mt-1">
+                      {officeInfo.brokerLicenseLine}
                     </p>
                   </div>
                 </div>
@@ -123,14 +126,16 @@ export default function ContactPage() {
                       {officeInfo.hours.displayLong}
                     </p>
                     <p className="text-sm text-slate-500 mt-1">
-                      Open 7 days a week, {officeInfo.hours.display}
+                      Sunday–Saturday, {officeInfo.hours.display}
                     </p>
+                    <GbpSpecialHours className="mt-3" />
                   </div>
                 </div>
               </div>
 
               <OfficeLocationBlock
                 actionsOnly
+                showMap
                 className="mb-8 rounded-xl border border-slate-200 bg-white p-4"
               />
 
@@ -290,11 +295,19 @@ export default function ContactPage() {
                 },
                 {
                   q: "How quickly can you respond to inquiries?",
-                  a: "I typically respond to calls, texts, and emails within 2 hours during business hours (8:00 AM-8:00 PM daily). For urgent matters, calling or texting (702) 500-0453 is the fastest way to reach me.",
+                  a: "I typically respond to calls, texts, and emails within 2 hours during business hours (8:00 AM-8:00 PM, Sunday–Saturday). Special hours: Dec 31, 2026 and Jan 1, 2027, closed. For urgent matters, calling or texting (702) 500-0453 is the fastest way to reach me.",
                 },
                 {
                   q: "Do you charge for consultations?",
                   a: "No. Initial consultations are always free and without obligation. Whether you're ready to move forward or just exploring your options, there's never any pressure.",
+                },
+                {
+                  q: "Where is the Anthem Henderson office?",
+                  a: "The office is 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134. Call (702) 500-0453 before you visit. The Google Business Profile service area is Las Vegas, NV 89044 and Anthem, Henderson, NV 89052.",
+                },
+                {
+                  q: "What are the office hours?",
+                  a: "Regular hours are Sunday through Saturday, 8:00 AM-8:00 PM. Special hours: Dec 31, 2026, New Year's Eve, closed; Jan 1, 2027, New Year's Day, closed. Online appointments are available. Call (702) 500-0453.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">
@@ -308,7 +321,7 @@ export default function ContactPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 2026
         </div>
       </main>
       <RealScoutListings />

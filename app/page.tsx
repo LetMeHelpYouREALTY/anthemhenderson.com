@@ -16,6 +16,7 @@ import { getFaqsForDomain } from "@/lib/faq-config";
 import { createPageMetadata } from "@/lib/page-seo";
 import { siteConfig } from "@/lib/site-config";
 import { GBP_ADDRESS_FULL } from "@/lib/gbp-nap";
+import GbpMapEmbed from "@/components/shared/GbpMapEmbed";
 
 export const metadata = createPageMetadata("/");
 
@@ -714,16 +715,30 @@ export default function Home() {
               <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
                 Anthem Henderson | Homes By Dr. Jan Duffy
               </h2>
-              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-                Call{" "}
+              <p
+                data-speakable
+                className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground"
+              >
+                Anthem Henderson | Homes By Dr. Jan Duffy is the real estate
+                agent for Anthem Henderson. Call{" "}
                 <a
                   href="tel:+17025000453"
                   className="text-primary hover:underline"
                 >
                   (702) 500-0453
-                </a>{" "}
-                · Open 7 days, 8:00 AM-8:00 PM · {GBP_ADDRESS_FULL}.
+                </a>
+                . The office is {GBP_ADDRESS_FULL}. Regular hours are Sunday
+                through Saturday, 8:00 AM-8:00 PM. Special hours: Dec 31, 2026
+                and Jan 1, 2027, closed.{" "}
+                <Link
+                  href="/google-business"
+                  className="text-primary hover:underline"
+                >
+                  Google Business Profile
+                </Link>
+                .
               </p>
+              <GbpMapEmbed className="mt-6 max-w-3xl" />
             </div>
           </section>
         </main>

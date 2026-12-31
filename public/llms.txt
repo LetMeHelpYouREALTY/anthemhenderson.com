@@ -9,8 +9,13 @@
 - Brokerage: Berkshire Hathaway HomeServices Nevada Properties
 - Phone (CTA): (702) 500-0453
 - Email: homes@heyberkshire.com
-- Brokerage: Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC
-- Hours: 8:00 AM-8:00 PM, 7 days
+- Category: Real estate agent
+- Location: 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134
+- Service area: Las Vegas, NV 89044, USA; Anthem, Henderson, NV 89052, USA
+- Hours: Sunday–Saturday 8:00 AM–8:00 PM
+- Special hours: Dec 31, 2026 New Year's Eve Closed; Jan 1, 2027 New Year's Day Closed
+- Opening date: September 2007
+- Service options: Offers online appointments
 - Site (canonical / GSC primary): https://www.anthemhenderson.com/
 
 ## Geo focus
@@ -29,12 +34,17 @@
 - https://www.anthemhenderson.com/faq — Frequently asked questions
 - https://www.anthemhenderson.com/contact — Contact / NAP
 - https://www.anthemhenderson.com/google-business — Google Business Profile support
+- https://www.anthemhenderson.com/office-map — Office map and directions
 
 ## Direct answers (AEO)
+- What is the business? Anthem Henderson | Homes By Dr. Jan Duffy, a real estate agent. Call (702) 500-0453.
+- Where is the office? 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134. Office map: https://www.anthemhenderson.com/office-map.
+- What is the service area? Las Vegas, NV 89044, USA and Anthem, Henderson, NV 89052, USA.
+- What are the hours? Sunday–Saturday 8:00 AM–8:00 PM. Closed Dec 31, 2026 and Jan 1, 2027.
 - Who helps buy/sell in Anthem Henderson? Call (702) 500-0453 for Anthem village matching and services.
 - What is Anthem? Henderson's largest master-planned community on the McCullough foothills.
 - Difference between Sun City Anthem and Solera? SCA is large resort-scale 55+; Solera is smaller guard-gated 55+.
-- How to get live pricing? Call 702-500-0453 for comps by floor plan and lot.
+- How to get live pricing? Call 702-500-0453 for comps by floor plan and lot. Valuations start with closed Anthem sales, not ZIP-wide averages.
 
 ## Fair housing
 Content describes property features, amenities, square footage, and commute facts — not protected-class proxies.

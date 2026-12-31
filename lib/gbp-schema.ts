@@ -3,17 +3,28 @@
 
 import { officeInfo, siteConfig } from "@/lib/site-config";
 import {
+  GBP_CATEGORY,
+  GBP_DESCRIPTION,
+  GBP_FOUNDING_DATE,
+  GBP_MAPS_URL,
+  GBP_ONLINE_APPOINTMENTS,
+  GBP_SERVICE_AREAS,
+  GBP_SOCIAL_PROFILES,
   GBP_WEBSITE,
+  gbpAreaServed,
   gbpOpeningHoursSpecification,
   gbpPostalAddress,
+  gbpSpecialOpeningHoursSpecification,
 } from "@/lib/gbp-nap";
 
 export const businessInfo = {
   // NAP - Must match GBP exactly
   name: "Anthem Henderson | Homes By Dr. Jan Duffy",
   address: {
+    streetAddress: officeInfo.address.street,
     addressLocality: officeInfo.address.city,
     addressRegion: officeInfo.address.state,
+    postalCode: officeInfo.address.postalCode,
     addressCountry: "US",
   },
   phone: {
@@ -38,21 +49,13 @@ export const businessInfo = {
     sunday: `${officeInfo.hours.opens}-${officeInfo.hours.closes}`,
   },
 
-  // Service areas — Anthem-first GEO
-  serviceAreas: [
-    "Anthem, Henderson, NV",
-    "Sun City Anthem, NV",
-    "Solera at Anthem, NV",
-    "Anthem Country Club, NV",
-    "Henderson, NV",
-    "Las Vegas, NV",
-    "Clark County, NV",
-  ],
+  // Service areas — exact GBP service area
+  serviceAreas: [...GBP_SERVICE_AREAS],
 
-  // Categories - Primary + Secondary for GBP
+  // Categories - Primary GBP category only (secondary categories were not on the pasted profile)
   categories: {
-    primary: "Real Estate Agent",
-    secondary: ["Real Estate Agency", "Real Estate Consultant"],
+    primary: GBP_CATEGORY,
+    secondary: [] as string[],
   },
 
   // Services - Each creates searchable fields in GBP
@@ -114,52 +117,27 @@ export const businessInfo = {
     },
   ],
 
-  // Attributes for GBP - Fill out ALL available
+  // Attributes confirmed on the pasted GBP only
   attributes: {
-    // Accessibility (important for GBP)
-    accessibility: [
-      "Wheelchair accessible entrance",
-      "Wheelchair accessible parking lot",
-      "Wheelchair accessible restroom",
-    ],
-    // Service options
-    serviceOptions: [
-      "Online appointments",
-      "Onsite services",
-      "Same-day appointments",
-    ],
-    // Highlights
-    highlights: ["Identifies as women-owned", "LGBTQ+ friendly", "Veteran-led"],
-    // Offerings
-    offerings: ["Free consultation", "Free estimates"],
-    // Amenities
-    amenities: ["Free Wi-Fi", "Free parking"],
-    // Planning
-    planning: ["Appointment required", "Accepts new clients"],
-    // Payments (if applicable)
-    payments: ["Credit cards", "Checks", "Wire transfer"],
+    accessibility: [] as string[],
+    serviceOptions: [GBP_ONLINE_APPOINTMENTS],
+    highlights: [] as string[],
+    offerings: [] as string[],
+    amenities: [] as string[],
+    planning: [] as string[],
+    payments: [] as string[],
   },
 
-  // Social profiles for sameAs schema
-  socialProfiles: [
-    "https://www.facebook.com/drjanduffy",
-    "https://www.instagram.com/drjanduffy",
-    "https://www.linkedin.com/in/drjanduffy",
-    "https://www.youtube.com/@DrDuffy",
-    "https://twitter.com/drjanduffy",
-  ],
+  // Social profiles for sameAs schema — exact GBP URLs
+  socialProfiles: [...GBP_SOCIAL_PROFILES],
 
-  // Languages spoken
-  languages: ["English", "Spanish"],
-
-  // Payment methods accepted
-  paymentAccepted: ["Credit Card", "Check", "Wire Transfer"],
-
-  // Year established
-  foundingDate: "2010",
+  foundingDate: GBP_FOUNDING_DATE,
 };
 
-// 750-word GBP Description (3 sections)
+/** Official GBP description, pasted 2026-12-31 */
+export const gbpOfficialDescription = GBP_DESCRIPTION;
+
+// Additional site copy used below the official GBP description
 export const gbpDescription = {
   // Section 1: Who you are/mission (~250 words)
   whoWeAre: `Dr. Jan Duffy is a trusted REALTOR®, licensed since 2008 · 35 years in Las Vegas and a Las Vegas REALTOR®. Dr. Jan combines local expertise with world-class resources to deliver exceptional results for buyers and sellers alike.
@@ -181,58 +159,42 @@ Dr. Jan's approach is simple: treat every client like family, know the market in
 Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC. Open 7 days, 8:00 AM-8:00 PM. Call (702) 500-0453 for Anthem Henderson homes today.`,
 };
 
-// FAQ Schema for GBP Q&A section
+/** GBP Q&A answers. Visible on /google-business and mirrored in FAQ schema. */
 export const gbpFAQs = [
   {
-    question: "What areas does Dr. Jan Duffy serve?",
+    question: "What is Anthem Henderson | Homes By Dr. Jan Duffy?",
     answer:
-      "This site focuses on Anthem Henderson — Sun City Anthem, Solera at Anthem, Anthem Country Club, Anthem Highlands, Coventry, and Terra Bella. Call (702) 500-0453 for Anthem village matching.",
+      "Anthem Henderson | Homes By Dr. Jan Duffy is a real estate agent for the Anthem master plan in Henderson. The office is 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134. Call (702) 500-0453 or visit https://www.anthemhenderson.com/. Regular hours are Sunday through Saturday, 8:00 AM-8:00 PM.",
   },
   {
-    question: "Does Dr. Jan help buyers relocating from California?",
+    question: "Where is the office?",
     answer:
-      "Yes. California buyers relocating into Anthem get remote tours, village matching, Nevada tax context, and closing coordination. Call (702) 500-0453.",
+      "The office is 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134. The Google Business Profile service area is Las Vegas, NV 89044, USA and Anthem, Henderson, NV 89052, USA. Call (702) 500-0453 before you visit, or use Directions on this site for the map pin.",
   },
   {
-    question: "What 55+ communities does Dr. Jan specialize in?",
+    question: "What are the business hours?",
     answer:
-      "On this site, the 55+ dual path is Sun City Anthem and Solera at Anthem — amenity scale, dues, and floor-plan velocity compared side by side. Call (702) 500-0453 for a dual-path tour.",
+      "Regular hours are Sunday through Saturday, 8:00 AM-8:00 PM. Special hours: Dec 31, 2026, New Year's Eve, closed; Jan 1, 2027, New Year's Day, closed. The profile opened in September 2007 and offers online appointments. Call (702) 500-0453.",
   },
   {
-    question: "Does Dr. Jan help with new construction?",
+    question: "What areas does this Anthem Henderson real estate agent serve?",
     answer:
-      "Yes! Dr. Jan provides free buyer representation for new construction purchases from builders like Toll Brothers, Lennar, and Century Communities. The builder pays the commission, but Dr. Jan works exclusively for you—protecting your interests during the build process.",
+      "The Google Business Profile service area is Las Vegas, NV 89044, USA and Anthem, Henderson, NV 89052, USA. Dr. Jan Duffy helps buyers and sellers in Sun City Anthem, Solera, Anthem Country Club, Anthem Highlands, Coventry, and Terra Bella. Call (702) 500-0453.",
   },
   {
-    question:
-      "How does Dr. Jan help with probate or divorce real estate sales?",
+    question: "How do I book an online appointment?",
     answer:
-      "Dr. Jan handles sensitive transactions with discretion and professionalism. For probate sales, she coordinates with estate attorneys and ensures court compliance. For divorce sales, she provides neutral representation and works with both parties' attorneys. Call (702) 500-0453 for a confidential consultation.",
+      "The Google Business Profile offers online appointments. Book a call from this site, or call or text (702) 500-0453. Regular hours are Sunday through Saturday, 8:00 AM-8:00 PM. Email homes@heyberkshire.com if you prefer to write first.",
   },
   {
-    question: "What is the average home price in Las Vegas in 2026?",
+    question: "How are Anthem home values estimated?",
     answer:
-      "As of January 2026, the Las Vegas median home price is $450,000, up 4.2% year-over-year. Henderson's median is slightly higher at $485,000. Luxury communities like Summerlin average $625,000, while The Ridges averages $2.5 million. Contact Dr. Jan for current market data.",
+      "Every valuation starts with closed Anthem sales rather than ZIP-wide averages, because home values vary by community, lot, views, floor plan, and HOA. Sellers receive pricing and a listing plan grounded in sales from their own community. Call (702) 500-0453.",
   },
   {
-    question: "Does Dr. Jan work with first-time home buyers?",
+    question: "How do I read or leave a Google review?",
     answer:
-      "Absolutely! Dr. Jan guides first-time buyers through every step, including pre-approval, loan programs (FHA 3.5% down, VA 0% down, conventional options), Nevada down payment assistance programs, and new construction incentives. Free buyer consultations available.",
-  },
-  {
-    question: "Why choose Dr. Jan Duffy over other agents?",
-    answer:
-      "Dr. Jan Duffy is a Las Vegas REALTOR® licensed since 2008 · 35 years in Las Vegas, with 500+ transactions and $127M+ in closed volume. You get world-class marketing and a REALTOR® known for integrity.",
-  },
-  {
-    question: "How do I schedule a consultation with Dr. Jan Duffy?",
-    answer:
-      "Call or text (702) 500-0453 for immediate assistance, or email homes@heyberkshire.com. Open 7 days, 8:00 AM-8:00 PM.",
-  },
-  {
-    question: "Does Dr. Jan help with investment properties in Las Vegas?",
-    answer:
-      "Yes! Dr. Jan provides investment property consulting including rental property analysis, cap rate calculations, short-term rental regulations, and multi-family opportunities across the Las Vegas Valley. Contact (702) 500-0453 for investment property guidance.",
+      "Use View Google Reviews on this site to read reviews for Anthem Henderson | Homes By Dr. Jan Duffy, or leave a review after closing. The office address on the profile is 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134. Call (702) 500-0453 with questions.",
   },
 ];
 
@@ -241,19 +203,20 @@ export function generateLocalBusinessSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
-    "@id": `${siteConfig.url}/#organization`,
+    "@id": `${siteConfig.url}#organization`,
     name: businessInfo.name,
-    image: `${siteConfig.url}/images/dr-jan-duffy.jpg`,
+    image: `${siteConfig.url}/realty/dr-jan-duffy.jpg`,
     url: businessInfo.url,
     telephone: businessInfo.phone.tel,
     email: businessInfo.email,
+    description: GBP_DESCRIPTION,
     priceRange: businessInfo.priceRange,
+    foundingDate: GBP_FOUNDING_DATE,
     address: gbpPostalAddress(),
+    hasMap: GBP_MAPS_URL,
     openingHoursSpecification: gbpOpeningHoursSpecification(),
-    areaServed: businessInfo.serviceAreas.map((area) => ({
-      "@type": "City",
-      name: area,
-    })),
+    specialOpeningHoursSpecification: gbpSpecialOpeningHoursSpecification(),
+    areaServed: gbpAreaServed(),
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Real Estate Services",
@@ -267,10 +230,7 @@ export function generateLocalBusinessSchema() {
       })),
     },
     sameAs: [
-      "https://www.facebook.com/drjanduffy",
-      "https://www.instagram.com/drjanduffy",
-      "https://www.linkedin.com/in/drjanduffy",
-      "https://www.youtube.com/@DrDuffy",
+      ...GBP_SOCIAL_PROFILES,
       "https://en.wikipedia.org/wiki/Henderson,_Nevada",
       "https://en.wikipedia.org/wiki/Las_Vegas",
       "https://www.cityofhenderson.com/",

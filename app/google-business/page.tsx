@@ -10,29 +10,33 @@ import {
   Star,
   CheckCircle,
   MessageSquare,
-  Camera,
-  FileText,
   Award,
   Users,
   Home,
-  Building,
-  Heart,
 } from "lucide-react";
 import {
   businessInfo,
   gbpDescription,
   gbpFAQs,
+  gbpOfficialDescription,
   generateLocalBusinessSchema,
-  generateFAQSchema,
 } from "@/lib/gbp-schema";
 import { officeInfo } from "@/lib/site-config";
+import {
+  GBP_ADDRESS_FULL,
+  GBP_CATEGORY,
+  GBP_ONLINE_APPOINTMENTS,
+  GBP_OPENING_DATE_DISPLAY,
+  GBP_SERVICE_AREAS,
+  GBP_WRITE_REVIEW_URL,
+} from "@/lib/gbp-nap";
 import OfficeLocationBlock from "@/components/shared/OfficeLocationBlock";
+import GbpSpecialHours from "@/components/shared/GbpSpecialHours";
 
 export const metadata = createPageMetadata("/google-business");
 
 export default function GoogleBusinessPage() {
   const localBusinessSchema = generateLocalBusinessSchema();
-  const faqSchema = generateFAQSchema();
 
   return (
     <>
@@ -41,10 +45,6 @@ export default function GoogleBusinessPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(localBusinessSchema),
         }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <Navbar />
       <main className="pt-24 pb-16">
@@ -64,20 +64,24 @@ export default function GoogleBusinessPage() {
                     {businessInfo.name}
                   </h1>
                   <p className="text-xl text-blue-200 mb-2">
-                    Real Estate Agent · Anthem Henderson
+                    {GBP_CATEGORY} · Anthem Henderson
+                  </p>
+                  <p className="text-slate-300 mb-2">
+                    Open {officeInfo.hours.display}, Sunday–Saturday
                   </p>
                   <p className="text-slate-300 mb-6">
-                    Open {officeInfo.hours.display}, 7 days
+                    Opening date: {GBP_OPENING_DATE_DISPLAY} ·{" "}
+                    {GBP_ONLINE_APPOINTMENTS}
                   </p>
                   {/* NAP - Exact match to GBP */}
                   <div className="space-y-3">
                     <div className="flex items-start gap-3">
                       <MapPin className="h-5 w-5 text-blue-400 mt-1 flex-shrink-0" />
                       <div>
-                        <p className="font-medium">
-                          Berkshire Hathaway HomeServices Nevada Properties
+                        <p className="font-medium">{GBP_ADDRESS_FULL}</p>
+                        <p className="text-sm text-slate-300">
+                          {officeInfo.brokerLicenseLine}
                         </p>
-                        <p>License S.0197614.LLC</p>
                       </div>
                     </div>
                     <div className="flex items-center gap-3">
@@ -89,9 +93,12 @@ export default function GoogleBusinessPage() {
                         {businessInfo.phone.display}
                       </a>
                     </div>
-                    <div className="flex items-center gap-3">
-                      <Clock className="h-5 w-5 text-blue-400 flex-shrink-0" />
-                      <span>{officeInfo.hours.displayLong}</span>
+                    <div className="flex items-start gap-3">
+                      <Clock className="h-5 w-5 text-blue-400 flex-shrink-0 mt-1" />
+                      <div>
+                        <span>{officeInfo.hours.displayLong}</span>
+                        <GbpSpecialHours className="mt-2 [&_p]:text-slate-100 [&_li]:text-slate-300" />
+                      </div>
                     </div>
                     <div className="flex items-center gap-3">
                       <Mail className="h-5 w-5 text-blue-400 flex-shrink-0" />
@@ -139,10 +146,18 @@ export default function GoogleBusinessPage() {
               <div className="flex items-center gap-2 mb-4">
                 <Clock className="h-5 w-5 text-blue-600" />
                 <h2 className="text-xl font-bold text-slate-900">
-                  Business Hours
+                  Anthem Henderson office hours
                 </h2>
               </div>
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
+              <p className="mb-4 text-sm leading-relaxed text-slate-700">
+                Anthem Henderson | Homes By Dr. Jan Duffy is open Sunday through
+                Saturday, 8:00 AM-8:00 PM, at 9406 W Lake Mead Blvd suite 100,
+                Las Vegas, NV 89134. Special hours: Dec 31, 2026, New
+                Year&apos;s Eve, closed; Jan 1, 2027, New Year&apos;s Day,
+                closed. The profile offers online appointments. Call (702)
+                500-0453.
+              </p>
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm text-slate-800">
                 {officeInfo.hours.days.map((day) => (
                   <div key={day}>
                     <span className="font-medium">{day}:</span>{" "}
@@ -153,8 +168,39 @@ export default function GoogleBusinessPage() {
             </div>
             <OfficeLocationBlock
               actionsOnly
+              showMap
               className="mt-6 rounded-xl border border-slate-200 bg-white p-6"
             />
+          </section>
+
+          <section className="max-w-4xl mx-auto mb-16">
+            <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
+              Google Business Profile description
+            </h2>
+            <p className="text-slate-700 leading-relaxed">
+              {gbpOfficialDescription}
+            </p>
+            <p className="mt-4 text-sm text-slate-600">
+              Compare{" "}
+              <Link
+                href="/55-plus-communities/sun-city-anthem"
+                className="text-blue-600 hover:underline"
+              >
+                Sun City Anthem homes
+              </Link>
+              ,{" "}
+              <Link
+                href="/55-plus-communities/solera-anthem"
+                className="text-blue-600 hover:underline"
+              >
+                Solera at Anthem
+              </Link>
+              , and{" "}
+              <Link href="/listings" className="text-blue-600 hover:underline">
+                Anthem homes for sale
+              </Link>
+              .
+            </p>
           </section>
 
           {/* About - 750 Word Description Structure */}
@@ -227,53 +273,22 @@ export default function GoogleBusinessPage() {
           {/* Service Areas - Distance factor */}
           <section className="max-w-5xl mx-auto mb-16">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Service Areas
+              Anthem Henderson service area
             </h2>
+            <p className="mx-auto mb-8 max-w-3xl text-center text-slate-700 leading-relaxed">
+              The Google Business Profile service area is Las Vegas, NV 89044,
+              USA and Anthem, Henderson, NV 89052, USA. Buyer and seller work
+              covers Sun City Anthem, Solera, Anthem Country Club, Anthem
+              Highlands, Coventry, and Terra Bella. Call (702) 500-0453.
+            </p>
             <div className="bg-blue-50 rounded-xl p-8">
-              <div className="grid md:grid-cols-3 gap-8">
-                <div>
-                  <h3 className="font-bold text-slate-900 mb-3">
-                    Primary Markets
-                  </h3>
-                  <ul className="space-y-2">
-                    <li className="flex items-center gap-2">
-                      <MapPin className="h-4 w-4 text-blue-600" /> Las Vegas, NV
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <MapPin className="h-4 w-4 text-blue-600" /> Summerlin, NV
-                    </li>
-                  </ul>
-                </div>
-                <div>
-                  <h3 className="font-bold text-slate-900 mb-3">
-                    Secondary Markets
-                  </h3>
-                  <ul className="space-y-2">
-                    <li className="flex items-center gap-2">
-                      <MapPin className="h-4 w-4 text-blue-600" /> Henderson, NV
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <MapPin className="h-4 w-4 text-blue-600" /> North Las
-                      Vegas, NV
-                    </li>
-                  </ul>
-                </div>
-                <div>
-                  <h3 className="font-bold text-slate-900 mb-3">
-                    Full Coverage
-                  </h3>
-                  <ul className="space-y-2">
-                    <li className="flex items-center gap-2">
-                      <MapPin className="h-4 w-4 text-blue-600" /> Clark County,
-                      NV
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <MapPin className="h-4 w-4 text-blue-600" /> All Las Vegas
-                      Valley
-                    </li>
-                  </ul>
-                </div>
-              </div>
+              <ul className="space-y-2">
+                {GBP_SERVICE_AREAS.map((area) => (
+                  <li key={area} className="flex items-center gap-2">
+                    <MapPin className="h-4 w-4 text-blue-600" /> {area}
+                  </li>
+                ))}
+              </ul>
 
               {/* Neighborhood Specialties */}
               <div className="mt-8 pt-8 border-t border-blue-200">
@@ -309,7 +324,7 @@ export default function GoogleBusinessPage() {
           {/* FAQ Section - Extra ranking boost */}
           <section className="max-w-4xl mx-auto mb-16">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Frequently Asked Questions
+              Google Business Profile questions
             </h2>
             <div className="space-y-4">
               {gbpFAQs.map((faq, index) => (
@@ -340,7 +355,7 @@ export default function GoogleBusinessPage() {
                 transaction, and what made the experience valuable.
               </p>
               <a
-                href="https://search.google.com/local/writereview?placeid=ChIJ7XLw8ta5yIARjTZPjgHJWVQ"
+                href={GBP_WRITE_REVIEW_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors"
@@ -355,8 +370,8 @@ export default function GoogleBusinessPage() {
             <div className="bg-slate-900 text-white rounded-2xl p-8 md:p-12 text-center">
               <h2 className="text-3xl font-bold mb-4">Ready to Get Started?</h2>
               <p className="text-xl text-slate-300 mb-8">
-                Contact Dr. Jan Duffy for a free consultation about buying or
-                selling in Las Vegas.
+                Contact Dr. Jan Duffy for a consultation about buying or selling
+                in Anthem Henderson.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <a
@@ -382,7 +397,7 @@ export default function GoogleBusinessPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 2026
         </div>
       </main>
       <Footer />

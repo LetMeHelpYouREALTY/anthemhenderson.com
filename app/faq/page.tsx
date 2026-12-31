@@ -2,8 +2,8 @@ import Navbar from "@/components/layouts/Navbar";
 import { createPageMetadata } from "@/lib/page-seo";
 import Footer from "@/components/layouts/Footer";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
-import Link from "next/link";
 import { Phone } from "lucide-react";
+import { gbpFAQs } from "@/lib/gbp-schema";
 import SchemaScript from "@/components/SchemaScript";
 import {
   generateBreadcrumbSchema,
@@ -21,6 +21,10 @@ const breadcrumbs = [
 ];
 
 const faqCategories = [
+  {
+    title: "Google Business Profile",
+    faqs: gbpFAQs.map((faq) => ({ q: faq.question, a: faq.answer })),
+  },
   {
     title: "About Working With Dr. Jan Duffy",
     faqs: [
@@ -131,7 +135,7 @@ const faqCategories = [
       },
       {
         q: "How do I contact Dr. Jan Duffy?",
-        a: "Call or text (702) 500-0453 or email homes@heyberkshire.com.",
+        a: "Call or text (702) 500-0453 or email homes@heyberkshire.com. The office is 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134. Regular hours are Sunday through Saturday, 8:00 AM-8:00 PM. Special hours: Dec 31, 2026 and Jan 1, 2027, closed.",
       },
       {
         q: "What areas does Dr. Jan cover?",
@@ -157,7 +161,7 @@ const pageSchemas = combineSchemas(
     description:
       "Comprehensive FAQ about Anthem Henderson real estate, buying, selling, investing, and working with Dr. Jan Duffy.",
     url: "/faq",
-    dateModified: "2026-01-25",
+    dateModified: "2026-12-31",
   }),
   generateFAQSchema(allFaqs),
 );

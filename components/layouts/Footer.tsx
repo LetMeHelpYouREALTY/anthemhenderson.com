@@ -3,7 +3,17 @@ import Link from "next/link";
 import { Phone } from "lucide-react";
 import RelatedLinks from "@/components/seo/RelatedLinks";
 import { officeInfo, siteConfig } from "@/lib/site-config";
-import { GBP_PHONE_DISPLAY, GBP_WEBSITE } from "@/lib/gbp-nap";
+import {
+  GBP_ADDRESS_FULL,
+  GBP_DIRECTIONS_URL,
+  GBP_OFFICE_MAP_PATH,
+  GBP_ONLINE_APPOINTMENTS,
+  GBP_PHONE_DISPLAY,
+  GBP_REVIEWS_URL,
+  GBP_SERVICE_AREAS,
+  GBP_WEBSITE,
+} from "@/lib/gbp-nap";
+import GbpSpecialHours from "@/components/shared/GbpSpecialHours";
 import {
   ENTITY_OUTBOUND_LINKS,
   FOOTER_LINK_COLUMNS,
@@ -99,12 +109,58 @@ export default function Footer() {
                 HomeServices Nevada Properties · License S.0197614.LLC
               </p>
               <p className="text-xs text-muted-foreground">
-                {GBP_PHONE_DISPLAY} · Open {officeInfo.hours.display}, 7 days ·{" "}
+                {GBP_ADDRESS_FULL}
+              </p>
+              <p className="text-xs text-muted-foreground">
+                <a
+                  href="tel:+17025000453"
+                  className="underline-offset-2 hover:underline"
+                >
+                  {GBP_PHONE_DISPLAY}
+                </a>{" "}
+                · Open {officeInfo.hours.display}, Sunday–Saturday ·{" "}
                 <a
                   href={GBP_WEBSITE}
                   className="underline-offset-2 hover:underline"
                 >
                   www.anthemhenderson.com
+                </a>
+              </p>
+              <p className="text-xs text-muted-foreground">
+                Service area: {GBP_SERVICE_AREAS.join(" · ")}
+              </p>
+              <p className="text-xs text-muted-foreground">
+                {GBP_ONLINE_APPOINTMENTS}
+              </p>
+              <GbpSpecialHours className="pt-1 [&_p]:text-xs [&_li]:text-xs" />
+              <p className="flex flex-wrap gap-x-3 gap-y-1 text-xs">
+                <a
+                  href="tel:+17025000453"
+                  className="text-primary underline-offset-2 hover:underline"
+                >
+                  Call
+                </a>
+                <a
+                  href={GBP_DIRECTIONS_URL}
+                  className="text-primary underline-offset-2 hover:underline"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Directions
+                </a>
+                <Link
+                  href={GBP_OFFICE_MAP_PATH}
+                  className="text-primary underline-offset-2 hover:underline"
+                >
+                  Office map
+                </Link>
+                <a
+                  href={GBP_REVIEWS_URL}
+                  className="text-primary underline-offset-2 hover:underline"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  View Google Reviews
                 </a>
               </p>
               <p className="mt-2 text-xs text-muted-foreground">

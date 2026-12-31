@@ -6,10 +6,14 @@ import { createPageMetadata, PAGE_SEO } from "@/lib/page-seo";
 import { officeInfo, siteConfig } from "@/lib/site-config";
 import {
   BOOK_CALL_URL,
+  GBP_ADDRESS_FULL,
+  GBP_DIRECTIONS_URL,
   GBP_PHONE_DISPLAY,
   GBP_PHONE_TEL,
   GBP_REVIEWS_URL,
 } from "@/lib/gbp-nap";
+import GbpSpecialHours from "@/components/shared/GbpSpecialHours";
+import GbpMapEmbed from "@/components/shared/GbpMapEmbed";
 
 export const metadata = createPageMetadata("/site-map");
 
@@ -57,6 +61,7 @@ const GROUPS: { title: string; match: (path: string) => boolean }[] = [
         "/contact",
         "/faq",
         "/google-business",
+        "/office-map",
         "/why-berkshire-hathaway",
         "/site-map",
       ].includes(path),
@@ -94,6 +99,14 @@ export default function SiteMapPage() {
               Call {GBP_PHONE_DISPLAY}
             </a>
             <a
+              href={GBP_DIRECTIONS_URL}
+              className="inline-flex h-10 items-center rounded-lg border border-border px-4 font-medium text-foreground"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              Directions
+            </a>
+            <a
               href={GBP_REVIEWS_URL}
               className="inline-flex h-10 items-center rounded-lg border border-border px-4 font-medium text-foreground"
               rel="noopener noreferrer"
@@ -116,16 +129,20 @@ export default function SiteMapPage() {
               <dt className="font-semibold text-foreground">
                 {siteConfig.name}
               </dt>
-              <dd>{officeInfo.brokerLicenseLine}</dd>
+              <dd>{GBP_ADDRESS_FULL}</dd>
+              <dd className="mt-1">{officeInfo.brokerLicenseLine}</dd>
             </div>
             <div className="flex items-start gap-2">
               <Clock className="mt-0.5 h-4 w-4" aria-hidden="true" />
               <div>
                 <dt className="font-semibold text-foreground">Hours</dt>
                 <dd>{officeInfo.hours.displayLong}</dd>
+                <GbpSpecialHours className="mt-2" />
               </div>
             </div>
           </dl>
+
+          <GbpMapEmbed className="mt-8" />
 
           <div className="mt-12 grid gap-10 md:grid-cols-2">
             {GROUPS.map((group) => {

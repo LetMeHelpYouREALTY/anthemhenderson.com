@@ -14,7 +14,7 @@ export const siteConfig = {
   /** Must match Google Business Profile websiteUri exactly */
   websiteUri: "https://www.anthemhenderson.com/",
   description:
-    "Anthem Henderson | Homes By Dr. Jan Duffy — Anthem village matching, buyer and seller representation, floor-plan comps, and private showings across Sun City Anthem, Solera, Anthem Country Club, and Anthem Highlands.",
+    "Dr. Jan Duffy is the Listing Specialist for the Anthem master plan in Henderson, covering ZIP codes 89052 and 89044. Call (702) 500-0453.",
 };
 
 export const agentInfo = {
@@ -33,30 +33,32 @@ export const agentInfo = {
 
 export const officeInfo = {
   name: "Berkshire Hathaway HomeServices Nevada Properties",
-  // No street address shown on this site (city/state only)
+  /** Must match Google Business Profile location exactly */
   address: {
+    street: "9406 W Lake Mead Blvd suite 100",
     city: "Las Vegas",
     state: "NV",
+    postalCode: "89134",
+    full: "9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134",
   },
-  /** Shown where an office address used to be */
   brokerLicenseLine:
     "Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC",
   phone: "(702) 500-0453",
   phoneTel: "tel:+17025000453",
-  /** Match GBP regularHours: 8:00 AM–8:00 PM, seven days */
+  /** Match GBP regularHours: Sunday–Saturday 8:00 AM–8:00 PM */
   hours: {
     opens: "08:00",
     closes: "20:00",
     display: "8:00 AM-8:00 PM",
-    displayLong: "Monday - Sunday: 8:00 AM - 8:00 PM",
+    displayLong: "Sunday - Saturday: 8:00 AM - 8:00 PM",
     days: [
+      "Sunday",
       "Monday",
       "Tuesday",
       "Wednesday",
       "Thursday",
       "Friday",
       "Saturday",
-      "Sunday",
     ] as const,
   },
 };
