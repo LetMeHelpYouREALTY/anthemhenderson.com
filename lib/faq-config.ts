@@ -278,7 +278,7 @@ export const FAQ_DOMAIN_OVERRIDES: Record<string, FAQ[]> = {
     {
       question: "How long does it take to sell a Heritage Stonebridge home?",
       answer:
-        "Well-priced Heritage Stonebridge homes sell in 14–30 days. The 55+ buyer pool is active and pre-qualified. Overpriced listings can sit for 60+ days. Dr. Jan's pricing strategy achieves list price or above in 94% of her Heritage listings.",
+        "Well-priced Heritage Stonebridge homes sell in 14–30 days. The 55+ buyer pool is active and pre-qualified. Overpriced listings can sit for 60+ days.",
     },
     {
       question:
