@@ -3,6 +3,7 @@ import { createPageMetadata } from "@/lib/page-seo";
 import Footer from "@/components/layouts/Footer";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import CalendlyWidget from "@/components/calendly/CalendlyWidget";
+import { LeadCaptureForm } from "@/components/forms/LeadCaptureForm";
 import Link from "next/link";
 import {
   Phone,
@@ -96,6 +97,22 @@ export default function HomeValuationPage() {
               since 2008 · $127M+ closed.
             </p>
           </div>
+
+          <section className="mx-auto mb-16 max-w-3xl rounded-xl border border-slate-200 bg-white p-6 shadow-sm md:p-8">
+            <h2 className="mb-2 text-2xl font-bold text-slate-900">
+              Request your Anthem CMA
+            </h2>
+            <p className="mb-6 text-slate-600">
+              Enter the property address so Dr. Jan can match the village, floor
+              plan, and street. Suggestions stay in the United States and favor
+              Anthem Henderson.
+            </p>
+            <LeadCaptureForm
+              formType="home-valuation"
+              source="home-valuation"
+              defaultTags={["seller", "valuation", "anthemhenderson.com"]}
+            />
+          </section>
 
           <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto mb-16">
             {/* Calendly Widget */}

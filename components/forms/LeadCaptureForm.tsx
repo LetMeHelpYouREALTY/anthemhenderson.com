@@ -15,6 +15,7 @@ import { useState } from "react";
 import { Turnstile } from "@marsidev/react-turnstile";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { AddressAutocomplete } from "@/components/forms/AddressAutocomplete";
 
 export interface LeadCaptureFormProps {
   source?: string;
@@ -43,6 +44,7 @@ export function LeadCaptureForm({
     lastName: "",
     email: "",
     phone: "",
+    address: "",
     message: "",
     // Property search fields
     priceMin: "",
@@ -72,6 +74,12 @@ export function LeadCaptureForm({
     setLoading(true);
     setError(null);
 
+    if (formType === "home-valuation" && !formData.address.trim()) {
+      setError("Enter the property address.");
+      setLoading(false);
+      return;
+    }
+
     try {
       const response = await fetch("/api/leads/capture", {
         method: "POST",
@@ -86,6 +94,9 @@ export function LeadCaptureForm({
             : undefined,
           source,
           stage,
+          formType,
+          sourceUrl:
+            typeof window !== "undefined" ? window.location.href : undefined,
           tags: defaultTags,
           turnstileToken, // CAPTCHA verification
         }),
@@ -102,6 +113,7 @@ export function LeadCaptureForm({
         lastName: "",
         email: "",
         phone: "",
+        address: "",
         message: "",
         priceMin: "",
         priceMax: "",
@@ -146,7 +158,7 @@ export function LeadCaptureForm({
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-4">
+    <form onSubmit={handleSubmit} className="space-y-4 text-slate-900">
       {error && (
         <div className="rounded-lg border border-red-200 bg-red-50 p-4 text-red-700">
           {error}
@@ -156,7 +168,10 @@ export function LeadCaptureForm({
       {/* Basic Info */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div>
-          <label htmlFor="firstName" className="block text-sm font-medium mb-1">
+          <label
+            htmlFor="firstName"
+            className="mb-1 block text-sm font-medium text-slate-900"
+          >
             First Name <span className="text-red-500">*</span>
           </label>
           <Input
@@ -166,11 +181,15 @@ export function LeadCaptureForm({
             onChange={handleChange}
             required
             disabled={loading}
+            className="text-slate-900"
           />
         </div>
 
         <div>
-          <label htmlFor="lastName" className="block text-sm font-medium mb-1">
+          <label
+            htmlFor="lastName"
+            className="mb-1 block text-sm font-medium text-slate-900"
+          >
             Last Name <span className="text-red-500">*</span>
           </label>
           <Input
@@ -180,12 +199,16 @@ export function LeadCaptureForm({
             onChange={handleChange}
             required
             disabled={loading}
+            className="text-slate-900"
           />
         </div>
       </div>
 
       <div>
-        <label htmlFor="email" className="block text-sm font-medium mb-1">
+        <label
+          htmlFor="email"
+          className="mb-1 block text-sm font-medium text-slate-900"
+        >
           Email <span className="text-red-500">*</span>
         </label>
         <Input
@@ -196,11 +219,15 @@ export function LeadCaptureForm({
           onChange={handleChange}
           required
           disabled={loading}
+          className="text-slate-900"
         />
       </div>
 
       <div>
-        <label htmlFor="phone" className="block text-sm font-medium mb-1">
+        <label
+          htmlFor="phone"
+          className="mb-1 block text-sm font-medium text-slate-900"
+        >
           Phone
         </label>
         <Input
@@ -211,8 +238,26 @@ export function LeadCaptureForm({
           onChange={handleChange}
           disabled={loading}
           placeholder="(702) 555-1234"
+          className="text-slate-900"
         />
       </div>
+
+      {formType !== "newsletter" && (
+        <AddressAutocomplete
+          id="address"
+          name="address"
+          label={
+            formType === "home-valuation"
+              ? "Property address"
+              : "Property address (optional)"
+          }
+          value={formData.address}
+          onChange={(address) => setFormData((prev) => ({ ...prev, address }))}
+          required={formType === "home-valuation"}
+          disabled={loading}
+          placeholder="Start typing the street address"
+        />
+      )}
 
       {/* Property Search Fields */}
       {formType === "property-search" && (
@@ -343,7 +388,10 @@ export function LeadCaptureForm({
 
       {/* Message */}
       <div>
-        <label htmlFor="message" className="block text-sm font-medium mb-1">
+        <label
+          htmlFor="message"
+          className="mb-1 block text-sm font-medium text-slate-900"
+        >
           Message
         </label>
         <textarea
@@ -353,7 +401,7 @@ export function LeadCaptureForm({
           onChange={handleChange}
           disabled={loading}
           rows={4}
-          className="w-full rounded-md border border-gray-300 px-3 py-2"
+          className="w-full rounded-md border border-gray-300 bg-white px-3 py-2 text-slate-900"
           placeholder="How can Dr. Jan Duffy help you?"
         />
       </div>

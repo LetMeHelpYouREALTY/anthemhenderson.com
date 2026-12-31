@@ -152,6 +152,7 @@ describe("POST /api/leads/capture", () => {
         lastName: "Smith",
         email: "jane@example.com",
         formType: "home-valuation",
+        address: "100 Anthem Club Dr, Henderson, NV 89052",
       }),
     });
 
@@ -163,6 +164,26 @@ describe("POST /api/leads/capture", () => {
     ];
     const body = JSON.parse(options.body);
     expect(body.type).toBe("Seller Inquiry");
+    expect(body.message).toContain(
+      "Property address: 100 Anthem Club Dr, Henderson, NV 89052",
+    );
+  });
+
+  it("rejects a home-valuation lead without a property address", async () => {
+    const request = new Request("http://localhost:3000/api/leads/capture", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        firstName: "Jane",
+        lastName: "Smith",
+        email: "jane@example.com",
+        formType: "home-valuation",
+      }),
+    });
+
+    const response = await POST(request);
+    expect(response.status).toBe(400);
+    expect(fetch).not.toHaveBeenCalled();
   });
 
   it("returns 502 when Follow Up Boss responds with an error", async () => {

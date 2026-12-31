@@ -13,6 +13,7 @@ import {
   Shield,
 } from "lucide-react";
 import CalendlyWidget from "@/components/calendly/CalendlyWidget";
+import { LeadCaptureForm } from "@/components/forms/LeadCaptureForm";
 import OfficeLocationBlock from "@/components/shared/OfficeLocationBlock";
 import Link from "next/link";
 import { officeInfo } from "@/lib/site-config";
@@ -197,6 +198,21 @@ export default function ContactPage() {
               </div>
             </div>
           </div>
+
+          <section className="mx-auto mt-16 max-w-3xl rounded-xl border border-slate-200 bg-white p-6 shadow-sm md:p-8">
+            <h2 className="mb-2 text-2xl font-bold text-slate-900">
+              Send a message
+            </h2>
+            <p className="mb-6 text-slate-600">
+              Include the property address if you want village and street comps.
+              Call (702) 500-0453 if you would rather talk now.
+            </p>
+            <LeadCaptureForm
+              formType="contact"
+              source="contact-page"
+              defaultTags={["contact", "anthemhenderson.com"]}
+            />
+          </section>
 
           {/* Anthem villages */}
           <section className="max-w-5xl mx-auto mt-16">
