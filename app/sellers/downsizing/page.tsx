@@ -72,8 +72,8 @@ export default function DownsizingPage() {
                   Your Current Home
                 </h3>
                 <p className="text-slate-300 mb-4">
-                  Large home you've owned for 15+ years. 4-5 bedrooms, big
-                  yard, endless maintenance. It's more space than you need.
+                  Large home you've owned for 15+ years. 4-5 bedrooms, big yard,
+                  endless maintenance. It's more space than you need.
                 </p>
                 <div className="text-2xl font-bold text-blue-400">
                   Value: $650K-$900K

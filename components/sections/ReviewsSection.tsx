@@ -14,8 +14,7 @@ export interface Review {
 }
 
 // Default reviews
-export const defaultReviews: Review[] = [
-];
+export const defaultReviews: Review[] = [];
 
 interface ReviewsSectionProps {
   /** Custom reviews to display */

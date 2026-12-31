@@ -148,10 +148,9 @@ export default function GreenValleyPage() {
               </p>
               <p>
                 Dr. Jan Duffy knows which streets offer the best mountain views
-                and which HOAs
-                maintain their communities to the highest standards. This local
-                knowledge gives Green Valley buyers and sellers a distinct
-                advantage.
+                and which HOAs maintain their communities to the highest
+                standards. This local knowledge gives Green Valley buyers and
+                sellers a distinct advantage.
               </p>
 
               {/* Community Highlights */}
@@ -358,9 +357,9 @@ export default function GreenValleyPage() {
                 <strong>26 days on market</strong>. The median price of{" "}
                 <strong>$520,000</strong>
                 reflects homes built from 1988 onward with mature landscaping.
-                Properties range from
-                well-maintained townhomes in the $400,000s to custom homes
-                exceeding $1.2 million in Green Valley's more luxury enclaves.
+                Properties range from well-maintained townhomes in the $400,000s
+                to custom homes exceeding $1.2 million in Green Valley's more
+                luxury enclaves.
               </p>
               <p>
                 Working with Dr. Jan Duffy in Green Valley means understanding
@@ -409,7 +408,8 @@ export default function GreenValleyPage() {
                   communities?
                 </h3>
                 <p className="text-slate-600">
-                  Green Valley, established in 1988, offers mature trees and landscaping, larger lots, and homes built from 1988 onward.
+                  Green Valley, established in 1988, offers mature trees and
+                  landscaping, larger lots, and homes built from 1988 onward.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

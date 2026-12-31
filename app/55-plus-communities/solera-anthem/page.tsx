@@ -330,9 +330,7 @@ export default function SoleraAnthemPage() {
                   <strong className="text-slate-900">
                     Guard-gated entry in Henderson
                   </strong>
-                  <p className="text-slate-600 text-sm">
-                    24/7 guard gate
-                  </p>
+                  <p className="text-slate-600 text-sm">24/7 guard gate</p>
                 </div>
               </div>
               <div className="flex items-start">

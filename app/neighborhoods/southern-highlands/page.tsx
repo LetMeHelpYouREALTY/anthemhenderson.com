@@ -148,9 +148,9 @@ export default function SouthernHighlandsPage() {
                 Dr. Jan Duffy understands the community's various sections—from
                 the guard-gated luxury estates surrounding the golf course to
                 the neighborhoods in the community's newer phases. Whether
-                you're seeking a golf course lot with Strip views or a 4+ bedroom
-                floor plan near a park, she has the local
-                expertise to guide your search.
+                you're seeking a golf course lot with Strip views or a 4+
+                bedroom floor plan near a park, she has the local expertise to
+                guide your search.
               </p>
 
               {/* Community Highlights */}

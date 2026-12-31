@@ -383,9 +383,9 @@ export default function SkyeCanyonPage() {
                 <strong>124 active listings</strong> with homes averaging just{" "}
                 <strong>21 days on market</strong>—among the fastest in the
                 valley. The median price of <strong>$550,000</strong> reflects
-                5.5% year-over-year appreciation.
-                New construction from builders like Toll Brothers, Lennar, and
-                Woodside Homes ranges from $450,000 to $800,000.
+                5.5% year-over-year appreciation. New construction from builders
+                like Toll Brothers, Lennar, and Woodside Homes ranges from
+                $450,000 to $800,000.
               </p>
               <p>
                 Choosing Dr. Jan Duffy for your Skye Canyon purchase means

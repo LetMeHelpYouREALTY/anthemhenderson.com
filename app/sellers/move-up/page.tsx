@@ -129,9 +129,8 @@ export default function MoveUpSellerPage() {
                     Green Valley → MacDonald Ranch
                   </h3>
                   <p className="text-slate-600 text-sm">
-                    Move from Green Valley ($520K) to luxury
-                    Henderson ($800K+). Larger lots, custom features, mountain
-                    views.
+                    Move from Green Valley ($520K) to luxury Henderson ($800K+).
+                    Larger lots, custom features, mountain views.
                   </p>
                 </div>
                 <ArrowRight className="h-6 w-6 text-green-600 flex-shrink-0 ml-4" />
