@@ -1,16 +1,22 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { getRelatedLinks } from "@/lib/link-strategy";
+import { normalizePath } from "@/lib/page-seo";
 
 type RelatedLinksProps = {
-  pathname: string;
+  pathname?: string;
 };
 
 /**
  * Contextual internal link cluster for SEO/GEO/AEO crawl paths.
- * Mounted sitewide via Footer using x-pathname.
+ * Mounted sitewide via Footer. Path comes from the App Router so pages stay static.
  */
 export default function RelatedLinks({ pathname }: RelatedLinksProps) {
-  const cluster = getRelatedLinks(pathname);
+  const routePath = usePathname();
+  const detected = normalizePath(pathname || routePath || "/");
+  const cluster = getRelatedLinks(detected);
 
   if (cluster.links.length === 0) return null;
 

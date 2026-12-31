@@ -1,5 +1,5 @@
 import { MetadataRoute } from "next";
-import { getAllSeoPaths } from "@/lib/page-seo";
+import { getAllSeoPaths, getPageSeo } from "@/lib/page-seo";
 import { siteConfig } from "@/lib/site-config";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -41,6 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ) {
       return 0.8;
     }
+    if (path === "/site-map") return 0.4;
     if (lowCrawlValley.has(path)) return 0.35;
     if (
       path.startsWith("/neighborhoods/") &&
@@ -61,19 +62,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return "monthly";
   };
 
-  // Content refresh stamp for Coventry / Madeira pass (America/Los_Angeles)
-  const lastModified = new Date("2026-12-07T14:00:00-08:00");
-
   return (
     getAllSeoPaths()
       .filter((path) => path !== "/security-policy")
       // Keep distant valley pages live for human compare links; omit from sitemap crawl budget
       .filter((path) => !lowCrawlValley.has(path))
-      .map((path) => ({
-        url: path === "/" ? baseUrl : `${baseUrl}${path}`,
-        lastModified,
-        changeFrequency: changeFor(path),
-        priority: priorityFor(path),
-      }))
+      .map((path) => {
+        const seo = getPageSeo(path);
+        return {
+          url: path === "/" ? baseUrl : `${baseUrl}${path}`,
+          lastModified: new Date(`${seo.lastModified}T12:00:00-08:00`),
+          changeFrequency: changeFor(path),
+          priority: priorityFor(path),
+        };
+      })
   );
 }

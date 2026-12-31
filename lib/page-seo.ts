@@ -31,6 +31,8 @@ export type PageSeoEntry = {
   geoFocus?: string;
   /** Direct answer for AEO (shown via data-speakable / FAQ lead) */
   directAnswer?: string;
+  /** ISO date for sitemap lastmod and WebPage dateModified */
+  lastModified: string;
 };
 
 const anthemFaqs =
@@ -58,9 +60,65 @@ function page(
     breadcrumbs,
     faqs: anthemFaqs.slice(0, 4),
     geoFocus: "Anthem Henderson, NV",
+    lastModified: extras.lastModified ?? "2026-12-07",
     ...extras,
   };
 }
+
+/** Per-route lastmod from the last content commit on that page (YYYY-MM-DD). */
+const PAGE_LAST_MODIFIED: Record<string, string> = {
+  "/": "2026-12-26",
+  "/about": "2026-12-31",
+  "/contact": "2026-12-26",
+  "/faq": "2026-12-22",
+  "/listings": "2026-12-08",
+  "/luxury-homes": "2026-12-30",
+  "/home-valuation": "2026-12-08",
+  "/new-construction": "2026-12-30",
+  "/investment-properties": "2026-12-30",
+  "/relocation": "2026-12-30",
+  "/services": "2026-12-31",
+  "/google-business": "2026-12-31",
+  "/why-berkshire-hathaway": "2026-12-06",
+  "/security-policy": "2026-12-07",
+  "/site-map": "2026-12-31",
+  "/buyers": "2026-12-30",
+  "/buyers/california-relocator": "2026-12-08",
+  "/buyers/first-time-buyers": "2026-12-06",
+  "/buyers/luxury-homes-las-vegas": "2026-12-30",
+  "/sellers": "2026-12-30",
+  "/sellers/move-up": "2026-12-30",
+  "/sellers/downsizing": "2026-12-30",
+  "/sellers/divorce-probate": "2026-12-30",
+  "/sellers/relocation": "2026-12-06",
+  "/market-report": "2026-12-30",
+  "/market-update": "2026-12-30",
+  "/market-insights": "2026-12-30",
+  "/neighborhoods": "2026-12-30",
+  "/neighborhoods/henderson": "2026-12-30",
+  "/neighborhoods/summerlin": "2026-12-30",
+  "/neighborhoods/green-valley": "2026-12-30",
+  "/neighborhoods/the-ridges": "2026-12-06",
+  "/neighborhoods/southern-highlands": "2026-12-30",
+  "/neighborhoods/north-las-vegas": "2026-12-30",
+  "/neighborhoods/skye-canyon": "2026-12-30",
+  "/neighborhoods/centennial-hills": "2026-12-30",
+  "/neighborhoods/mountains-edge": "2026-12-30",
+  "/neighborhoods/inspirada": "2026-12-30",
+  "/neighborhoods/anthem-highlands": "2026-12-08",
+  "/neighborhoods/anthem-country-club": "2026-12-07",
+  "/neighborhoods/anthem-coventry": "2026-12-08",
+  "/neighborhoods/madeira-canyon": "2026-12-08",
+  "/55-plus-communities": "2026-12-08",
+  "/55-plus-communities/sun-city-anthem": "2026-12-30",
+  "/55-plus-communities/solera-anthem": "2026-12-30",
+  "/55-plus-communities/terra-bella": "2026-12-08",
+  "/55-plus-communities/sun-city-summerlin": "2026-12-30",
+  "/55-plus-communities/del-webb-lake-las-vegas": "2026-12-30",
+  "/55-plus-communities/heritage-stonebridge": "2026-12-30",
+  "/55-plus-communities/trilogy-summerlin": "2026-12-30",
+  "/55-plus-communities/sun-city-aliante": "2026-12-30",
+};
 
 /** Full route registry — every public page */
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
@@ -683,7 +741,19 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     ),
     { faqs: plusFaqs.slice(0, 4) },
   ),
+  "/site-map": page(
+    "/site-map",
+    "Anthem Henderson Site Map",
+    `HTML site map of Anthem Henderson pages — villages, 55+ communities, buyers, sellers, and market reports. Call ${PHONE}.`,
+    crumbs({ name: "Site Map", url: "/site-map" }),
+    { faqs: [], lastModified: "2026-12-31" },
+  ),
 };
+
+for (const [path, lastModified] of Object.entries(PAGE_LAST_MODIFIED)) {
+  const entry = PAGE_SEO[path];
+  if (entry) entry.lastModified = lastModified;
+}
 
 export function normalizePath(pathname: string): string {
   if (!pathname) return "/";
@@ -721,9 +791,11 @@ export function getPageSeo(pathname: string): PageSeoEntry {
 export function createPageMetadata(pathname: string): Metadata {
   const seo = getPageSeo(pathname);
   const canonical = `${BASE_URL}${seo.path === "/" ? "" : seo.path}`;
-  // Homepage: single concise title (30–60 chars); layout template must not append brand again.
-  const ogTitle = seo.path === "/" ? seo.title : `${seo.title} | ${BRAND}`;
-  const title = seo.path === "/" ? { absolute: seo.title } : seo.title;
+  // Absolute titles keep SERP snippets under ~60 characters. Layout template must not stack a second brand suffix.
+  const branded = `${seo.title} | Dr. Jan Duffy`;
+  const ogTitle =
+    seo.path === "/" ? seo.title : branded.length <= 60 ? branded : seo.title;
+  const title = { absolute: ogTitle };
 
   return {
     title,
@@ -794,7 +866,7 @@ export function buildPageSchemas(pathname: string): Record<string, unknown> {
       name: seo.title,
       description: seo.description,
       url: seo.path,
-      dateModified: new Date().toISOString().slice(0, 10),
+      dateModified: seo.lastModified,
       speakable: true,
     }),
     generateBreadcrumbSchema(seo.breadcrumbs),

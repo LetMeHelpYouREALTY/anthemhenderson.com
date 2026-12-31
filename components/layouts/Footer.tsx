@@ -1,24 +1,21 @@
 import Image from "next/image";
 import Link from "next/link";
-import { headers } from "next/headers";
 import { Phone } from "lucide-react";
 import RelatedLinks from "@/components/seo/RelatedLinks";
 import { officeInfo, siteConfig } from "@/lib/site-config";
 import { GBP_PHONE_DISPLAY, GBP_WEBSITE } from "@/lib/gbp-nap";
-import { normalizePath } from "@/lib/page-seo";
 import {
   ENTITY_OUTBOUND_LINKS,
   FOOTER_LINK_COLUMNS,
   SOCIAL_OUTBOUND_LINKS,
 } from "@/lib/link-strategy";
 
-export default async function Footer() {
+export default function Footer() {
   const currentYear = new Date().getFullYear();
-  const pathname = normalizePath((await headers()).get("x-pathname") || "/");
 
   return (
     <footer role="contentinfo">
-      <RelatedLinks pathname={pathname} />
+      <RelatedLinks />
 
       <div className="w-full border-y border-border bg-card/40">
         <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
@@ -102,8 +99,7 @@ export default async function Footer() {
                 HomeServices Nevada Properties · License S.0197614.LLC
               </p>
               <p className="text-xs text-muted-foreground">
-                {GBP_PHONE_DISPLAY} · Open{" "}
-                {officeInfo.hours.display}, 7 days ·{" "}
+                {GBP_PHONE_DISPLAY} · Open {officeInfo.hours.display}, 7 days ·{" "}
                 <a
                   href={GBP_WEBSITE}
                   className="underline-offset-2 hover:underline"
