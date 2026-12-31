@@ -79,8 +79,7 @@ export const socialProfiles = {
 };
 
 /** Visible client testimonials used for Review rich-result markup */
-export const SITE_REVIEWS: ReviewItem[] = [
-];
+export const SITE_REVIEWS: ReviewItem[] = [];
 
 // ============================================================================
 // Core Schema Generators

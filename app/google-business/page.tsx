@@ -116,7 +116,9 @@ export default function GoogleBusinessPage() {
                     ))}
                   </div>
                   <p className="text-3xl font-bold mb-2">4.9 / 5.0</p>
-                  <p className="text-blue-200 mb-6">51 Realtor.com Reviews (December 2026)</p>
+                  <p className="text-blue-200 mb-6">
+                    51 Realtor.com Reviews (December 2026)
+                  </p>
                   <a
                     href={`tel:${businessInfo.phone.tel}`}
                     className="inline-block w-full bg-blue-600 hover:bg-blue-500 text-white px-6 py-4 rounded-lg font-bold text-lg transition-colors"

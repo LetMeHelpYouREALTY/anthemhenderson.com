@@ -322,8 +322,8 @@ export default function MarketInsightsPage() {
                   </span>
                 </div>
                 <p className="text-slate-600 text-sm mb-3">
-                  Tech corridor growth and parks and trails
-                  driving consistent demand. Expect continued 4-6% appreciation.
+                  Tech corridor growth and parks and trails driving consistent
+                  demand. Expect continued 4-6% appreciation.
                 </p>
                 <div className="text-sm text-slate-500">
                   Hot areas: Inspirada, MacDonald Highlands, Green Valley Ranch

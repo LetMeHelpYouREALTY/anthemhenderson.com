@@ -86,11 +86,14 @@ export const FOOTER_LINK_COLUMNS: LinkCluster[] = [
     title: "Buy & Sell",
     links: [
       { href: "/buyers", label: "Buyer representation" },
+      { href: "/buyers/first-time-buyers", label: "First-time buyers" },
       { href: "/sellers", label: "Seller representation" },
+      { href: "/sellers/move-up", label: "Move-up sellers" },
       { href: "/home-valuation", label: "Home valuation" },
       { href: "/services", label: "All realtor services" },
       { href: "/relocation", label: "Las Vegas relocation" },
       { href: "/new-construction", label: "New construction" },
+      { href: "/investment-properties", label: "Investment properties" },
     ],
   },
   {
@@ -126,11 +129,13 @@ export const FOOTER_LINK_COLUMNS: LinkCluster[] = [
     title: "Resources",
     links: [
       { href: "/market-report", label: "Anthem market report" },
+      { href: "/market-update", label: "Anthem market update" },
       { href: "/market-insights", label: "Market insights" },
       { href: "/faq", label: "Anthem FAQ" },
       { href: "/about", label: "About Dr. Jan Duffy" },
       { href: "/google-business", label: "Google Business Profile" },
       { href: "/contact", label: "Contact" },
+      { href: "/site-map", label: "Site map" },
       {
         href: "/why-berkshire-hathaway",
         label: "Why Berkshire Hathaway",

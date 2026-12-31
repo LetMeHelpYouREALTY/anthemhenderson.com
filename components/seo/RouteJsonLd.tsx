@@ -1,30 +1,16 @@
-import { headers } from "next/headers";
+"use client";
+
+import { usePathname } from "next/navigation";
 import SchemaScript from "@/components/SchemaScript";
-import {
-  combineSchemas,
-  generateOrganizationSchema,
-  generateRealEstateAgentSchema,
-  generateWebSiteSchema,
-} from "@/lib/schema";
 import { buildPageSchemas, normalizePath } from "@/lib/page-seo";
 
 /**
- * Injects sitewide LocalBusiness/WebSite schema plus per-route
- * WebPage + Breadcrumb + FAQ JSON-LD on every page.
+ * Per-route WebPage + Breadcrumb + FAQ JSON-LD.
+ * Uses the App Router pathname so the root layout can stay static.
  */
-export default async function RouteJsonLd() {
-  const pathname = normalizePath((await headers()).get("x-pathname") || "/");
-  const sitewide = combineSchemas(
-    generateRealEstateAgentSchema(),
-    generateWebSiteSchema(),
-    generateOrganizationSchema(),
-  );
+export default function RouteJsonLd() {
+  const pathname = normalizePath(usePathname() || "/");
   const pageSchemas = buildPageSchemas(pathname);
 
-  return (
-    <>
-      <SchemaScript id="sitewide-seo-schema" schema={sitewide} />
-      <SchemaScript id="route-seo-schema" schema={pageSchemas} />
-    </>
-  );
+  return <SchemaScript id="route-seo-schema" schema={pageSchemas} />;
 }

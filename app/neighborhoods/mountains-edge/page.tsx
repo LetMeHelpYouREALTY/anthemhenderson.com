@@ -136,9 +136,9 @@ export default function MountainsEdgePage() {
                 buyers are seeking: master-planned community amenities at prices
                 significantly below Summerlin or Henderson. This 3,500-acre
                 community in southwest Las Vegas offers mountain views,
-                exceptional parks, and modern homes—without the premium prices of the valley's older luxury markets. Dr. Jan Duffy
-                helps value-conscious buyers discover Mountains Edge's
-                potential.
+                exceptional parks, and modern homes—without the premium prices
+                of the valley's older luxury markets. Dr. Jan Duffy helps
+                value-conscious buyers discover Mountains Edge's potential.
               </p>
               <p>
                 The community's crown jewel is Exploration Peak Park—120 acres

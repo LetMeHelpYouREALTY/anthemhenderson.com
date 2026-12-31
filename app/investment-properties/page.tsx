@@ -355,8 +355,8 @@ export default function InvestmentPropertiesPage() {
                     <span className="font-medium">Rent:</span> $2,100-$2,800
                   </div>
                   <div>
-                    <span className="font-medium">Tenant Pool:</span>{" "}
-                    Long-term renters
+                    <span className="font-medium">Tenant Pool:</span> Long-term
+                    renters
                   </div>
                 </div>
               </div>

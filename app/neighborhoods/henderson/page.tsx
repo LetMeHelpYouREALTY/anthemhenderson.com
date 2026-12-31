@@ -153,9 +153,9 @@ export default function HendersonPage() {
               <p>
                 What sets Henderson apart? The city has over 60 parks,
                 recreation centers, trails, and year-round community events. Add
-                in the fact that Nevada has no state income
-                tax, and you understand why so many Californians are making
-                Henderson their new home.
+                in the fact that Nevada has no state income tax, and you
+                understand why so many Californians are making Henderson their
+                new home.
               </p>
               <p>
                 The Henderson real estate market offers remarkable diversity.
@@ -195,10 +195,10 @@ export default function HendersonPage() {
                   </div>
                   <p className="text-slate-600">
                     The city operates over 60 parks, multiple recreation
-                    centers, and hundreds of recreation programs. The Henderson Libraries system is award-winning,
-                    and community events throughout the year—from the Henderson
-                    Farmers Market to the annual Heritage Parade—bring neighbors
-                    together.
+                    centers, and hundreds of recreation programs. The Henderson
+                    Libraries system is award-winning, and community events
+                    throughout the year—from the Henderson Farmers Market to the
+                    annual Heritage Parade—bring neighbors together.
                   </p>
                 </div>
               </div>
@@ -420,9 +420,9 @@ export default function HendersonPage() {
                 working with a REALTOR® who understands the subtle differences
                 between Henderson's many communities. Dr. Jan Duffy can explain
                 which public schools are zoned for an address (check zoning with
-                CCSD), which HOAs are well-managed, and which areas
-                offer the strongest investment potential. That local knowledge
-                makes all the difference.
+                CCSD), which HOAs are well-managed, and which areas offer the
+                strongest investment potential. That local knowledge makes all
+                the difference.
               </p>
             </div>
           </section>
@@ -457,7 +457,8 @@ export default function HendersonPage() {
                   What are the best neighborhoods in Henderson?
                 </h3>
                 <p className="text-slate-600">
-                  Henderson's top neighborhoods include Green Valley (mature landscaping, built from 1988), Inspirada (resort-style
+                  Henderson's top neighborhoods include Green Valley (mature
+                  landscaping, built from 1988), Inspirada (resort-style
                   amenities), MacDonald Highlands (luxury), Anthem (parks and
                   community centers), and Lake Las Vegas (waterfront living).
                   Each offers distinct lifestyle options.

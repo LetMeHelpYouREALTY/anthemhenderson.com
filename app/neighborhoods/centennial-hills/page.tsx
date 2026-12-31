@@ -148,11 +148,10 @@ export default function CentennialHillsPage() {
               </p>
               <p>
                 Dr. Jan Duffy knows which streets offer the best mountain views
-                and which HOAs
-                maintain their communities to the highest standards. This deep
-                local knowledge, combined with a commitment to client service,
-                ensures Centennial Hills buyers and sellers receive exceptional
-                representation.
+                and which HOAs maintain their communities to the highest
+                standards. This deep local knowledge, combined with a commitment
+                to client service, ensures Centennial Hills buyers and sellers
+                receive exceptional representation.
               </p>
 
               {/* Community Highlights */}
@@ -198,7 +197,8 @@ export default function CentennialHillsPage() {
               </h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Centennial Hills is served by these public schools (check zoning for any address with CCSD):
+                  Centennial Hills is served by these public schools (check
+                  zoning for any address with CCSD):
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -412,9 +412,8 @@ export default function CentennialHillsPage() {
                 can identify properties that represent genuine value. Dr. Jan
                 Duffy helps buyers look beyond surface features to evaluate
                 factors that matter long-term: construction quality, lot
-                positioning, and HOA health. That expertise
-                translates into better purchase decisions and stronger long-term
-                investments.
+                positioning, and HOA health. That expertise translates into
+                better purchase decisions and stronger long-term investments.
               </p>
             </div>
           </section>

@@ -202,7 +202,9 @@ export default function AboutPage() {
                     </a>
                     <div className="flex items-start text-slate-700">
                       <MapPin className="h-5 w-5 mr-3 text-blue-600 mt-0.5" />
-                      <span className="text-sm">{officeInfo.brokerLicenseLine}</span>
+                      <span className="text-sm">
+                        {officeInfo.brokerLicenseLine}
+                      </span>
                     </div>
                     <div className="flex items-center text-slate-700">
                       <Clock className="h-5 w-5 mr-3 text-blue-600" />
@@ -375,9 +377,9 @@ export default function AboutPage() {
               What Clients Say About Dr. Jan Duffy
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              With a 4.9★ rating from 51 Realtor.com reviews (December 2026) and hundreds of
-              satisfied clients, Dr. Jan has built a reputation for excellence,
-              integrity, and personalized service.
+              With a 4.9★ rating from 51 Realtor.com reviews (December 2026) and
+              hundreds of satisfied clients, Dr. Jan has built a reputation for
+              excellence, integrity, and personalized service.
             </p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white border border-slate-200 rounded-lg p-6">
