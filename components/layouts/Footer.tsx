@@ -6,6 +6,7 @@ import { officeInfo, siteConfig } from "@/lib/site-config";
 import {
   GBP_ADDRESS_FULL,
   GBP_DIRECTIONS_URL,
+  GBP_OFFICE_MAP_PATH,
   GBP_ONLINE_APPOINTMENTS,
   GBP_PHONE_DISPLAY,
   GBP_REVIEWS_URL,
@@ -147,6 +148,12 @@ export default function Footer() {
                 >
                   Directions
                 </a>
+                <Link
+                  href={GBP_OFFICE_MAP_PATH}
+                  className="text-primary underline-offset-2 hover:underline"
+                >
+                  Office map
+                </Link>
                 <a
                   href={GBP_REVIEWS_URL}
                   className="text-primary underline-offset-2 hover:underline"

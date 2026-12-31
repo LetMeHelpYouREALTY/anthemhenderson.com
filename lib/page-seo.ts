@@ -80,6 +80,7 @@ const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/relocation": "2026-12-31",
   "/services": "2026-12-31",
   "/google-business": "2026-12-31",
+  "/office-map": "2026-12-31",
   "/why-berkshire-hathaway": "2026-12-31",
   "/security-policy": "2026-12-31",
   "/site-map": "2026-12-31",
@@ -499,6 +500,21 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
     `Anthem Henderson | Homes By Dr. Jan Duffy. Real estate agent. 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134. Call ${PHONE}.`,
     crumbs({ name: "Google Business", url: "/google-business" }),
     { faqs: gbpFAQs },
+  ),
+  "/office-map": page(
+    "/office-map",
+    "Office Map — Anthem Henderson",
+    `Office map for Anthem Henderson | Homes By Dr. Jan Duffy at 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134. Call ${PHONE}.`,
+    crumbs({ name: "Office Map", url: "/office-map" }),
+    {
+      faqs: [
+        {
+          question: "Where is the office on the map?",
+          answer:
+            "The office map pins Anthem Henderson | Homes By Dr. Jan Duffy at 9406 W Lake Mead Blvd suite 100, Las Vegas, NV 89134. Call (702) 500-0453. Regular hours are Sunday through Saturday, 8:00 AM-8:00 PM.",
+        },
+      ],
+    },
   ),
   "/why-berkshire-hathaway": page(
     "/why-berkshire-hathaway",

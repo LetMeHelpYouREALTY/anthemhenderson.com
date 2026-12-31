@@ -135,6 +135,7 @@ export const FOOTER_LINK_COLUMNS: LinkCluster[] = [
       { href: "/faq", label: "Anthem FAQ" },
       { href: "/about", label: "About Dr. Jan Duffy" },
       { href: "/google-business", label: "Google Business Profile" },
+      { href: "/office-map", label: "Office map" },
       { href: "/contact", label: "Contact" },
       { href: "/site-map", label: "Site map" },
       {

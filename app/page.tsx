@@ -16,6 +16,7 @@ import { getFaqsForDomain } from "@/lib/faq-config";
 import { createPageMetadata } from "@/lib/page-seo";
 import { siteConfig } from "@/lib/site-config";
 import { GBP_ADDRESS_FULL } from "@/lib/gbp-nap";
+import GbpMapEmbed from "@/components/shared/GbpMapEmbed";
 
 export const metadata = createPageMetadata("/");
 
@@ -737,6 +738,7 @@ export default function Home() {
                 </Link>
                 .
               </p>
+              <GbpMapEmbed className="mt-6 max-w-3xl" />
             </div>
           </section>
         </main>

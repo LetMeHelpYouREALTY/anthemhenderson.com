@@ -13,6 +13,7 @@ import {
   GBP_REVIEWS_URL,
 } from "@/lib/gbp-nap";
 import GbpSpecialHours from "@/components/shared/GbpSpecialHours";
+import GbpMapEmbed from "@/components/shared/GbpMapEmbed";
 
 export const metadata = createPageMetadata("/site-map");
 
@@ -60,6 +61,7 @@ const GROUPS: { title: string; match: (path: string) => boolean }[] = [
         "/contact",
         "/faq",
         "/google-business",
+        "/office-map",
         "/why-berkshire-hathaway",
         "/site-map",
       ].includes(path),
@@ -139,6 +141,8 @@ export default function SiteMapPage() {
               </div>
             </div>
           </dl>
+
+          <GbpMapEmbed className="mt-8" />
 
           <div className="mt-12 grid gap-10 md:grid-cols-2">
             {GROUPS.map((group) => {

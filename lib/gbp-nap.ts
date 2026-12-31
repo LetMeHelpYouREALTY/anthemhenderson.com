@@ -80,10 +80,13 @@ export const GBP_REVIEWS_URL = `https://search.google.com/local/reviews?placeid=
 export const GBP_WRITE_REVIEW_URL = `https://search.google.com/local/writereview?placeid=${GBP_PLACE_ID}`;
 
 const ADDRESS_QUERY = encodeURIComponent(GBP_ADDRESS_FULL);
+/** Business name plus street address so the embed pins the GBP listing. */
+const MAP_QUERY = encodeURIComponent(`${siteConfig.name}, ${GBP_ADDRESS_FULL}`);
 
-export const GBP_MAPS_URL = `https://www.google.com/maps/search/?api=1&query=${ADDRESS_QUERY}&query_place_id=${GBP_PLACE_ID}`;
+export const GBP_MAPS_URL = `https://www.google.com/maps/search/?api=1&query=${MAP_QUERY}&query_place_id=${GBP_PLACE_ID}`;
 export const GBP_DIRECTIONS_URL = `https://www.google.com/maps/dir/?api=1&destination=${ADDRESS_QUERY}&destination_place_id=${GBP_PLACE_ID}`;
-export const GBP_MAP_EMBED_URL = `https://maps.google.com/maps?q=${ADDRESS_QUERY}&z=16&output=embed`;
+export const GBP_MAP_EMBED_URL = `https://maps.google.com/maps?q=${MAP_QUERY}&z=16&output=embed`;
+export const GBP_OFFICE_MAP_PATH = "/office-map";
 
 export function gbpPostalAddress() {
   return {
