@@ -7,19 +7,21 @@ import Link from "next/link";
 import {
   Phone,
   Mail,
-  Award,
-  Users,
   Home,
-  TrendingUp,
   CheckCircle,
   MapPin,
-  Shield,
   Star,
   Clock,
   ArrowRight,
 } from "lucide-react";
 import { officeInfo } from "@/lib/site-config";
-import { gbpRealEstateAgentNode, wwwUrl } from "@/lib/gbp-nap";
+import {
+  GBP_ADDRESS_FULL,
+  gbpRealEstateAgentNode,
+  wwwUrl,
+} from "@/lib/gbp-nap";
+import GbpSpecialHours from "@/components/shared/GbpSpecialHours";
+import OfficeLocationBlock from "@/components/shared/OfficeLocationBlock";
 
 export const metadata = createPageMetadata("/about");
 
@@ -202,14 +204,14 @@ export default function AboutPage() {
                     </a>
                     <div className="flex items-start text-slate-700">
                       <MapPin className="h-5 w-5 mr-3 text-blue-600 mt-0.5" />
-                      <span className="text-sm">
-                        {officeInfo.brokerLicenseLine}
-                      </span>
+                      <span className="text-sm">{GBP_ADDRESS_FULL}</span>
                     </div>
                     <div className="flex items-center text-slate-700">
                       <Clock className="h-5 w-5 mr-3 text-blue-600" />
-                      Open 7 days, {officeInfo.hours.display}
+                      Sunday–Saturday, {officeInfo.hours.display}
                     </div>
+                    <GbpSpecialHours className="pl-8" />
+                    <OfficeLocationBlock actionsOnly showMap className="pt-4" />
                   </div>
                 </div>
 

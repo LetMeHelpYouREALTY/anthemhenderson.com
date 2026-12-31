@@ -8,11 +8,17 @@
 
 import { siteConfig, agentInfo } from "./site-config";
 import {
+  GBP_DESCRIPTION,
+  GBP_FOUNDING_DATE,
   GBP_HOST,
+  GBP_MAPS_URL,
   GBP_PHONE_TEL,
+  GBP_SOCIAL_PROFILES,
   GBP_WEBSITE,
+  gbpAreaServed,
   gbpOpeningHoursSpecification,
   gbpPostalAddress,
+  gbpSpecialOpeningHoursSpecification,
   wwwUrl,
 } from "./gbp-nap";
 
@@ -72,10 +78,11 @@ export interface SeniorCommunityData {
 const BASE_URL = siteConfig.url;
 
 export const socialProfiles = {
-  facebook: "https://www.facebook.com/drjanduffy",
-  instagram: "https://www.instagram.com/drjanduffy",
   linkedin: "https://www.linkedin.com/in/drjanduffy",
+  x: "https://x.com/DrJanDuffy",
   youtube: "https://www.youtube.com/@DrDuffy",
+  facebook: "https://www.facebook.com/DrJanDuffy",
+  instagram: "https://www.instagram.com/drjanduffy",
 };
 
 /** Visible client testimonials used for Review rich-result markup */
@@ -103,31 +110,24 @@ export function generateRealEstateAgentSchema() {
     url: GBP_WEBSITE,
     logo: wwwUrl("/realty/dr-jan-duffy.jpg"),
     image: wwwUrl("/realty/dr-jan-duffy.jpg"),
-    description: siteConfig.description,
+    description: GBP_DESCRIPTION,
     telephone: GBP_PHONE_TEL,
     email: agentInfo.email,
     priceRange: "$$",
+    foundingDate: GBP_FOUNDING_DATE,
     address: gbpPostalAddress(),
+    hasMap: GBP_MAPS_URL,
     areaServed: [
-      { "@type": "Place", name: "Anthem, Henderson, NV" },
+      ...gbpAreaServed(),
       { "@type": "Place", name: "Sun City Anthem" },
       { "@type": "Place", name: "Solera at Anthem" },
       { "@type": "Place", name: "Anthem Country Club" },
       { "@type": "Place", name: "Anthem Highlands" },
-      {
-        "@type": "City",
-        name: "Henderson",
-        sameAs: "https://en.wikipedia.org/wiki/Henderson,_Nevada",
-      },
-      {
-        "@type": "City",
-        name: "Las Vegas",
-        sameAs: "https://en.wikipedia.org/wiki/Las_Vegas",
-      },
-      { "@type": "Place", name: "Summerlin" },
-      { "@type": "AdministrativeArea", name: "Clark County, NV" },
+      { "@type": "Place", name: "Coventry" },
+      { "@type": "Place", name: "Terra Bella" },
     ],
     openingHoursSpecification: gbpOpeningHoursSpecification(),
+    specialOpeningHoursSpecification: gbpSpecialOpeningHoursSpecification(),
     hasCredential: {
       "@type": "EducationalOccupationalCredential",
       credentialCategory: "Real Estate License",
@@ -143,7 +143,7 @@ export function generateRealEstateAgentSchema() {
       identifier: agentInfo.license,
     },
     sameAs: [
-      ...Object.values(socialProfiles),
+      ...GBP_SOCIAL_PROFILES,
       "https://en.wikipedia.org/wiki/Henderson,_Nevada",
       "https://en.wikipedia.org/wiki/Las_Vegas",
       "https://www.cityofhenderson.com/",
