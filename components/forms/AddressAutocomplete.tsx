@@ -34,9 +34,11 @@ export function AddressAutocomplete({
   placeholder = "Start typing a street address",
 }: AddressAutocompleteProps) {
   const hostRef = useRef<HTMLDivElement>(null);
+  const fallbackRef = useRef<HTMLInputElement>(null);
   const elementRef = useRef<PlaceAutocompleteElementInstance | null>(null);
   const onChangeRef = useRef(onChange);
   const [widgetReady, setWidgetReady] = useState(false);
+  const [restoreFocus, setRestoreFocus] = useState(false);
   const [useFallback, setUseFallback] = useState(
     !process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY,
   );
@@ -82,6 +84,13 @@ export function AddressAutocomplete({
           onChangeRef.current(element.value);
         };
 
+        const keepTypedValue = () => {
+          const typed = element.value.trim();
+          if (typed) {
+            onChangeRef.current(typed);
+          }
+        };
+
         const handleSelect = async (event: Event) => {
           const selectEvent = event as PlacePredictionSelectEvent;
           try {
@@ -101,12 +110,15 @@ export function AddressAutocomplete({
 
         const handleError = () => {
           if (!cancelled) {
+            keepTypedValue();
+            setRestoreFocus(true);
             setUseFallback(true);
             setWidgetReady(false);
           }
         };
 
         element.addEventListener("input", syncTypedValue);
+        element.addEventListener("change", syncTypedValue);
         element.addEventListener("gmp-select", handleSelect);
         element.addEventListener("gmp-error", handleError);
 
@@ -144,6 +156,13 @@ export function AddressAutocomplete({
     element.disabled = disabled;
   }, [disabled, value, widgetReady]);
 
+  useEffect(() => {
+    if (useFallback && restoreFocus) {
+      fallbackRef.current?.focus();
+      setRestoreFocus(false);
+    }
+  }, [restoreFocus, useFallback]);
+
   return (
     <div>
       <label
@@ -155,6 +174,7 @@ export function AddressAutocomplete({
       </label>
       {useFallback ? (
         <Input
+          ref={fallbackRef}
           id={id}
           name={name}
           value={value}
