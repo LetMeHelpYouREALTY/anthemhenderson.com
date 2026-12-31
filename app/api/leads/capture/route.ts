@@ -18,6 +18,7 @@ export interface LeadCaptureRequest {
   name?: string;
   email?: string;
   phone?: string;
+  address?: string;
 
   source?: string;
   stage?: string;
@@ -167,6 +168,9 @@ function buildTrackingTags(
 
 function buildMessage(data: LeadCaptureRequest): string {
   const lines: string[] = [];
+  if (data.address) {
+    lines.push(`Property address: ${sanitizeText(data.address)}`);
+  }
   if (data.message) {
     lines.push(sanitizeText(data.message));
   }
@@ -288,6 +292,23 @@ export async function POST(request: NextRequest) {
     if (data.email && !isValidEmail(data.email)) {
       return NextResponse.json(
         { error: "A valid email address is required" },
+        { status: 400 },
+      );
+    }
+
+    if (data.address && sanitizeText(data.address).length > 300) {
+      return NextResponse.json(
+        { error: "Property address is too long" },
+        { status: 400 },
+      );
+    }
+
+    if (
+      (data.formType || "").toLowerCase() === "home-valuation" &&
+      !sanitizeText(data.address || "")
+    ) {
+      return NextResponse.json(
+        { error: "Property address is required" },
         { status: 400 },
       );
     }

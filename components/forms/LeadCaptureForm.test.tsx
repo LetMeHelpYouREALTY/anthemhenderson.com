@@ -23,6 +23,7 @@ describe("LeadCaptureForm", () => {
     expect(screen.getByLabelText(/last name/i)).toBeInTheDocument();
     expect(screen.getByLabelText(/email/i)).toBeInTheDocument();
     expect(screen.getByLabelText(/phone/i)).toBeInTheDocument();
+    expect(screen.getByLabelText(/property address/i)).toBeInTheDocument();
     expect(screen.getByLabelText(/message/i)).toBeInTheDocument();
     expect(screen.getByRole("button", { name: /submit/i })).toBeInTheDocument();
   });
@@ -171,6 +172,8 @@ describe("LeadCaptureForm", () => {
 
     render(<LeadCaptureForm formType="property-search" />);
 
+    expect(screen.getByLabelText(/property address/i)).toBeInTheDocument();
+
     // Fill out basic info
     await user.type(screen.getByLabelText(/first name/i), "Jane");
     await user.type(screen.getByLabelText(/last name/i), "Smith");
@@ -227,6 +230,33 @@ describe("LeadCaptureForm", () => {
       expect(sentData.source).toBe("hero-section");
       expect(sentData.stage).toBe("Hot Lead");
       expect(sentData.tags).toEqual(["website", "q1-2026"]);
+    });
+  });
+
+  it("sends the property address with a home valuation request", async () => {
+    const user = userEvent.setup();
+
+    (global.fetch as any).mockResolvedValueOnce({
+      ok: true,
+      json: async () => ({ success: true }),
+    });
+
+    render(<LeadCaptureForm formType="home-valuation" />);
+
+    await user.type(screen.getByLabelText(/first name/i), "Jane");
+    await user.type(screen.getByLabelText(/last name/i), "Smith");
+    await user.type(screen.getByLabelText(/email/i), "jane@example.com");
+    await user.type(
+      screen.getByLabelText(/property address/i),
+      "100 Anthem Club Dr, Henderson, NV 89052",
+    );
+    await user.click(screen.getByRole("button", { name: /submit/i }));
+
+    await waitFor(() => {
+      const callArg = (global.fetch as any).mock.calls[0][1].body;
+      const sentData = JSON.parse(callArg);
+      expect(sentData.formType).toBe("home-valuation");
+      expect(sentData.address).toBe("100 Anthem Club Dr, Henderson, NV 89052");
     });
   });
 
