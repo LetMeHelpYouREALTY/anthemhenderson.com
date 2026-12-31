@@ -441,10 +441,10 @@ export default function ServicesPage() {
               </div>
               <div>
                 <div className="text-3xl font-bold text-blue-400 mb-2">
-                  5.0★
+                  4.9★
                 </div>
                 <div className="text-slate-300 text-sm">
-                  Realtor.com (50 reviews)
+                  Realtor.com (51 reviews, December 2026)
                 </div>
               </div>
             </div>
