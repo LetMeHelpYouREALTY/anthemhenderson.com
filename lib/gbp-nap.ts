@@ -15,6 +15,8 @@
  * - Special hours: Dec 31, 2026 Closed; Jan 1, 2027 Closed
  * - Opening date: September 2007
  * - Service options: Offers online appointments
+ * - Place ID: ChIJMYrWpg2VyIARd_POga6QLN0
+ * - Review link: https://g.page/r/CXfzzoGukCzdEBI/review
  */
 
 import { officeInfo, siteConfig } from "@/lib/site-config";
@@ -25,7 +27,9 @@ export const GBP_WEBSITE = siteConfig.websiteUri;
 export const GBP_HOST = siteConfig.url; // https://www.anthemhenderson.com (no trailing slash)
 export const GBP_PROFILE_ID = "17522619292212217730";
 export const GBP_STORE_CODE = "18061263362372783358";
-export const GBP_PLACE_ID = "ChIJ7XLw8ta5yIARjTZPjgHJWVQ";
+/** Place ID from the live Business Profile metadata, confirmed 2026-12-31. */
+export const GBP_PLACE_ID = "ChIJMYrWpg2VyIARd_POga6QLN0";
+export const GBP_MAPS_CID = "15937272260533875575";
 export const GBP_KGMID = "/g/11_29bd0p_";
 export const GBP_PROFILE_URL = `https://business.google.com/n/${GBP_PROFILE_ID}/searchprofile`;
 export const GBP_SHARE_URL = "https://share.google/Gtae6Okyce345QRbq";
@@ -77,13 +81,14 @@ export const BOOK_CALL_URL =
   "https://calendly.com/drjanduffy/15min?utm_source=anthemhenderson-com&utm_medium=website&utm_campaign=book-a-call";
 /** Google reviews for this place ID */
 export const GBP_REVIEWS_URL = `https://search.google.com/local/reviews?placeid=${GBP_PLACE_ID}`;
-export const GBP_WRITE_REVIEW_URL = `https://search.google.com/local/writereview?placeid=${GBP_PLACE_ID}`;
+/** Official Ask for reviews link from the Business Profile. */
+export const GBP_WRITE_REVIEW_URL = "https://g.page/r/CXfzzoGukCzdEBI/review";
 
 const ADDRESS_QUERY = encodeURIComponent(GBP_ADDRESS_FULL);
 /** Business name plus street address so the embed pins the GBP listing. */
 const MAP_QUERY = encodeURIComponent(`${siteConfig.name}, ${GBP_ADDRESS_FULL}`);
 
-export const GBP_MAPS_URL = `https://www.google.com/maps/search/?api=1&query=${MAP_QUERY}&query_place_id=${GBP_PLACE_ID}`;
+export const GBP_MAPS_URL = `https://maps.google.com/maps?cid=${GBP_MAPS_CID}`;
 export const GBP_DIRECTIONS_URL = `https://www.google.com/maps/dir/?api=1&destination=${ADDRESS_QUERY}&destination_place_id=${GBP_PLACE_ID}`;
 export const GBP_MAP_EMBED_URL = `https://maps.google.com/maps?q=${MAP_QUERY}&z=16&output=embed`;
 export const GBP_OFFICE_MAP_PATH = "/office-map";
